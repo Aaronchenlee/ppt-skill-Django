@@ -1,0 +1,13 @@
+interface:
+  display_name: ppt-skill-Django
+  short_description: V4 先判业务关系，再从27种图形中选构图，支持离线预览和可编辑PPT
+  default_prompt: 用 $ppt-skill-django 把这份材料制作成高层汇报，逐页识别真实业务关系，只写业务JSON，先预检再排版，通过标准入口生成高清预览和可编辑PPT。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

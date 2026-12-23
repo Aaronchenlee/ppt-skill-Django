@@ -1,0 +1,408 @@
+{
+  "scope": "原稿从封面起计。标题为检索简称。observation记原页，use和boundary为迁移与限制。旧样式不覆盖当页母版。",
+  "records": [
+    {
+      "id": "HX01A",
+      "title": "华为电力物联网解决方案",
+      "page_focus": "逐层解释",
+      "relations": "逐层 分层 架构 层次 解释 图文对应 逐层职责 角色 职责 权限 对应",
+      "mode": "logic",
+      "observation": "架构旁按云、管、边、端说明作用，另标全栈要求。",
+      "use": "说明跟随读图顺序。真正对应的项才同高或相邻，不强求逐行相等。",
+      "boundary": "只取图文关系。不要借用蓝色泡形、字体、母版及渐变色。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/4b7a5f107e8b4af3af8505620065cde8/R1S547D00303817520190918232440316366056/%E5%8D%8E%E4%B8%BA%E7%94%B5%E5%8A%9B%E7%89%A9%E8%81%94%E7%BD%91%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88.pdf",
+      "pages": [
+        6
+      ],
+      "page_count": 13,
+      "format": "pdf",
+      "sha256": "90edf0bca5d35fa608226350a564d4620de2fc9fe9c3e0a78239b5e0c71aaf84"
+    },
+    {
+      "id": "HX01B",
+      "title": "医疗数据全生命周期管理",
+      "page_focus": "整体价值",
+      "relations": "架构 价值 收益 整体 业务价值 方案价值",
+      "mode": "logic",
+      "observation": "部署图旁总结响应、连续性和保护。",
+      "use": "面对整套方案归纳收益，弱化一行对一层的错觉。",
+      "boundary": "只取归纳方法，不带入旧面板、红字图标样式。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/93e65a5bee6f4abc8cc8a009b02ea0d2/M2T1A669N878236949224939522/_Healthcare%20Session_F2F2X%20Enables%20Data%20Lifecycle%20Management%20of%20Healthcare.pdf",
+      "pages": [
+        7
+      ],
+      "page_count": 17,
+      "format": "pdf",
+      "sha256": "ad832123eab8238d4bcc2eb842223bed7f6eb30b209b9e85ea4fe55e8cbda1f4"
+    },
+    {
+      "id": "HX02A",
+      "title": "IdeaHub智慧办公",
+      "page_focus": "并列举证",
+      "relations": "并列 问题 举证 差异 现场 照片",
+      "mode": "relation",
+      "observation": "并列难题分别配组网图、线缆和白板照片。",
+      "use": "统一阅读起点，依据可以异构。",
+      "boundary": "不能暗示先后，勿复制边框和侧条。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/c32af0edd18e4ff68f0b1d780d5a9802/R3S547D116027136202202262331413747940/Explore%20Smart%20Office%20with%20HUAWEI%20IdeaHub%20-%20Dacheng%20Simon%20Dai_%20Director%20of%20Intelligent%20Vision%20_%20Collaboration_%20Enterprise%20BG%20CTO%20Office_%20Huawei.pdf",
+      "pages": [
+        4
+      ],
+      "page_count": 15,
+      "format": "pdf",
+      "sha256": "303cb7212b255342d23f8d701e6b2d2390a9fee2f26f086eff251bfbfc0e1533"
+    },
+    {
+      "id": "HX02B",
+      "title": "数智融合，加速金融生产力智能化升级",
+      "page_focus": "递进的范围",
+      "relations": "递进 变化 深度 应用范围 阶段",
+      "mode": "relation",
+      "observation": "从节点到应用再到终端，各栏用不同图解读。",
+      "use": "能说出同一尺度如何变化，再用形状题头表达拓展。",
+      "boundary": "深度不自动代表时间，场景并列时移除箭头。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/1297cc3f51684204b0a7bd4bd79ffc07/M2T1A669N1045020316143984810/_%E6%9C%B1%E5%B9%B6%E9%98%9F_%E6%95%B0%E6%99%BA%E8%9E%8D%E5%90%88_%E5%8A%A0%E9%80%9F%E9%87%91%E8%9E%8D%E7%94%9F%E4%BA%A7%E5%8A%9B%E6%99%BA%E8%83%BD%E5%8C%96%E5%8D%87%E7%BA%A7.pdf",
+      "pages": [
+        6
+      ],
+      "page_count": 18,
+      "format": "pdf",
+      "sha256": "9a0d23f8b438bdea6424afb5398032ce78fcf37306f3a4a74668b0eb902889d3"
+    },
+    {
+      "id": "HX03A",
+      "title": "多云时代的数据存储策略",
+      "page_focus": "独立证据",
+      "relations": "独立问题 对照 独立证据 分图 多行",
+      "mode": "relation",
+      "observation": "共享、流动、适配各配局部图证。",
+      "use": "证据分别成立则按实测文字与图宽分图对齐。",
+      "boundary": "不限定行列数，不复制分隔线和标识墙。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/772da74c8b5e494488e3aa46c1146a89/M2T1A669N857035933034885306/2023%20Building%20a%20Trustworthy%20Storage%20Foundation%20for%20New%20Applications%20in%20the%20Multi-Cloud%20Era%20V1_1.pdf",
+      "pages": [
+        11
+      ],
+      "page_count": 40,
+      "format": "pdf",
+      "sha256": "e39a4cef247ca5bfc1f311ba78333532d39f836c24c20c30b299f8282c3e1376"
+    },
+    {
+      "id": "HX03B",
+      "title": "F5G全光矿山解决方案",
+      "page_focus": "连贯主图",
+      "relations": "跨层 共用主图 跨域 连续 拓扑 多行",
+      "mode": "relation",
+      "observation": "一张网络图连起多层，原图与说明的顺序相反。",
+      "use": "拆开会丢连接就共用主图。说明和主图按同一方向排列。",
+      "boundary": "纠正原稿的逆序阅读，不复用色签和虚框。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/988a36de46804c74b8a70c4f2e981b0c/M1T1A669N744232579373563968/F5G%E5%85%A8%E5%85%89%E7%9F%BF%E5%B1%B1%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88_%E5%8A%A9%E5%8A%9B%E4%BC%99%E4%BC%B4%E5%AE%9E%E7%8E%B0%E8%87%AA%E4%BA%A4%E4%BB%98.pdf",
+      "pages": [
+        4
+      ],
+      "page_count": 16,
+      "format": "pdf",
+      "sha256": "d3838c3014b29cb999bf149ccfed9b3f6411f2a3d665573d90b324d1a64e8230"
+    },
+    {
+      "id": "HX04A",
+      "title": "FTTO全光园区光电复合缆解决方案",
+      "page_focus": "构成与实物",
+      "relations": "分解 局部放大 实物 组成 接入",
+      "mode": "relation",
+      "observation": "连接结构下方放实物和截面。",
+      "use": "就地放大识别所需部件，保留与整体的对应。",
+      "boundary": "局部放大不是闭环，不复制绕行箭头。",
+      "url": "https://e.huawei.com/cn/documents/products/enterprise-optical-network/6797a83497fc46579570b34c041e61fc",
+      "pages": [
+        3
+      ],
+      "page_count": 30,
+      "format": "pptx",
+      "sha256": "4a34a62bc3fd4ce83e47cfc57d90d285119133bbc412b2c3bad94d8e30315e9d"
+    },
+    {
+      "id": "HX04B",
+      "title": "华为数通分销认证与报告介绍",
+      "page_focus": "密集明细查阅",
+      "relations": "产品说明 逐项查阅 证书清单 规格核对 交叉查表 表格 明细表 查表",
+      "mode": "lookup",
+      "observation": "产品与证书交叉格中保留机型例外。",
+      "use": "只有必要明细很多且必须逐项交叉查找，图示无法保真时才用无网格表。",
+      "boundary": "仅供查阅类末选，咨询正文不因出现权限、矩阵、比较而调用。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/ad423da2d2dc4b82aac63a5bc6cd36a1/M2T1A590N889238828255420460/%E5%8D%8E%E4%B8%BA%E6%95%B0%E9%80%9A%E5%88%86%E9%94%80%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E4%B8%8E%E6%8A%A5%E5%91%8A%E4%BB%8B%E7%BB%8D.pdf",
+      "pages": [
+        10
+      ],
+      "page_count": 12,
+      "format": "pdf",
+      "sha256": "f92130445a36361e0aa2992e4db813717d41ffc0b7de7f6cbc0ea2dd7ccf83d2"
+    },
+    {
+      "id": "HX05A",
+      "title": "华为电力物联网解决方案",
+      "page_focus": "单一结果",
+      "relations": "结果 单一结果 汇合 多因一果 数字 就近数字",
+      "mode": "relation",
+      "observation": "举措之间用加号，共同指向一项节能结果。",
+      "use": "指标、单位和方向相邻，仅在一个位置展示结果。",
+      "boundary": "合力不等于算术加总，不擅自推断因果。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/4b7a5f107e8b4af3af8505620065cde8/R1S547D00303817520190918232440316366056/%E5%8D%8E%E4%B8%BA%E7%94%B5%E5%8A%9B%E7%89%A9%E8%81%94%E7%BD%91%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88.pdf",
+      "pages": [
+        11
+      ],
+      "page_count": 13,
+      "format": "pdf",
+      "sha256": "90edf0bca5d35fa608226350a564d4620de2fc9fe9c3e0a78239b5e0c71aaf84"
+    },
+    {
+      "id": "HX05B",
+      "title": "开启新航道，共创新联接",
+      "page_focus": "总量与实例",
+      "relations": "总量 实例 总体规模 行业 数字 口径 规模",
+      "mode": "relation",
+      "observation": "总体规模置中，行业证据分置两侧。",
+      "use": "中央交代总体判断，实例紧贴各自对象。",
+      "boundary": "不同单位不相加、不比较图形大小。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/6941504102674c43a9b621ee93e891ca/M1T1A669N743786526947487816/%E5%BC%80%E5%90%AF%E6%96%B0%E8%88%AA%E9%81%93_%E5%85%B1%E5%88%9B%E6%96%B0%E8%81%94%E6%8E%A5-%E5%8D%8E%E4%B8%BA%E6%95%B0%E6%8D%AE%E9%80%9A%E4%BF%A1%E4%BA%A7%E5%93%81%E7%BA%BF%E6%80%BB%E8%A3%81%E8%83%A1%E5%85%8B%E6%96%87.pdf",
+      "pages": [
+        2
+      ],
+      "page_count": 10,
+      "format": "pdf",
+      "sha256": "2111087a3cf375bf71d8f31b000b3b7bff23cea600c72abc5d56275e798f69bb"
+    },
+    {
+      "id": "HX06A",
+      "title": "HiCar智慧车载",
+      "page_focus": "标识辅助识别",
+      "relations": "logo 机构 标识 识别 品牌 代表机构",
+      "mode": "relation",
+      "observation": "应用图标与类别、名称共轴。",
+      "use": "对象是比较主角时，按图形重量逐个调大小，等比、同轴。",
+      "boundary": "品牌不同，光学大小优先于外框等宽。不从样本移植。",
+      "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/greate-china/cn/mkt/campaign/hdc2019/pdf/EMUI%E6%8A%80%E6%9C%AF%E8%AE%BA%E5%9D%9B-%E5%88%86%E5%B8%83%E5%BC%8F%E5%9C%BA%E6%99%AF%E8%83%BD%E5%8A%9B%E5%8F%91%E5%B8%83-%E6%99%BA%E6%85%A7%E8%BD%A6%E8%BD%BD.pdf",
+      "pages": [
+        12
+      ],
+      "page_count": 14,
+      "format": "pdf",
+      "sha256": "ea04952fea9cc6867e1b88606aa4b7be688782cb01bf766cdbc0cad25ad33902"
+    },
+    {
+      "id": "HX06B",
+      "title": "IdeaHub智慧办公",
+      "page_focus": "标识辅助说明",
+      "relations": "logo 标识 兼容 局部 品牌",
+      "mode": "relation",
+      "observation": "平台标识只出现在兼容性说明区。",
+      "use": "次要标识仅在相关局部成组出现。",
+      "boundary": "挤压业务内容时缩减或移除，不能分散重复出现。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/c32af0edd18e4ff68f0b1d780d5a9802/R3S547D116027136202202262331413747940/Explore%20Smart%20Office%20with%20HUAWEI%20IdeaHub%20-%20Dacheng%20Simon%20Dai_%20Director%20of%20Intelligent%20Vision%20_%20Collaboration_%20Enterprise%20BG%20CTO%20Office_%20Huawei.pdf",
+      "pages": [
+        9
+      ],
+      "page_count": 15,
+      "format": "pdf",
+      "sha256": "303cb7212b255342d23f8d701e6b2d2390a9fee2f26f086eff251bfbfc0e1533"
+    },
+    {
+      "id": "HX07A",
+      "title": "HiCar智慧车载",
+      "page_focus": "双向交换",
+      "relations": "双向 交换 互传 双向交换 箭头 台座 底座",
+      "mode": "relation",
+      "observation": "两端对象落在独立台面，渐变双向箭头旁写传递内容。",
+      "use": "端点传递同一对象且双向成立才用双头符号。参照局部浅台座。",
+      "boundary": "两个方向内容或条件不同要分别表达。不能把协同当成交换。",
+      "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/greate-china/cn/mkt/campaign/hdc2019/pdf/EMUI%E6%8A%80%E6%9C%AF%E8%AE%BA%E5%9D%9B-%E5%88%86%E5%B8%83%E5%BC%8F%E5%9C%BA%E6%99%AF%E8%83%BD%E5%8A%9B%E5%8F%91%E5%B8%83-%E6%99%BA%E6%85%A7%E8%BD%A6%E8%BD%BD.pdf",
+      "pages": [
+        5
+      ],
+      "page_count": 14,
+      "format": "pdf",
+      "sha256": "ea04952fea9cc6867e1b88606aa4b7be688782cb01bf766cdbc0cad25ad33902",
+      "arrow": {
+        "id": "AR-13",
+        "title": "双向交换箭头",
+        "relations": "双向 双向交换 交换 互传 双头 双向传递",
+        "space": "横向 纵向 端点 居中 同轴 渐变"
+      }
+    },
+    {
+      "id": "HX07B",
+      "title": "盘古大模型助力金融智能化跃迁",
+      "page_focus": "跨层分路",
+      "relations": "跨层 分流 跳层 故障 分路 路径 箭头",
+      "mode": "relation",
+      "observation": "恢复与诊断各自到达相应报告，经过的层数不同。",
+      "use": "分路分别追踪到真实终点，只跨越不参与的层。",
+      "boundary": "不强制各路径等长，不让箭身压住被跨越的对象。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/a1cd5b38c88a4edfac45454d63eba2b4/M2T1A669N1045020311115620427/_%E6%9D%A8%E5%BF%97%E5%8B%87_%E7%9B%98%E5%8F%A4%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8A%A9%E5%8A%9B%E9%87%91%E8%9E%8D%E6%99%BA%E8%83%BD%E5%8C%96%E8%B7%83%E8%BF%81.pdf",
+      "pages": [
+        7
+      ],
+      "page_count": 10,
+      "format": "pdf",
+      "sha256": "66532216f70602a690e26f7429c9cb1c8f5c6a387b745918d6390056456dba80",
+      "arrow": {
+        "id": "AR-14",
+        "title": "并行跨层分路",
+        "relations": "跳层 分路 并行 独立路径 并行路径",
+        "space": "高度不同 纵向 跨层 不等长"
+      }
+    },
+    {
+      "id": "HX08A",
+      "title": "CloudWAN与行业数字化",
+      "page_focus": "同位前后对照",
+      "relations": "前后 对照 改造 同位 路径对比",
+      "mode": "relation",
+      "observation": "相同对象在改造前后保持顺序。",
+      "use": "对齐不变项，集中显示新增、取消或变短的位置。",
+      "boundary": "不复制线条箭头、图表和舞台装饰。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/3ce67ea3e1e942e6bfc36410dce7ce1b/R1S547D223235159202103311821225276651/Day3_Snow%20yang_CloudWAN%20%20Intelligent%20Cloud-Network%20Accelerates%20Industry%20Digitalization-Snow%20Yang.pdf",
+      "pages": [
+        9
+      ],
+      "page_count": 16,
+      "format": "pdf",
+      "sha256": "c2c5f4fca576c9f6662d7de8841d8bf20a5acb76632bc7cd15f307937e21cf08"
+    },
+    {
+      "id": "HX08B",
+      "title": "AI数据平台如何加快AI应用",
+      "page_focus": "断点与补足",
+      "relations": "断点 补足 修复 机制 断点修复 扩散 曲面扩散",
+      "mode": "relation",
+      "observation": "左侧标出任务链断点，右侧解释记忆能力，智能体下方有向两侧展开的亮面。",
+      "use": "先锁定缺失能力再显示补足方式。无方向曲面仅标覆盖范围。",
+      "boundary": "补足不代表已经取得经营结果，扩散面不代替流程箭头。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/dd23bd67c8d14fa6b85930cbd939fba5/M3T1A669N1238906533721301119/D2F1_04_Liming%20Xie.pdf",
+      "pages": [
+        6
+      ],
+      "page_count": 9,
+      "format": "pdf",
+      "sha256": "8f38f594390478864fd4269fc8be9eaec08e00eda74372aa8154e87909205f9d"
+    },
+    {
+      "id": "HX09A",
+      "title": "油气田综合通信系统",
+      "page_focus": "照片作为局部证据",
+      "relations": "照片 图源 证明 现场证据 举证 问题 照片取证 实拍 现场照片 取证 原始照片",
+      "mode": "relation",
+      "observation": "现场损坏和线路杂乱分别放在相关问题下。",
+      "use": "查原始发布页，核验确切对象和证据强度，逐图写入所在页备注。",
+      "boundary": "同类照片不能证明特定个案，照片本身不能证明原因。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/ba4bbd749de347caabe400a08cee8ee4/M1T1A669N814066994420973837/Integrated%20Oil%20_%20Gas%20Field%20Network%20_%20the%20First%20Step%20in%20Building%20an%20Intelligent%20Oil%20_%20Gas%20Field-XuYan.pdf",
+      "pages": [
+        4
+      ],
+      "page_count": 16,
+      "format": "pdf",
+      "sha256": "08eb8ccddcd95df6e15630309cfb604574181a084c0f942866a28a02f75986c0"
+    },
+    {
+      "id": "HX09B",
+      "title": "发展数字能源产业，共建低碳智能社会",
+      "page_focus": "用现场定位机制",
+      "relations": "场景 空间 环境 位置 场景照片",
+      "mode": "relation",
+      "observation": "设备关系落在对应的现场位置。",
+      "use": "场景提供方位信息，逻辑主图解释作用。真实照片仍登记该页图源。",
+      "boundary": "与判断无关的背景省去。不沿用深色背景或炫光。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/4100a6bd2de44965afdabc6dc3d317b0/M1T1A669N743861792913264788/%5B%E5%8F%91%E5%B1%95%E6%95%B0%E5%AD%97%E8%83%BD%E6%BA%90%E4%BA%A7%E4%B8%9A_%E5%85%B1%E5%BB%BA%E4%BD%8E%E7%A2%B3%E6%99%BA%E8%83%BD%E7%A4%BE%E4%BC%9A%5D%20-%20%5B%E5%8D%8E%E4%B8%BA%E6%95%B0%E5%AD%97%E8%83%BD%E6%BA%90%E5%85%AC%E5%8F%B8%5D%20%5B%E5%89%AF%E6%80%BB%E8%A3%81%5D%20%5B%E6%96%B9%E8%89%AF%E5%91%A8%5D.pdf",
+      "pages": [
+        8
+      ],
+      "page_count": 20,
+      "format": "pdf",
+      "sha256": "270a9d3d7192e45c7252a8867c8585bbb1ddb5552e0c782a0fee53264f45f032"
+    },
+    {
+      "id": "HX11A",
+      "title": "华为亿家App与伙伴协同",
+      "page_focus": "围绕共同对象",
+      "relations": "双侧展开 协同画法 左右呼应",
+      "mode": "drawing",
+      "observation": "两侧活动向同一对象展开。",
+      "use": "只借两侧视线汇于共同对象的画法。",
+      "boundary": "构图不推断合作模式、职责或组织地位。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/032af19e32604bd9b7715f7b25cdb47e/M3T1A669N1111711490724040749/%E4%BC%99%E4%BC%B4%E8%B5%8B%E8%83%BD%E4%B8%8E%E5%8D%8F%E5%90%8C%E4%BD%9C%E6%88%98%E5%B9%B3%E5%8F%B0.pdf",
+      "pages": [
+        2
+      ],
+      "page_count": 13,
+      "format": "pdf",
+      "sha256": "57f4cd0a3bfca564075cfe2be6dc17de28e6fb77d475815399fd226f5bbff45d"
+    },
+    {
+      "id": "HX11B",
+      "title": "与伙伴共同服务客户",
+      "page_focus": "循环交点",
+      "relations": "交点 双环 循环画法",
+      "mode": "drawing",
+      "observation": "两条业务环路共用一个视觉焦点。",
+      "use": "仅在原文明确存在两条回路和真实交点时借用空间组织。",
+      "boundary": "不从岗位、合作或并列流程自动推导循环。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/5820b601138a4358a8c7766fddf624e9/M1T1A669N838101863460622472/EN%20Grow%20Together%20Win%20Future.pdf",
+      "pages": [
+        2
+      ],
+      "page_count": 7,
+      "format": "pdf",
+      "sha256": "3855d97ffc7cab2f7cbcda72f931c64cbfe7ebb0f9929ab0293ee2f3151a8eb5"
+    },
+    {
+      "id": "HX12A",
+      "title": "可信AI与公共服务智能化",
+      "page_focus": "中心主题与同级要素",
+      "relations": "中心主题 中心构成环 构成 并列要素 框架 要素 环绕 概念 辐射 中心 双侧展开 同级 同级构成 要素图",
+      "mode": "preferred",
+      "observation": "可信AI围绕同一主题展开同级要素。",
+      "use": "同样准确清楚时优先突出中心，各要素紧邻解释，可使用双侧展开或环绕。",
+      "boundary": "不用固定数量，不能把依赖、前提、先后画成同级，中心环不表示占比。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/685cb57cbf8e4281b71ed3988e9afac1/M3T1A669N1240610346528936138/AI%20_%20Digital%20Government%20Forum_Trustworthy%20AI%20Accelerating%20Intelligent%20Public%20Services.pdf",
+      "pages": [
+        3
+      ],
+      "page_count": 9,
+      "format": "pdf",
+      "sha256": "cd0171c5f189a4b141dcdaaf5aac318f3463c9570b00301923058a1112c9fb6e"
+    },
+    {
+      "id": "HX13A",
+      "title": "智能时代的伙伴合作",
+      "page_focus": "总览与后文",
+      "relations": "总览 跨页 底座 台座 图标 扩散 共同主题 总分",
+      "mode": "relation",
+      "observation": "上方一列行业图标，中间主体投向底部主题和台座。",
+      "use": "用清晰短语提供后续问题顺序。视需要借用承载面、扩散与同族符号。",
+      "boundary": "只迁移关系和局部几何，不复制暗底、光效、标识或固定三栏。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/9c74404f7b3f4d30b31075f0bf15dcc8/M3T1A669N1054037264643448995/%5BEvent%20Presentation%5D%20Ernest%20Zhang_%20Grow%20Together_%20Win%20in%20the%20Intelligent%20Era.pdf",
+      "pages": [
+        6
+      ],
+      "page_count": 10,
+      "format": "pdf",
+      "sha256": "d282af7d2dd6d46dc327e7d0d1c70c751eb5a6169ec9b9453875872b017a83bb"
+    },
+    {
+      "id": "HX13B",
+      "title": "智能时代的伙伴合作",
+      "page_focus": "展开与增量",
+      "relations": "展开 跨页 深化 机制 实例 联合创新 底座",
+      "mode": "relation",
+      "observation": "承接上一组总览中的一个主题，用分工、平台和案例展开。",
+      "use": "沿用关键词，增加原先没有解释的机制、条件、分工或证据。",
+      "boundary": "不重复总览，不为套结构补环节。",
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/9c74404f7b3f4d30b31075f0bf15dcc8/M3T1A669N1054037264643448995/%5BEvent%20Presentation%5D%20Ernest%20Zhang_%20Grow%20Together_%20Win%20in%20the%20Intelligent%20Era.pdf",
+      "pages": [
+        8
+      ],
+      "page_count": 10,
+      "format": "pdf",
+      "sha256": "d282af7d2dd6d46dc327e7d0d1c70c751eb5a6169ec9b9453875872b017a83bb"
+    }
+  ]
+}

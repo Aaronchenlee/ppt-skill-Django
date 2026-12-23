@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; base-uri 'none'; form-action 'none'">
+<title>ppt-skill-Django | 离线排版</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d45;background:#f3f5f7;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+header,main,footer{max-width:1730px;margin:auto;padding:0 4vw}header,.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding-top:26px;padding-bottom:20px}h1{font-size:24px;margin:0}h2{font-size:17px;margin:0}
+main{display:grid;grid-template-columns:minmax(275px,28%) minmax(0,1fr);gap:26px}
+textarea{display:block;resize:vertical;width:100%;min-height:320px;height:49vh;border:1px solid #c9d2da;background:#fff;border-radius:6px;margin:17px 0;padding:14px;font:14px/1.55 ui-monospace,monospace;color:#17293d}
+button{cursor:pointer;background:#fff;color:#153d69;font:inherit;font-weight:550;border:1px solid #c9d2da;border-radius:6px;padding:7px 14px}
+button:hover{border-color:#1d528e}button:disabled{cursor:default;opacity:.42}button.main{background:#153d69;border-color:#153d69;color:white}
+canvas{display:block;margin:17px 0;width:100%;height:auto;background:white;box-shadow:0 2px 15px #13263712}
+nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}footer{padding-top:22px;padding-bottom:25px}
+p,summary,footer,header span{color:#495e72}p{margin:12px 0}summary{cursor:pointer}#status{overflow-wrap:anywhere}
+#status.bad{color:#ac1322;font-weight:bold}small{font-size:14px}#index{min-width:62px;text-align:center}
+@media(max-width:900px){main{display:block}textarea{min-height:125px;height:29vh}section{margin-bottom:24px}h1{font-size:21px}}
+</style>
+<header><h1>ppt-skill-Django <span> / 离线排版</span></h1><span>所有内容仅在本机处理</span></header>
+<main>
+<section><div class="bar"><h2>页面数据</h2><button id="open">打开 JSON</button><input type="file" id="file" accept=".json,application/json" hidden></div>
+<textarea id="data" aria-label="粘贴页面 JSON" spellcheck="false"></textarea>
+<div class="bar"><button class="main" id="build">更新预览</button><button id="sample">载入示例</button></div>
+<p id="status" role="status"></p><p id="guide"></p>
+<details><summary>如何准备数据</summary>
+<p>多主体共同达成一个结果，可用 kind="brief" 和 mode="hub"。标题 title、中心对象 center、主体 items 必填。可补充 heading、centerDetail、stats、constraint、case、foundation、lead、foot、keep 和 sources。详见最后一页示例。</p>
+<p>浏览器简版接收英文键。主体可填写 art，team、person、agent、target 使用角色插图，其余角色使用语义图标。其他模式、中文键、来源原件核对或更密的页面请用本地Python入口。</p><p>框图请使用 kind="framework"，relation 从“中心构成、共同支撑、范围展开、双向交换”中选择。center 写主题、共用条件、来源或传递内容，centerDetail 可补充限定。items 中每项写 title、detail，可选 icon。双向交换仅限双方确实互传同一种内容。中心构成按先左后右排列。</p>
+<p>图标键为 strategy、collaboration、capability、value、quality、access、feedback、diagnosis、tradeoff、review、exception、innovation。没有合适的图标时省略 icon。</p>
+<p>普通对照可使用 compare 和 columns、rows。可用 icons 给每个对象配置一个图标。sequence 只用于有先后关系的阶段。只有完整保留明细、必须逐项核对时才显式使用 matrix。</p><p>整套使用同一款风格。ict 为红标题，strategy 为黑标题，bnc 预留标识空间，stage 为深色。lead、topic、foot、note 分别对应总领、章节、出处、共用条件，可省略。页面数据请使用 UTF-8 编码。</p></details></section>
+<section><div class="bar"><h2>图稿预览</h2><nav><button id="prev">上一页</button><span id="index"></span><button id="next">下一页</button></nav></div>
+<canvas id="view" width="1920" height="1080" aria-label="当前页面预览"></canvas>
+<div class="bar"><small>1920 × 1080　宽屏 16∶9</small><nav><button id="png">保存本页 PNG</button><button id="ppt" class="main">导出整套可编辑 PPTX</button></nav></div>
+</section></main>
+<footer>浏览器简版保留普通文本框、原生图形和业务分组。导出后请核对目标端的字体、换行、出处和业务判断。自定义绘图命令、复杂拓扑、实拍图、母版核对和两案对比请使用本地Python入口。</footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), ctx=$('view').getContext('2d');
+const sample={profile:'ict',pages:[
+ {kind:'framework',relation:'中心构成',title:'研发成果能否转入量产，取决于质量、成本和交付条件',lead:'试制合格只验证了产品性能，量产前还须确认批次稳定性、单位成本和交付能力。',
+ center:'能否转入量产',centerDetail:'三项均需验证',topic:'量产准备',
+ items:[{title:'质量能否稳定',icon:'quality',detail:'连续批次的良率均达到验收标准'},{title:'成本能否承受',icon:'value',detail:'按预计产量测算，单位成本不超过目标值'},{title:'交付能否兑现',icon:'review',detail:'关键件到货时间与排产节奏匹配'}],
+ note:'缺少任一项证据时，先补充验证，再提请评审。',foot:'模拟案例，仅用于展示构图。'},
+ {title:'设备故障影响不同，现场处置权限也不同',lead:'值班员先确认生产和安全影响，再决定由班组处理、调度协调或安全负责人接管。',topic:'故障处置',kind:'compare',
+ columns:['影响范围','识别依据','处置责任','恢复条件'],
+ rows:[['单台设备','一台设备告警，备用设备可接替，其他工位正常。','班组长安排切换备用设备，维修员检查原设备。','核对备用设备运行记录，确认工位恢复正常。'],
+ ['多道工序','故障波及上下游工位，原计划无法按时完成。','调度员调整生产顺序，协调上下游工位。','各工位确认物料和产能，调度员更新排产计划。'],
+ ['涉及安全','防护装置失效或安全联锁触发，存在人员风险。','值班员立即停机并上报，安全负责人接管。','安全负责人确认风险已消除，批准后方可复机。']],
+ note:'同一故障符合多种情形时，优先按涉及安全的情形处置。',foot:'虚构案例，仅供版式演示。'},
+ {title:'交接时要逐项核对处置依据和未完成事项',lead:'每个环节都要向下一位负责人交付可复核的记录。',topic:'现场交接',kind:'sequence',
+ columns:['环节','操作人','核查重点','交付记录'],rows:[['告警登记','值班员','故障涉及的工位、发生时间和现场状态。','故障登记单'],['影响研判','班组长','受影响的设备、生产计划和安全条件。','分级处置意见'],['现场处置','指定负责人','已完成的动作、尚未解决的问题和下一步安排。','处置记录'],['恢复核验','验收负责人','是否满足对应的恢复条件，遗留问题由谁跟踪。','恢复核验单']],foot:'虚构案例，仅供版式演示。'}
+ ,{kind:'brief',mode:'hub',title:'跨区交付由区域团队与调度中心共同保障',lead:'区域团队负责现场处置，调度中心根据时限安排跨区支援。',center:'按时交付',
+ heading:'围绕交付承诺明确调配责任',
+ items:[{title:'区域团队',detail:'核实现场缺口和到场期限',art:'team'},{title:'调度中心',detail:'按交付期限调配支援人员',icon:'review'}],
+ stats:[['24小时','一般工单交付时限'],['4小时','紧急工单交付时限']],constraint:{title:'授权边界',detail:'调配影响其他客户承诺时，由区域负责人决策'},
+ case:{title:'跨区支援演练',before:'分别联系',after:'统一调度',rows:[['现场人员','确认支援需求'],['区域负责人','调整现有承诺']],metric:['支援响应时间','40分钟'],note:'仅为单次演练结果'},
+ foundation:[{title:'共用排班',detail:'共享技能与可用时段',icon:'collaboration'},{title:'统一时限',detail:'以客户承诺时间为准',icon:'quality'},{title:'定期复盘',detail:'按区域核查超时原因',icon:'review'}],
+ foot:'模拟案例，数据不代表实际运营表现。'}
+]};
+function need(ok,why){if(!ok)throw Error(why)}
+function clean(v,field){
+ need(typeof v==='string'||typeof v==='number',field+'须填写文字或数值');
+ const s=String(v).trim();
+ need(s&&s.length<=1600&&!/[\x00-\x1f\uFFFE\uFFFF\uD800-\uDFFF]/u.test(s),field+'为空、包含换行或字符异常');
+ return s;
+}
+function skin(profile){
+ need(['ict','strategy','bnc','stage'].includes(profile),'未知的 profile');
+ const b=profile==='bnc',s=profile==='stage';
+ return {l:b||s?92:88,tx:b?203:s?92:88,titleSize:b?48:54,ty:b?104:s?111:118,leadY:b?185:s?181:190,
+   bottom:b?949:s?975:988,fy:b?982:s?1034:1036,bg:s?'0C1C31':'FFFFFF',ink:s?'FFFFFF':'202020',
+   muted:s?'C7D2E1':'555555',tone:s?'203753':b?'EEF3F9':'F2F2F2',head:s?'315172':b?'DCEAF6':'E5E8EA',
+   title:profile==='ict'?'C7000B':s?'FFFFFF':b?'153D69':'000000',strong:s?'FFC000':b?'154D83':'202020'};
+}
+function family(z,b){return (b?'700 ':'400 ')+z+'px Arial,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif'}
+function lengthOf(text,z,b=false){ctx.font=family(z,b);return ctx.measureText(text).width}
+function wrap(t,w,z,b){
+ const bits=t.match(/[A-Za-z0-9]+(?:[.:,%/+-][A-Za-z0-9]+)*[%％]?|./gu);
+ let line='',out=[];
+ for(const bit of bits){
+   if(lengthOf(line+bit,z,b)>w-5){
+     let carry='';
+     if(/^[，。；：、？！”）】》％%]/.test(bit)||/[“（【《]$/.test(line)){
+       const old=line.match(/[A-Za-z0-9.,%]+$|.$/u); carry=old?old[0]:'';line=line.slice(0,line.length-carry.length);
+     }
+     need(line.trim(),'术语过长，无法在单格内完整排版。请调整字段或拆页。');
+     out.push(line.trim());line=carry;
+   }
+   line+=bit;
+ }
+ if(line.trim())out.push(line.trim());
+ // Balance short two-line statements, preferring a natural clause break.
+ if(out.length===2&&bits.length<125){
+   let score=Infinity;
+   for(let i=1;i<bits.length;i++){
+     const first=bits.slice(0,i).join('').trim(),last=bits.slice(i).join('').trim();
+     if(!first||!last||/^[，。；：、？！”）】》％%]/.test(last)||/[“（【《]$/.test(first))continue;
+     const l=lengthOf(first,z,b),r=lengthOf(last,z,b);
+     if(Math.max(l,r)>w-5)continue;
+     const cost=Math.abs(l-r)-(/[，、；：。]$/.test(first)?z*4:0)+(r>l?z:0);
+     if(cost<score){score=cost;out=[first,last]}
+   }
+ }
+ need(out.every(r=>lengthOf(r,z,b)<=w),'请缩短过长的名称或调整表头。');
+ return out;
+}
+// The two paths per icon and neutral finish colors match the bundled Sheet renderer.
+// Contours are fixed local data. No external path, filename, or markup is accepted.
+const contours={"strategy":["M24 4C35 4 44 13 44 24C44 35 35 44 24 44C13 44 4 35 4 24C4 13 13 4 24 4ZM24 4L24 8M44 24L40 24M24 44L24 40M4 24L8 24","M34 14L28 28L14 34L20 20ZM20 20L28 28"],"collaboration":["M11 24C5 24 5 33 11 33C17 33 17 24 11 24ZM3 42L3 40C3 31 19 31 19 40L19 42M37 24C31 24 31 33 37 33C43 33 43 24 37 24ZM29 42L29 40C29 31 45 31 45 40L45 42M5 21Q6 15 11 12M37 12Q42 15 43 21M21 42Q24 43 27 42","M24 4C18 4 18 13 24 13C30 13 30 4 24 4ZM16 22L16 20C16 11 32 11 32 20L32 22"],"capability":["M24 29Q15 23 4 25L4 40Q15 38 24 44Q33 38 44 40L44 25Q33 23 24 29L24 44","M6 11L24 4L42 11L24 18ZM13 14L13 19Q24 25 35 19L35 14M42 11L42 19"],"value":["M4 27L10 27L10 41L4 41ZM10 29L15 27L25 27C29 27 29 33 25 33L18 33M25 33L39 26C43 24 46 29 42 32L28 42Q26 44 22 43L10 39","M14 10L19 4L33 4L38 10L26 22ZM23 4L21 10L26 22L31 10M14 10L21 10L31 10L29 4M31 10L38 10"],"quality":["M24 4C32 4 38 10 38 18C38 26 32 32 24 32C16 32 10 26 10 18C10 10 16 4 24 4ZM13 27L7 41L15 38L19 44L24 32L29 44L33 38L41 41L35 27","M24 10L26.5 15L32 16L28 20L29 25L24 22.5L19 25L20 20L16 16L21.5 15Z"],"access":["M13 19L13 15C13 1 35 1 35 15L35 19M11 19L37 19Q41 19 41 23L41 36Q41 43 24 43Q7 43 7 36L7 23Q7 19 11 19Z","M24 25C19 25 19 32 24 32C29 32 29 25 24 25ZM24 32L24 37"],"feedback":["M34 22L34 10Q34 6 30 6L8 6Q4 6 4 10L4 22Q4 26 8 26L10 26L10 33L18 26L30 26Q34 26 34 22ZM12 13L26 13M12 19L21 19","M34 17L40 17Q44 17 44 21L44 33Q44 37 40 37L38 37L38 43L30 37L21 37Q17 37 17 33L17 31"],"diagnosis":["M23 10L23 18L8 18L8 27M23 18L31 18L31 21M18 4L28 4L28 10L18 10ZM4 27L12 27L12 35L4 35ZM28 28L34 28L34 34L28 34Z","M31 21C36.52 21 41 25.48 41 31C41 36.52 36.52 41 31 41C25.48 41 21 36.52 21 31C21 25.48 25.48 21 31 21ZM38 38L44 44"],"tradeoff":["M24 4L24 8M24 14L24 39L18 39L15 43L33 43L30 39L24 39M24 8C20 8 20 14 24 14C28 14 28 8 24 8ZM7 11L21 11M27 11L41 11","M3 27L10 11L17 27L3 27C4 35 16 35 17 27M31 27L38 11L45 27L31 27C32 35 44 35 45 27"],"review":["M17 39L9 39Q5 39 5 35L5 17L39 17L39 20M5 17L5 12Q5 8 9 8L35 8Q39 8 39 12L39 17M14 4L14 12M30 4L30 12M12 24L17 24M12 31L15 31","M33 22C39.08 22 44 26.92 44 33C44 39.08 39.08 44 33 44C26.92 44 22 39.08 22 33C22 26.92 26.92 22 33 22ZM33 27L33 33L38 36"],"exception":["M21 7Q24 2 27 7L44 36Q47 41 41 41L7 41Q1 41 4 36Z","M24 16L24 27M24 32C22.5 32 22.5 34.5 24 34.5C25.5 34.5 25.5 32 24 32Z"],"innovation":["M18 34Q18 31 15 28C6 17 14 6 24 6C34 6 42 17 33 28Q30 31 30 34ZM18 39L30 39M21 44L27 44M4 19L7 19M41 19L44 19M7 7L10 10M38 10L41 7","M18 18L24 24L30 18M24 24L24 34"]};
+const finishes={"ict":["FFFFFF","E8EBEE","ADB4BC","858F99","D5DCE3"],"strategy":["FFFFFF","EBEBEB","B9BBBD","8A8E92","D9DCDF"],"bnc":["FFFFFF","E4EFFA","9DB9D4","6687AD","BDD4EB"],"stage":["536F91","253E5A","7998B7","8EB3D9","6F94BC"]};
+const frameworkRules={
+ '中心构成':'同一主题与独立要素。没有先后关系，不表示数量或权重。',
+ '范围展开':'宽端只覆盖适用对象。展开范围不代表流量或时序。',
+ '共同支撑':'底面上的条件须适用于上方所有对象。',
+ '双向交换':'双方传递的内容应相同。两向内容或条件不同，用完整工具分开画。'
+};
+function consultIcon(add,profile,kind,x,y,d,on){
+   const k=d/48,a=skin(profile),accent=profile==='stage'?'FFC000':profile==='bnc'?'154D83':profile==='strategy'?'202020':'C7000B';
+   contours[kind].forEach((raw,i)=>{
+     const commands=raw.match(/[MLQCZ][^MLQCZ]*/g).map(c=>[c[0],...(c.slice(1).match(/[\d.]+/g)||[]).map(Number).map(v=>k*v)]);
+     add({x:x-d/2,y:y-d/2,w:d,h:d,commands,name:'图标 '+kind,stroke:{color:on&&i?accent:(profile==='stage'?a.ink:'42474C'),width:1.9*k}});
+   });
+ }
+// Prefer a diagram in which short data pairs and evidence stay with each subject.
+// Reserve tabular lookup for users explicitly requesting it.
+function subjects(p,profile,cols,rows,seq,focus,opts){
+ const {a,top,bottom,left,width,group,text,add,rect}=opts;
+ const icons=p.icons;
+ if(icons!=null)need(Array.isArray(icons)&&icons.length===rows.length&&icons.every(x=>typeof x==='string'&&Object.hasOwn(contours,x)),
+   'icons 需要为每个对象提供一个有效的图标名，也可以省略整组图标。');
+ const count=rows.length, dx=width/count, room=dx-Math.min(66,dx*.13);
+ if(room<155)return false;
+ const head=seq?86:72, accent=profile==='stage'?'FFC000':profile==='strategy'?'202020':profile==='bnc'?'154D83':'C7000B';
+ const iconSpace=icons?58:0;
+ for(const z of [28,26,24]){
+   if(lengthOf(cols[0],z)>width-10||rows.some(r=>lengthOf(r[0],z+6,true)+iconSpace+(seq?84:15)>dx))continue;
+   if(cols.slice(1).some(c=>lengthOf(c,z,true)>room-4))continue;
+   const demand=cols.map((c,j)=>Math.max(lengthOf(c,z,true),...rows.map(r=>lengthOf(r[j],z+7,true)))+12);
+   let sections=[],height=0;
+   for(let j=1;j<cols.length;){
+     let end=j+1;
+     while(end<cols.length&&(end-j+1)*(Math.max(...demand.slice(j,end+1))+20)<=room+20)end++;
+     const tw=(room+20)/(end-j)-20, fields=rows.map(r=>r.slice(j,end).map((value,k)=>{
+       const key=cols[j+k],metric=/\d/.test(value)&&lengthOf(value,z+7,true)<=Math.min(270,tw-10);
+       const size=metric?z+7:z,lines=wrap(value,tw,size,metric);
+       return {key,metric,size,lines,h:42+lines.length*size*1.4};
+     }));
+     const h=Math.max(...fields.flat().map(f=>f.h));
+     sections.push({fields,h,tw});
+     height+=h;j=end;
+   }
+   const slack=bottom-top-50-head-height;
+   if(slack<sections.length*17)continue;
+   const spacing=slack/(sections.length+1);
+   group('对象');
+   text(cols[0],left,top+z,width,z,a.muted,false,true);
+   rows.forEach((r,i)=>{
+     group(r[0]);
+     const x=left+dx*(i+.5),ty=top+50+spacing*.35,tx=x+iconSpace/2;
+     const ink=focus===i?accent:a.ink, glyph=z+6;
+     if(seq)rect(x-dx/2+4,ty,dx-8,head,a.head,i===0?'first':i===count-1?'last':'middle');
+     if(icons)consultIcon(add,profile,icons[i],x-lengthOf(r[0],glyph,true)/2-30,ty+head/2,48,focus===i);
+     text(r[0],tx-(dx-iconSpace-12)/2,ty+head/2+glyph*.34,dx-iconSpace-12,glyph,ink,true,true);
+     let cursor=ty+head+spacing;
+     sections.forEach(section=>{
+       const facts=section.fields[i];
+       facts.forEach((f,j)=>{
+         const start=x-room/2+j*(section.tw+20);
+         text(f.key,start,cursor+z,section.tw,z,a.muted,!f.metric,true);
+         f.lines.forEach((line,k)=>text(line,start,cursor+42+f.size*(1+k*1.4),section.tw,f.size,f.metric?ink:a.ink,f.metric,true));
+       });
+       cursor+=spacing+section.h;
+     });
+   });
+   return true;
+ }
+ return false;
+}
+// One semantic page, including its evidence and scope, in the offline browser.
+function briefData(p){
+ const allowed=(v,fields,at)=>{
+   need(v&&typeof v==='object'&&!Array.isArray(v),at+'须为对象');
+   for(const key of Object.keys(v))need(fields.split(' ').includes(key),at+'存在未支持的字段 '+key+'。请用本地Python入口处理完整数据。');
+ };
+ const rows=(v,max,key)=>{need(Array.isArray(v)&&v.length<=max,key+'应为数组，最多 '+max+' 项。超出请拆页或使用本地Python入口。');return v};
+ const val=(x,key)=>x==null||x===''?'':clean(x,key);
+ const pair=(v,keys,name)=>{
+   if(!Array.isArray(v)){allowed(v,keys.join(' '),name);v=keys.map(k=>v[k])}
+   need(v.length===keys.length,name+'字段数量不符');
+   return v.map((s,i)=>clean(s,name+'.'+keys[i]));
+ };
+ allowed(p,'kind mode relation title lead heading center centerDetail items stats case constraint foundation sources foot keep topic','brief');
+ need(p.mode==null||p.relation==null,'mode 和 relation 请只保留一项。');
+ for(const rel of [p.mode,p.relation])need(rel==null||['hub','中心构成','多主体共同实现业务结果','共同目标','主图与佐证'].includes(rel),'浏览器简版仅支持 brief 的 hub 模式，其他复合关系请使用本地Python入口。');
+ const artNames='team person agent target platform data process shield finance product network building'.split(' ');
+ function item(o,key,role=false){
+   if(typeof o==='string'){
+     const at=o.indexOf('：');
+     o=at>0?{title:o.slice(0,at),detail:o.slice(at+1)}:{title:o};
+   }
+   allowed(o,'title detail icon'+(role?' art op value subject action':''),key);
+   let t=o.title;
+   if('subject' in o||'action' in o){
+     need(!t,'title 与 subject 不能同时填写。');
+     const name=clean(o.subject,key+'.subject'),act=val(o.action,key+'.action');
+     t=act.startsWith(name)?act:name+(/[a-zA-Z]$/.test(name)&&/^[a-zA-Z]/.test(act)?' ':'')+act;
+   }
+   const title=clean(t,key+'.title'),detail=val(o.detail,key+'.detail');
+   let icon=val(o.icon,key+'.icon');
+   const art=val(o.art,key+'.art');
+   if(icon==='access'&&/协同|合作|协作|联动/.test(title)&&!/访问|权限|授权|权责|边界/.test(title))icon='collaboration';
+   if(icon==='collaboration'&&/权限|授权|权责|边界/.test(title))icon='access';
+   need(!icon||!art,'同一对象的 icon 和 art 只选一种。');
+   need(!icon||Object.hasOwn(contours,icon),'无法识别图标 '+icon);
+   need(!art||artNames.includes(art),'无法识别角色插图 '+art);
+   need(!val(o.value,'value')&&!val(o.op,'op'),'算式请用Python入口。');
+   return {title,detail:detail===title?'':detail,icon,art};
+ }
+ const items=rows(p.items,6,'items').map(o=>item(o,'items',true));
+ need(items.length,'至少填写一个主体。');
+ const stats=rows(p.stats??[],5,'stats').map(r=>pair(r,['value','label'],'stats'));
+ const base=rows(p.foundation??[],6,'foundation').map(r=>item(r,'foundation'));
+ const limit=p.constraint==null?null:item(p.constraint,'constraint');
+ const focus=clean(p.center,'center'),detail=val(p.centerDetail,'centerDetail'),heading=val(p.heading,'heading');
+ let proof=null;
+ if(p.case!=null){
+   const c=p.case;
+   allowed(c,'title before after rows metric note','case');
+   proof={title:clean(c.title,'案例标题'),before:val(c.before,'前'),after:val(c.after,'后'),
+     rows:rows(c.rows??[],12,'case.rows').map(r=>pair(r,['role','task'],'case.rows')),
+     metric:c.metric==null||Array.isArray(c.metric)&&!c.metric.length?[]:pair(c.metric,['label','value'],'case.metric'),
+     note:val(c.note,'案例限定')};
+   need(!!proof.before===!!proof.after,'案例前、后值须成对给出。');
+   need(!proof.before||proof.before!==proof.after,'案例前后值相同，无法表示变化。');
+   need(proof.rows.every(([label,task])=>label!==task),'分工中的主体与任务不能相同。');
+   need(proof.rows.length||proof.before||proof.metric.length,'案例缺少可核对的证据。');
+ }
+ const refs=new Map();
+ for(const row of rows(p.sources??[],32,'sources')){
+   const parts=['use','id','pages'];
+   if(!Array.isArray(row))allowed(row,parts.join(' '),'sources');
+   const values=Array.isArray(row)?row:parts.map(k=>row[k]);
+   need(values.length===3,'来源需要用途、编号和页码。');
+   const use=clean(values[0],'来源用途'),id=clean(values[1],'来源编号');
+   need(![use,id].some(v=>/^(?:待补|待查|未知|TBD|N\/A|\?+|-+)$/i.test(v)),'请写明来源编号和用途。');
+   const pages=[].concat(values[2]).flatMap(v=>clean(v,'页码').split(/[、，,]/)).map(number=>{
+     const m=number.match(/^\s*(?:第|pp?\.?)?\s*([1-9][0-9]*)\s*(?:[-—–至~]\s*([1-9][0-9]*)\s*)?页?\s*$/i);
+     need(m&&(!m[2]||Number(m[1])<=Number(m[2])),'来源请填写实际页码或升序范围，如3、11–12、17。');
+     return m[1]+(m[2]?'–'+m[2]:'');
+   });
+   need(pages.length,'请给出来源页码。');
+   const label=id+'('+pages.join('、')+')';
+   if(!refs.has(use))refs.set(use,[]);
+   need(!refs.get(use).includes(label),'来源重复，请删除重复项。');refs.get(use).push(label);
+ }
+ const sources=Array.from(refs,([use,labels])=>use+' '+labels.join('、'));
+ const foot=[...sources,val(p.foot,'foot')].filter(Boolean).join('　');
+ need(!/(?:页码|出处|来源|引用).{0,5}见.{0,3}(?:正文|旁注|旁标|上文|下方|图中|图旁)/.test(foot),'请将来源及页码写入 sources。');
+ const body=[focus,detail,heading,...stats.flat(),...[...items,...base,...(limit?[limit]:[])].flatMap(o=>[o.title,o.detail]),
+   ...(proof?[proof.title,proof.before,proof.after,...proof.rows.flat(),...proof.metric,proof.note]:[])].filter(Boolean);
+ return {focus,detail,heading,items,stats,base,limit,proof,foot,body};
+}
+function drawBrief(info,profile,tools,size,caseWidth){
+ const {a,top,bottom,left,width,group,add,text,plane,disc,gradient,terrace,hub,plinth,wings,accent,icon}=tools;
+ const {focus,detail,heading,items,stats,base,limit,proof}=info;
+ const [white,light,silver,edge]=finishes[profile];
+ const middle=left+width/2,body=size+1,head=size+5;
+ const pale=gradient(true,[0,white],[1,light]),gray=gradient(false,[0,light],[1,silver]);
+ const room='本页内容超出可用空间，保留关键口径后精简文字，或用本地Python入口重排。';
+ const measure=(s,z,b=false)=>Math.ceil(lengthOf(s,z,b));
+ const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter('zh',{granularity:'word'}):null;
+ function lines(s,w,z,b=false){
+   if(!s)return [];
+   need(w>=z*2,room);
+   let rows=wrap(s,w,z,b);
+   if(rows.length===2&&segmenter){
+     let best=Infinity;
+     for(const part of segmenter.segment(s)){
+       const first=s.slice(0,part.index).trim(),second=s.slice(part.index).trim();
+       if(!first||!second||/^[，。；：、？！”）】》％%]/.test(second)||/[“（【《]$/.test(first))continue;
+       if(/[a-zA-Z0-9，,.%]$/.test(first)&&/^[-–—+,.0-9%a-zA-Z]/.test(second))continue;
+       const l=measure(first,z,b),r=measure(second,z,b);
+       if(Math.max(l,r)>w-5||Math.min(l,r)<1.5*z)continue;
+       const cut=first.slice(-1)+second[0];
+       const splitWord=/^(?:归集|管控|重构|协同|分配|调拨|交付|职责|运行|运营|统一|数据|角色|语境|战略|决策|因素|客户|责任|负责人|成本|依据)$/.test(cut);
+       const clause=/[，、；：。]$/.test(first)||/^(?:并|和|与|或|确保|共同|统一|按|针对|归集|安排|用于|同时|以及)/.test(second);
+       const cost=Math.abs(l-r)+z*((splitWord?8:0)-(clause?3:0)+(r>l?1:0));
+       if(cost<best){best=cost;rows=[first,second]}
+     }
+   }
+   need(rows.length<=2&&rows.every(r=>rows.length===1||[...r].length>1),room);
+   return rows;
+ }
+ // All coordinates are centers of content areas, not text baselines.
+ function draw(arr,x,y,w,z,b=false,c=a.ink,align=true){
+   arr.forEach((t,j)=>text(t,x-w/2,y+z*(.34+(j-(arr.length-1)/2)*1.43),w,z,c,b,align));
+ }
+ function box(x,y,w,h,fill,name){add({x,y,w,h,fill,name})}
+ function graphic(label){
+   for(const [pattern,k] of [[/权限|权责|授权|合规|防护|边界|准入/,'access'],[/目标|聚焦|战略|方向/,'strategy'],[/协同|人力|团队|人员|协作/,'collaboration'],
+     [/能力|知识|复用|技能/,'capability'],[/价值|成本|收[益入]|利[润差]/,'value'],[/质[检量]|验收/,'quality'],[/风险|异常/,'exception'],
+     [/取舍|分配|配置|权衡|产能/,'tradeoff'],[/复盘|周期|监测/,'review'],[/创新|智能/,'innovation']])
+       if(pattern.test(label))return k;
+   return '';
+ }
+ function visual(o){
+   if(o.art)return o.art;
+   if(o.icon)return '';
+   if(/智能体|agent/i.test(o.title))return 'agent';
+   if(/人员|团队|一线|员工|协同|专家/.test(o.title))return 'team';
+   return '';
+ }
+ // Scale decorative depth and silhouettes as a unit. None of the drawings are bitmaps.
+ function role(o,x,y,d){
+   const k=visual(o);
+   const mark=o.icon||({platform:'capability',data:'diagnosis',process:'review',shield:'access',finance:'value',product:'quality',network:'collaboration',building:'strategy'})[k]||graphic(o.title);
+   if(!k&&!mark)return;
+   const steel=gradient(true,[0,'9FAFBE'],[1,'354757']);
+   const red=gradient(true,[0,profile==='ict'?'F14449':accent],[1,profile==='ict'?'A8000E':accent]);
+   const pt=(cx,cy,r,fill,name)=>disc(cx,cy,r,r,fill,name);
+   if(k==='target'){
+     const cx=x-.05*d,cy=y+.06*d;
+     [.8,.69,.512,.4,.24].forEach((r,j)=>pt(cx,cy,r*d,[steel,pale,steel,pale,red][j],'目标'));
+     plane(cx-.025*d,cy-.54*d,d*.57,d*.57,[['M',.04,1],['L',0,.93],['L',.6,.33],['L',.59,.18],['L',.81,0],['L',.81,.16],['L',1,.16],['L',.8,.37],['L',.67,.37],['Z']],red,'目标');
+     return;
+   }
+   plinth(x,y+d*.31,d*1.62);
+   if(k==='team'||k==='person'){
+     function person(dx,dy,f,lead){
+       const w=.6*d*f,h=.45*d*f,cx=x+d*dx,cy=y+d*dy;
+       pt(cx,cy-h*.87,d*.338*f,lead?red:steel,'人员');
+       plane(cx-w/2,cy-h*.48,w,h,[['M',0,.91],['Q',.05,.01,.5,0],['Q',.95,.01,1,.91],['Q',.5,1,0,.91],['Z']],lead?red:gray,'人员');
+       if(lead)plane(cx-w*.15,cy-h*.465,w*.3,h*.42,[['M',0,0],['L',1,0],['L',.5,1],['Z']],pale,'人员');
+     }
+     if(k==='team'){person(-.39,.018,.78,false);person(.39,.018,.78,false)}
+     person(0,.074,1,true);
+   }else if(k==='agent'){
+     [steel,red,pale].forEach((f,j)=>plane(x-d*.52,y+d*(.083-j*.054),1.04*d,d*.28,[['M',0,.43],['L',.5,0],['L',1,.43],['L',1,.59],['L',.5,1],['L',0,.59],['Z']],f,'智能体底座'));
+     const tile=[['M',.15,0],['L',.85,0],['Q',1,0,1,.18],['L',1,.82],['Q',1,1,.85,1],['L',.15,1],['Q',0,1,0,.82],['L',0,.18],['Q',0,0,.15,0],['Z']];
+     plane(x-d*.378,y-d*.5,d*.79,d*.65,tile,gray,'智能体');
+     plane(x-d*.378,y-d*.48,d*.73,d*.603,tile,steel,'智能体');
+     pt(x+d*.284,y-d*.438,d*.054,red,'智能体');
+     if(d>=64)draw(['AI'],x,y-d*.165,d*.65,Math.round(d*.29),true,'FFFFFF');
+     else [-1,1].forEach(i=>pt(x+d*i*.13,y-d*.17,d*.085,pale,'智能体'));
+   }else icon(mark,x,y-d*.12,d*.82,true);
+ }
+ let upper=top,lower=bottom;
+ if(stats.length){
+   const fs=body,vs=head+10,space=stats.length>3?20:34;
+   const roomX=width-2*space-(stats.length-1)*space;
+   const req=stats.map(([v,t])=>measure(v,vs,true)+measure(t,fs,true)+36),sum=req.reduce((a,b)=>a+b);
+   const flat=sum<roomX;
+   const slot=roomX/stats.length;
+   const data=stats.map(([v,t],j)=>{
+     const w=flat?req[j]+(roomX-sum)/stats.length:slot;
+     need(measure(v,vs,true)+8<=w,room);
+     return {v,w,rows:lines(t,w,fs,true)};
+   });
+   const h=flat?95:74+Math.max(...data.map(o=>o.rows.length))*fs*1.45;
+   group('调查与口径');box(left,upper,width,h,pale,'数据背景');
+   let x=left+space;
+   data.forEach(({w,v,rows})=>{
+     const num=measure(v,vs,true)+10;
+     if(flat){
+       const total=num+measure(rows[0],fs,true)+30;
+       const start=x+(w-total)/2;
+       draw([v],start+num/2,upper+h/2,num,vs,true,accent);
+       draw(rows,start+(total+num+15)/2,upper+h/2,total-num-15,fs,true);
+     }else{
+       draw([v],x+w/2,upper+32,w,vs,true,accent);
+       draw(rows,x+w/2,upper+60+fs*rows.length*.72,w,fs,true);
+     }
+     x+=w+space;
+   });
+   upper+=h+22;
+ }
+ if(base.length){
+   const w=(width-230)/base.length-18;
+   const packs=base.map(o=>{
+     const mark=o.icon||graphic(o.title),space=mark?52:0;
+     return {mark,space,title:lines(o.title,w-space,head-1,true),desc:lines(o.detail,w,size)};
+   });
+   const ht=Math.max(...packs.map(r=>r.title.length))*(head-1)*1.44,hd=Math.max(...packs.map(r=>r.desc.length))*size*1.45;
+   const h=ht+hd+(hd?62:49);lower-=h;
+   group('共同支撑');terrace(lower,h);
+   packs.forEach((r,j)=>{
+     const x=middle+(j-(base.length-1)/2)*(w+18);
+     const start=x+r.space/2;
+     const t=lower+17+ht/2;
+     if(r.mark)icon(r.mark,x-Math.max(...r.title.map(s=>measure(s,head-1,true)))/2-5,t,41,true);
+     draw(r.title,start,t,w-r.space,head-1,true);
+     draw(r.desc,x,lower+ht+31+r.desc.length*size*.72,w,size,false,a.ink);
+   });
+   lower-=22;
+ }
+ need(lower-upper>=183,room);
+ const end=left+width,mainW=width-(proof?caseWidth+35:0),cx=left+mainW/2;
+ if(proof){
+   const c=proof,w=caseWidth-56,x=end-caseWidth/2;
+   const units=[];
+   const one=(text,size,b,ink=a.ink)=>{
+     const arr=lines(text,w,size,b);
+     units.push([arr.length*size*1.44,ty=>draw(arr,x,ty,w,size,b,ink)]);
+   };
+   one(c.title,head+2,true);
+   if(c.before){
+     const z=head+4,l=measure(c.before,z,true)+14,r=measure(c.after,z,true)+14;
+     const arrow=Math.min(77,w-l-r-32);
+     need(arrow>35,'案例前后值过长，保留简要的前、后口径。');
+     units.push([55,ty=>{
+       const start=x-(l+r+arrow+32)/2;
+       draw([c.before],start+l/2,ty,l,z,true);
+       draw([c.after],start+l+arrow+32+r/2,ty,r,z,true);
+       plane(start+l+16,ty-22,arrow,44,[['M',0,.26],['L',.66,.26],['L',.66,0],['L',1,.5],['L',.66,1],['L',.66,.74],['L',0,.74],['Z']],
+         gradient(false,[0,white],[.85,silver],[1,edge]),'前后变化');
+     }]);
+   }
+   if(c.rows.length){
+     const labels=Math.max(...c.rows.map(([t])=>measure(t,body,true)))+12;
+     const gap=23,avail=w-labels-gap;
+     const parts=c.rows.map(([t,v])=>({t,v:lines(v,avail,body)}));
+     const rhs=Math.max(...parts.flatMap(r=>r.v.map(s=>measure(s,body))))+6;
+     const left=x-(labels+gap+rhs)/2;
+     const h=parts.reduce((sum,k)=>sum+k.v.length*body*1.46+5,0);
+     units.push([h,ty=>{
+       let y=ty-h/2;
+       for(const r of parts){
+         const dy=r.v.length*body*1.46+5;
+         draw([r.t],left+labels/2,y+dy/2,labels,body,true,a.ink,'end');
+         draw(r.v,left+labels+gap+rhs/2,y+dy/2,rhs,body,false,a.ink,false);
+         y+=dy;
+       }
+     }]);
+   }
+   if(c.metric.length){
+     const [lbl,v]=c.metric,z=head+9;
+     const l=measure(lbl,head,true)+10,r=measure(v,z,true)+12;
+     if(l+r+12>w){one(lbl,head,true);one(v,z,true,accent)}
+     else units.push([z*1.42,ty=>{
+       draw([lbl],x-(r+12)/2,ty,l,head,true);
+       draw([v],x+(l+12)/2,ty,r,z,true,accent);
+     }]);
+   }
+   if(c.note)one(c.note,Math.max(19,size-4),false,a.muted);
+   const gap=(lower-upper-units.reduce((s,[h])=>s+h,0))/(units.length+1);
+   need(gap>=10,room);
+   group('旁证与限定');box(end-caseWidth,upper,caseWidth,lower-upper,pale,'案例背景');
+   let y=upper+gap;
+   for(const [h,fn] of units){fn(y+h/2);y+=gap+h}
+ }
+ if(heading){
+   group('主图标题');
+   const arr=lines(heading,mainW,head+5,true);
+   const h=arr.length*(head+5)*1.43;
+   const parts=heading.match(/^(.+?(?:转向|走向|转为|转到|迈向))(.+)$/);
+   if(parts&&arr.length===1&&measure(heading,head+5,true)+28<mainW){
+     const w1=measure(parts[1],head+5,true)+8,w2=measure(parts[2],head+5,true)+8;
+     draw([parts[1]],cx-w2/2,upper+h/2,w1,head+5,true);
+     draw([parts[2]],cx+w1/2,upper+h/2,w2,head+5,true,accent);
+   }else draw(arr,cx,upper+h/2,mainW,head+5,true);
+   upper+=h+8;
+ }
+ if(limit){
+   group('共同约束');
+   const mark=limit.icon||graphic(limit.title),space=mark?64:0;
+   const roomW=mainW-24-space,labels=lines(limit.title,roomW-24,head,true);
+   const lw=Math.max(...labels.map(t=>measure(t,head,true)))+8;
+   const vals=limit.detail?lines(limit.detail,roomW-lw-24,body):[];
+   const rw=vals.length?Math.max(...vals.map(t=>measure(t,body)))+6:0;
+   const start=cx-(lw+rw+(vals.length?24:0)+space)/2;
+   need(lw+rw+(vals.length?24:0)<=roomW,room);
+   const h=Math.max(54,labels.length*head*1.43,vals.length*body*1.43);
+   const ty=lower-h/2-11;
+   if(mark)icon(mark,start+25,ty,51,true);
+   draw(labels,start+space+lw/2,ty,lw,head,true);
+   draw(vals,start+space+lw+24+rw/2,ty,rw,body,false,a.ink,false);
+   lower-=h+30;
+ }
+ // One center is shared by all parties. A single party has only one connecting wing.
+ const height=lower-upper,cy=(upper+lower)/2,single=items.length===1;
+ const d=Math.min(432,height*.918,mainW*(single?.38:.278)),wide=1.5*d;
+ need(d>=168,room);
+ const mx=single?left+mainW*.686:cx;
+ const labelWidth=d*.715,core=lines(focus,labelWidth,head+4,true),sub=lines(detail,labelWidth,body);
+ const th=core.length*(head+4)*1.44+sub.length*body*1.44+(sub.length?9:0);
+ need(th<=d*.603,room);
+ group('共同目标');
+ wings(wide,d*.78,mx,cy,single);hub(mx,cy,d);
+ const target=Math.min(105,d*.345,d*.72-th-12);
+ if(target>=54)role({art:'target'},mx,cy-th/2-4,target);
+ const ay=cy-th/2+(target>=54?target/2+8:0);
+ draw(core,mx,ay+core.length*(head+4)*.72,labelWidth,head+4,true,sub.length?accent:a.ink);
+ if(sub.length)draw(sub,mx,ay+th-sub.length*body*.72,labelWidth,body);
+ function stack(rows,x,w){
+   if(!rows.length)return;
+   const packs=rows.map(r=>{
+     const t=lines(r.title,w,head,true),desc=lines(r.detail,w,body);
+     return {r,t,desc,h:t.length*head*1.44+desc.length*body*1.44+(desc.length?9:0)};
+   });
+   const cellH=height/rows.length;
+   const free=cellH-Math.max(...packs.map(e=>e.h))-(rows.length>1?14:4);
+   need(free>=0,room);
+   const art=Math.min(w*.5,free-13,rows.length>1?90:193);
+   packs.forEach((pack,i)=>{
+     const {r,t,desc,h}=pack;
+     const show=visual(r)||r.icon||graphic(r.title),slot=show&&art>=46?art+13:0;
+     need(slot||!r.art&&!r.icon,room);
+     const y=upper+cellH*(i+.5)-(h+slot)/2;
+     group('主体 · '+r.title);
+     if(slot)role(r,x,y+art/2,art);
+     draw(t,x,y+slot+t.length*head*.72,w,head,true);
+     if(desc.length)draw(desc,x,y+slot+h-desc.length*body*.72,w,body);
+   });
+ }
+ const roomW=mx-wide/2-left-13,split=Math.ceil(items.length/2);
+ stack(items.slice(0,split),left+roomW/2,roomW);
+ stack(items.slice(split),left+mainW-roomW/2,roomW);
+}
+
+function drawFramework(p,profile,relation,items,focus,opts){
+ const {a,top,bottom,left,width,group,text,add}=opts;
+ const [white,light,silver,edge,tint]=finishes[profile];
+ const accent=profile==='stage'?'FFC000':profile==='bnc'?'154D83':profile==='strategy'?'202020':'C7000B';
+ const mid=960, cy=(top+bottom)/2, height=bottom-top;
+ const center=clean(p.center,'中心判断或交换内容'), detail=p.centerDetail?clean(p.centerDetail,'中心限定'):'';
+ const gradient=(vertical,...stops)=>({vertical,stops});
+ function plane(x,y,w,h,cmd,fill,name){
+   const commands=cmd.map(([op,...pts])=>[op,...pts.map((v,k)=>v*(k%2?h:w))]);
+   add({x,y,w,h,commands,fill,name});
+ }
+ function disc(x,y,w,h,fill,name){
+   add({x:x-w/2,y:y-h/2,w,h,oval:true,fill,name});
+ }
+ const icon=(...args)=>consultIcon(add,profile,...args);
+ function plinth(x,bottomY,w){
+   const h=w*.19, y=bottomY-h*.54;
+   const metal=gradient(false,[0,silver],[.2,light],[.42,white],[.77,silver],[.92,edge,.78],[1,silver]);
+   disc(x,y+.59*h,w,.82*h,metal,'椭圆台座');
+   disc(x,y+.502*h,w,.828*h,metal,'椭圆台座');
+   disc(x,y+.427*h,w,.854*h,gradient(true,[0,silver,.92],[.38,light],[.82,white],[1,light]),'椭圆台座');
+   disc(x,y+.434*h,w*.946,.704*h,gradient(true,[0,light],[.76,white],[1,light]),'椭圆台座');
+ }
+ function hub(x,y,d){
+   disc(x,y,d,d,gradient(true,[0,light],[.52,white],[1,silver,.76]),'中心环');
+   disc(x,y,d*.916,d*.916,gradient(true,[0,silver,.85],[.48,tint],[1,white]),'中心环');
+   disc(x,y,d*.858,d*.858,gradient(true,[0,white],[1,light]),'中心环');
+ }
+ function wings(w,h,midX=mid,midY=cy,single=false){
+   for(const s of single?[-1]:[-1,1]){
+     const pos=(u,v)=>[.5+s*u,v];
+     plane(midX-w/2,midY-h/2,w,h,[['M',...pos(.06,.34)],['C',...pos(.26,.34),...pos(.41,.18),...pos(.50,0)],
+       ['Q',...pos(.45,.5),...pos(.5,1)],['C',...pos(.41,.82),...pos(.26,.66),...pos(.06,.66)],['Z']],
+       gradient(false,[0,silver,.34],[.5,silver,.86],[1,silver,.35]),'双侧展开');
+     plane(midX-w/2,midY-h/2,w,h,[['M',...pos(.07,.42)],['C',...pos(.25,.42),...pos(.36,.32),...pos(.47,.20)],
+       ['Q',...pos(.42,.5),...pos(.47,.80)],['C',...pos(.36,.68),...pos(.25,.58),...pos(.07,.58)],['Z']],
+       gradient(false,[0,white,.2],[.5,white,.48],[1,white,.12]),'双侧展开');
+   }
+ }
+ function spread(y,h){
+   for(const [l,c,intensity] of [[0,silver,.85],[.13,white,.38]]){
+     const ctrl=l+.62*(.5-l);
+     plane(left,y,width,h,[['M',l,1],['C',ctrl,.75,.39,.45,.405,0],['L',.595,0],['C',.61,.45,1-ctrl,.75,1-l,1],
+       ['Q',.5,.91,l,1],['Z']],gradient(true,[0,c,intensity],[.54,c,intensity*.45],[1,c,.12]),'适用范围展开');
+   }
+ }
+ function terrace(y,h){
+   const t=1-Math.min(.18,13/h), k=Math.min(.15,.7*h/width);
+   plane(left,y,width,h,[['M',0,t],['L',1,t],['L',.987,1],['L',.013,1],['Z']],
+     gradient(false,[0,silver],[.29,light],[.66,tint],[1,silver]),'共用承载面');
+   plane(left,y,width,h,[['M',k,0],['L',1-k,0],['L',1,t],['L',0,t],['Z']],
+     gradient(true,[0,tint,.73],[.7,light],[1,white]),'共用承载面');
+ }
+ function exchange(w,h){
+   const u=.72*h/w;
+   plane(mid-w/2,cy-h/2,w,h,[['M',0,.5],['L',u,0],['L',u,.27],['L',1-u,.27],['L',1-u,0],
+     ['L',1,.5],['L',1-u,1],['L',1-u,.73],['L',u,.73],['L',u,1],['Z']],
+     gradient(false,[0,edge],[.36,silver,.74],[.5,tint,.9],[.64,silver,.74],[1,edge]),'同一内容双向交换');
+ }
+ const needsSpace='本页图文超出可用空间。请提炼判断、把细节移到分述页或用完整工具自定义布局。';
+ // Measuring both title and evidence prevents a long label being lost on export.
+ function block(title,detail,w,z=32){
+   need(w>=150,needsSpace);
+   const rows=[[title,z,true],[detail,27,false]].flatMap(([s,size,b])=>!s?[]:
+     wrap(s,w,size,b).map((str,i)=>({str,size,b,gap:!b&&!i?12:0})));
+   const h=rows.reduce((sum,r)=>sum+r.size*1.44+r.gap,0);
+   return {h,draw(x,y,color=a.ink){
+     y-=h/2;
+     for(const r of rows){
+       y+=r.gap;
+       text(r.str,x-w/2,y+r.size*1.08,w,r.size,r.b?color:a.ink,r.b,true);
+       y+=r.size*1.44;
+     }
+   }};
+ }
+ function stack(arr,x,w){
+   const gap=28, ink=arr.map(row=>block(row.title,row.detail,w));
+   const band=ink.map((b,j)=>b.h+(arr[j].icon?72:0));
+   const rest=height-band.reduce((sum,h)=>sum+h,0)-(arr.length-1)*gap;
+   need(rest>=0,needsSpace);
+   let y=top+rest/(2*arr.length);
+   arr.forEach((row,j)=>{
+     group(row.title);
+     if(row.icon)icon(row.icon,x,y+29,56,focus==null||row.i===focus);
+     ink[j].draw(x,y+band[j]-ink[j].h/2,row.i===focus?accent:a.ink);
+     y+=band[j]+gap+rest/arr.length;
+   });
+ }
+ if(opts.brief){
+   const tools={...opts,plane,disc,gradient,terrace,hub,plinth,wings,accent,icon};
+   let err;
+   const start=opts.groups.length;
+   for(const z of [25,24,23,22])for(const caseW of opts.brief.proof?[606,660,550]:[0]){
+     try{
+       drawBrief(opts.brief,profile,tools,z,caseW);
+       const elems=opts.groups.slice(start).flatMap(g=>g.items);
+       const labels=elems.filter(row=>row.str);
+       const content=labels.map(o=>o.str).join('').replace(/\s+/gu,'');
+       for(const str of opts.brief.body)need(content.includes(str.replace(/\s+/gu,'')),'主体或证据缺失。');
+       need(elems.some(o=>o.name==='双侧展开'&&o.fill)&&elems.some(o=>o.name==='中心环'&&o.fill),'缺少主体关系图。');
+       need(elems.every(o=>o.x>=0&&o.x+o.w<=1920&&o.y>=top-1&&o.y+o.h<=bottom+1),'图文越过内容区域。');
+       for(let i=0;i<labels.length;i++)for(let j=0;j<i;j++){
+         const l=labels[i],r=labels[j];
+         need(Math.min(l.x+l.w,r.x+r.w)-Math.max(l.x,r.x)<=2||Math.min(l.y+l.h,r.y+r.h)-Math.max(l.y,r.y)<=2,'文字相碰，请精简内容或用Python入口。');
+       }
+       return;
+     }catch(e){opts.groups.splice(start);err=e}
+   }
+   throw err;
+ }
+ group(relation);
+ if(relation==='中心构成'){
+   const side=Math.ceil(items.length/2), w=Math.min(662,height*1.4);
+   const size=Math.min(428,height*.84), goal=block(center,detail,size*.69,35);
+   need(goal.h<=size*.53,needsSpace);
+   wings(w,Math.min(height*.76,w/1.55));hub(mid,cy,size);
+   goal.draw(mid,cy,accent);
+   const room=(width-w)/2-32;
+   stack(items.slice(0,side),left+room/2,room);
+   stack(items.slice(side),1920-left-room/2,room);
+ }else if(relation==='双向交换'){
+   need(items.length===2,'双向交换必须恰有两个对象。');
+   const w=540,h=90, room=(width-w)/2-76;
+   const title=block(center,'',w,34), sub=detail?block(detail,'',w,27):null;
+   need(Math.max(title.h,sub?sub.h:0)+h/2+26<=height/2,needsSpace);
+   exchange(w,h);
+   title.draw(mid,cy-h/2-24-title.h/2);
+   if(sub)sub.draw(mid,cy+h/2+24+sub.h/2,a.muted);
+   for(const row of items){
+     const x=row.i?1920-left-room/2:left+room/2;
+     const blockText=block(row.title,row.detail,room);
+     group(row.title);
+     if(row.icon){
+       need(cy+44+blockText.h<bottom,needsSpace);
+       plinth(x,cy,215);
+       icon(row.icon,x,cy-44,90,focus==null||row.i===focus);
+       blockText.draw(x,cy+44+blockText.h/2,row.i===focus?accent:a.ink);
+     }else{
+       need(blockText.h<=height,needsSpace);
+       blockText.draw(x,cy,row.i===focus?accent:a.ink);
+     }
+   }
+ }else{
+   const shared=relation==='共同支撑', gap=32, shell=block(center,detail,width-350,34);
+   const rail=shared?shell.h+64:shell.h+Math.min(144,height*.21)+50;
+   const start=shared?top:top+rail, room=height-rail-26;
+   need(room>74,needsSpace);
+   if(shared){
+     terrace(bottom-rail,rail);
+     shell.draw(mid,bottom-rail/2-6,accent);
+   }else{
+     shell.draw(mid,top+shell.h/2+11,accent);
+     spread(top+shell.h+32,rail-shell.h-32);
+   }
+   let plan;
+   for(let count=Math.min(items.length,Math.floor((width+gap)/(228+gap)));count>=1;count--){
+     const lines=Math.ceil(items.length/count), h=(room-(lines-1)*gap)/lines;
+     const w=(width-(count-1)*gap)/count;
+     if(h<76)break;
+     const parts=items.map(item=>block(item.title,item.detail,w));
+     const slots=Array.from({length:lines},(_,j)=>items.slice(j*count,(j+1)*count).some(i=>i.icon)?84:0);
+     if(parts.every((b,i)=>b.h+slots[Math.floor(i/count)]<=h)){plan={parts,slots,count,h,w};break}
+   }
+   need(plan,needsSpace);
+   const {parts,slots,count,h,w}=plan;
+   items.forEach(item=>{
+     const row=Math.floor(item.i/count), cols=Math.min(count,items.length-row*count);
+     const x=mid+(item.i%count-(cols-1)/2)*(w+gap);
+     const rowH=Math.max(...parts.slice(row*count,(row+1)*count).map(b=>b.h));
+     const y=start+13+row*(h+gap)+(h-rowH-slots[row])/2;
+     group(item.title);
+     if(item.icon)icon(item.icon,x,y+35,70,focus==null||item.i===focus);
+     parts[item.i].draw(x,y+slots[row]+parts[item.i].h/2,item.i===focus?accent:a.ink);
+   });
+ }
+}
+
+const publicGuide={"对照":["compare","PG-03","相同语义必须同编码，不把独立尺度伪装成共轴。"],"并列":["compare","PG-09","责任与服务对象不混；列间无虚构顺序。"],"情景":["compare","CT-21","单位、时点、估计性质和可比范围。"],"矩阵":["matrix","HX04B","仅供查阅类末选，咨询正文不因出现权限、矩阵、比较而调用。"],"权责":["compare","CT-18","重叠代表明确权责，覆盖不创建运行或授权。"],"状态":["compare","HX08A","不复制线条箭头、图表和舞台装饰。"],"诊断":["compare","HX08B","补足不代表已经取得经营结果，扩散面不代替流程箭头。"],"阶段":["sequence","AR-03","等权并列项不能伪装成步骤。不用段长表达时长或占比，切勿把已有的阶段名称再写一遍。"]};
+function compose(p,profile,n){
+ need(p&&typeof p==='object','缺少页面数据');
+ const a=skin(profile), left=a.l, width=1920-left*2, groups=[];
+ const hasComposite=['mode','stats','heading','constraint','case','foundation','sources'].some(k=>k in p);
+ const brief=p.kind==='brief'||(hasComposite&&(!p.kind||p.kind==='auto'))?briefData(p):null;
+ need(brief||!hasComposite,'含复合区域的页面请使用 kind="brief" 或本地Python入口。');
+ if(brief)p={...p,foot:brief.foot};
+ const framework=!brief&&(p.kind==='framework'||((!p.kind||p.kind==='auto')&&Array.isArray(p.items)));
+ const relation=p.relation??(framework?'中心构成':({sequence:'阶段',matrix:'矩阵'}[p.kind]||'对照'));
+ need(!p.draw&&!p.other,'浏览器简版不能还原自定义绘图命令。可用结构化框图，或改用本地Python入口。');
+ let kind,cols,rows,items,body;
+ if(brief){
+   groups.guide='主体围绕共同结果，案例只佐证相应主张，底座承载共同条件。';
+   items=brief.items;body=brief.body;
+ }else if(framework){
+   need(Object.hasOwn(frameworkRules,relation),'请选择中心构成、范围展开、共同支撑或双向交换。');
+   need(Array.isArray(p.items)&&p.items.length>=2,'框图需要至少两个对象。');
+   need(!['rows','columns','focus','icons'].some(k=>k in p),'框图请在各个要素内提供信息，不要混入明细字段。');
+   items=p.items.map((o,i)=>{
+     need(o&&typeof o==='object'&&!Array.isArray(o),'每项需要 title，可补充 detail 和 icon。');
+     need(Object.keys(o).every(k=>['title','detail','icon'].includes(k)),'要素仅支持 title、detail 和 icon。');
+     need(!('icon' in o)||typeof o.icon==='string'&&Object.hasOwn(contours,o.icon),'无法识别图标 '+o.icon);
+     return {title:clean(o.title,'对象名称'),detail:o.detail==null?'':clean(o.detail,'判断依据'),icon:o.icon,i};
+   });
+   groups.guide=relation+'　'+frameworkRules[relation];
+   body=[clean(p.center,'中心判断或交换内容'),...(p.centerDetail?[clean(p.centerDetail,'中心限定')]:[]),...items.flatMap(o=>[o.title,o.detail])];
+ }else{
+   need(Object.hasOwn(publicGuide,relation)&&!Object.hasOwn(frameworkRules,relation),'无法判断图法。请填写对照或阶段等关系，结构化框图请填写items。');
+   const rule=publicGuide[relation];
+   const fallback=relation==='矩阵'?'matrix':relation==='阶段'?'sequence':'compare';
+   kind=!p.kind||p.kind==='auto'?fallback:p.kind;
+   need(!p.items,'items须用于框图，不能与普通数据行混用。');
+   need(kind!=='sequence'||relation==='阶段','有真实先后关系时才能使用阶段箭头。');
+   groups.guide=relation+'（'+rule[1]+'）　'+rule[2];
+   need(['matrix','compare','sequence'].includes(kind),'未知的kind。');
+   need(Array.isArray(p.columns)&&p.columns.length>=2&&Array.isArray(p.rows)&&p.rows.length,'请提供至少两列和一行数据。');
+   cols=p.columns.map(t=>clean(t,'表头'));
+   rows=p.rows.map((r,i)=>{need(Array.isArray(r)&&r.length===cols.length,'第'+(i+1)+'行与表头列数不一致');return r.map(t=>clean(t,'单元格'))});
+   need(kind!=='sequence'||rows.length>=2,'阶段图至少需要两个环节。');
+   body=[...cols,...rows.flat()];
+ }
+ const seq=kind==='sequence', matrix=kind==='matrix';
+ const norm=t=>t.replace(/\s+/gu,'');
+ body=[...body,...(p.note?[clean(p.note,'共同条件')]:[])].map(norm);
+ if(p.keep!==undefined){
+   need(Array.isArray(p.keep),'keep 应为数组');
+   for(const word of p.keep){
+     need(typeof word==='string'&&norm(word),'keep 应为关键原词数组');
+     const key=norm(word);
+     need(body.some(s=>{
+       for(let i=s.indexOf(key);i>=0;i=s.indexOf(key,i+1)){
+         if(/^\d/.test(key)&&/[\d.]/.test(s[i-1]))continue;
+         if(/\d$/.test(key)&&/[\d.]/.test(s[i+key.length]))continue;
+         return true;
+       }
+       return false;
+     }),'正文缺少关键原词或数字口径：'+word);
+   }
+ }
+ const focus=p.focus;
+ need(focus==null||Number.isInteger(focus)&&focus>=0&&focus<(framework?items:rows).length,'focus 须为从零开始的行序号。');
+ let g;
+ function group(name){g={name,items:[]};groups.push(g)}
+ function rect(x,y,w,h,color,arrow=false){
+   const fill=arrow?{vertical:false,stops:[[0,a.tone],[1,profile==='stage'?'375D85':'CDD5DC']]}:null;
+   g.items.push({x,y,w,h,color,arrow,fill});
+ }
+ // All baseline positions and shape coordinates are shared by Canvas and DrawingML.
+ function text(s,x,y,w,z,color,b=false,center=false,floor=z){
+   s=clean(s,'文字');
+   while(z>floor&&lengthOf(s,z,b)>w-4)z--;
+   need(lengthOf(s,z,b)<=w-2,'单行容纳不下“'+s.slice(0,12)+'…”，请缩短或拆页。');
+   g.items.push({str:s,x,y:y-z*1.06,base:y,w,h:z*1.4,z,color,b,center});
+ }
+ group('页眉');
+ text(p.title,a.tx,a.ty,1920-left-a.tx,a.titleSize,a.title,true,false,42);
+ if(p.lead)text(p.lead,left,a.leadY,width,30,a.ink,false,false,26);
+ const note=p.note?wrap(clean(p.note,'共同条件'),width-84,28,true):[];
+ need(note.length<=3,'共同条件过长，请拆页。');
+ const top=brief?(p.lead?a.leadY+30:a.ty+43):(p.lead?238:170), bottom=a.bottom-(note.length?58+41*note.length:0);
+ if(framework||brief){
+   drawFramework(p,profile,relation,items,focus,{a,top,bottom,left,width,group,text,add:o=>g.items.push(o),brief,groups});
+ }else if(matrix||!subjects(p,profile,cols,rows,seq,focus,{a,top,bottom,left,width,group,text,add:o=>g.items.push(o),rect})){
+ need(!p.icons,'当前布局容不下图标和证据，请精简或拆页。');
+ const data=matrix?[cols,...rows]:cols.map((c,j)=>[c,...rows.map(r=>r[j])]);
+ need(data.length<=11&&data[0].length<=8,'浏览器简版最多展示10行、8列，请拆分或切换布局。');
+ const count=data[0].length;
+ const wants=data[0].map((_,j)=>Math.max(...data.map((r,i)=>lengthOf(r[j],i===0?32:28,!i||!j))));
+ let widths;
+ if(matrix){
+   const weights=wants.map(x=>Math.sqrt(Math.max(80,x)));
+   const room=width-130*count;
+   widths=weights.map(w=>130+room*w/weights.reduce((a,b)=>a+b));
+ }else{
+   const first=Math.max(170,Math.min(360,wants[0]+60));
+   widths=[first,...Array(count-1).fill((width-first)/(count-1))];
+ }
+ const packed=data.map((row,i)=>row.map((s,j)=>{
+   const focusCell=focus!=null&&(matrix?i:j)===focus+1&&((matrix?!j:!i)||s.length<=10);
+   const z=!i?31:!j?28:27,b=!i||!j||focusCell, pad=!i&&seq&&j?39:20;
+   const lines=wrap(s,widths[j]-2*pad,z,b);
+   return {z,b,pad,lines,focusCell,h:lines.length*z*1.42};
+ }));
+ const heights=packed.map((row,i)=>Math.max(i?66:80,...row.map(c=>c.h+30)));
+ const extra=bottom-top-heights.reduce((a,b)=>a+b);
+ need(extra>=0,'本页内容过多，请调整对照方向、精简文字或按判断拆页。');
+ const share=extra/(heights.length-.65);
+ let y=top;
+ for(const [i,row] of packed.entries()){
+   const h=heights[i]+share*(i?1:.35);
+   group((i?'证据 · ':'表头 · ')+data[i][0]);
+   if(seq&&!i){
+     rect(left,y,widths[0]-10,h,a.head);
+     for(let j=1;j<count;j++)rect(left+widths[0]+(j-1)*widths[1],y,widths[1]-8,h,a.head,j===1?'first':j===count-1?'last':'middle');
+   }else if(matrix&&(!i||i%2===0))rect(left,y,width,h,i?a.tone:a.head);
+   let x=left;
+   for(const [j,c] of row.entries()){
+     const center=(!matrix&&j>0&&(!i||row.slice(1).every(k=>k.lines.length===1)));
+     const step=c.z*1.42;
+     c.lines.forEach((s,k)=>text(s,x+c.pad,y+(h-c.h)/2+step*(k+.5)+.34*c.z,widths[j]-2*c.pad,c.z,c.focusCell?(profile==='stage'?'FFC000':'C7000B'):!i?a.strong:a.ink,c.b,center));
+     x+=widths[j];
+   }
+   y+=h;
+ }
+ }
+ if(note.length){
+   group('共同条件');rect(left,bottom+17,width,a.bottom-bottom-17,a.tone);
+   note.forEach((line,i)=>text(line,left+42,bottom+66+41*i,width-84,28,a.ink,true,true));
+ }
+ if(p.foot||p.topic||profile!=='bnc'){
+   group('页脚');
+   const offset=profile==='bnc'?0:66;
+   if(offset)text(String(n).padStart(2,'0'),left,a.fy,60,20,a.muted);
+   const tw=p.topic?lengthOf(clean(p.topic,'章节'),20)+12:0;
+   need(tw<width-offset,'章节名过长。');
+   if(p.foot)text(p.foot,left+offset,a.fy,width-offset-tw-36,20,a.muted,false,false,18);
+   if(p.topic)text(p.topic,left+width-tw,a.fy,tw,20,a.muted);
+ }
+ return {groups,bg:a.bg};
+}
+function polygon(w,h,arrow){const t=Math.min(26,w*.13,h*.28),u=arrow==='last'?w:w-t;return [[0,0],[u,0],[w,h/2],[u,h],[0,h],[arrow==='first'?0:t,h/2]]}
+function paint(page){
+ ctx.fillStyle='#'+page.bg;ctx.fillRect(0,0,1920,1080);
+ for(const g of page.groups)for(const o of g.items){
+   if(o.fill){
+     const grad=ctx.createLinearGradient(o.x,o.y,o.x+(o.fill.vertical?0:o.w),o.y+(o.fill.vertical?o.h:0));
+     for(const [pct,c,alpha=1] of o.fill.stops)grad.addColorStop(pct,'#'+c+Math.round(alpha*255).toString(16).padStart(2,'0'));
+     ctx.fillStyle=grad;
+   }else if(o.color)ctx.fillStyle='#'+o.color;
+   if(o.str){ctx.font=family(o.z,o.b);ctx.textAlign=o.center==='end'?'right':o.center?'center':'left';ctx.fillText(o.str,o.x+(o.center==='end'?o.w:o.center?o.w/2:0),o.base)}
+   else if(o.commands||o.oval){
+     ctx.beginPath();
+     if(o.oval)ctx.ellipse(o.x+o.w/2,o.y+o.h/2,o.w/2,o.h/2,0,0,Math.PI*2);
+     else for(const [op,...pts] of o.commands){
+       const action={M:'moveTo',L:'lineTo',Q:'quadraticCurveTo',C:'bezierCurveTo',Z:'closePath'}[op];
+       ctx[action](...pts.map((v,i)=>v+(i%2?o.y:o.x)));
+     }
+     if(o.stroke){
+       ctx.strokeStyle='#'+o.stroke.color;ctx.lineWidth=o.stroke.width;
+       ctx.lineJoin=ctx.lineCap='round';ctx.stroke();
+     }else ctx.fill();
+   }
+   else if(o.arrow){ctx.beginPath();polygon(o.w,o.h,o.arrow).forEach(([x,y],i)=>ctx[i?'lineTo':'moveTo'](o.x+x,o.y+y));ctx.closePath();ctx.fill()}
+   else ctx.fillRect(o.x,o.y,o.w,o.h);
+ }
+}
+</script>
+<script>
+const schema='http://schemas.openxmlformats.org/', P=schema+'presentationml/2006/main',A=schema+'drawingml/2006/main',R=schema+'officeDocument/2006/relationships';
+const ns=`xmlns:p="${P}" xmlns:a="${A}" xmlns:r="${R}"`;
+const emu=x=>Math.round(x*6350), safe=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const solid=c=>`<a:solidFill><a:srgbClr val="${c}"/></a:solidFill>`;
+function xf(o,group=false){
+ const x=emu(o.x),y=emu(o.y),w=emu(o.w),h=emu(o.h);
+ return `<a:xfrm><a:off x="${x}" y="${y}"/><a:ext cx="${w}" cy="${h}"/>${group?`<a:chOff x="${x}" y="${y}"/><a:chExt cx="${w}" cy="${h}"/>`:''}</a:xfrm>`;
+}
+function shapeFill(o){
+ if(o.str||o.stroke)return '<a:noFill/>';
+ if(!o.fill)return solid(o.color);
+ const stops=o.fill.stops.map(([pos,c,alpha=1])=>'<a:gs pos="'+Math.round(pos*100000)+'"><a:srgbClr val="'+c+'"><a:alpha val="'+Math.round(alpha*100000)+'"/></a:srgbClr></a:gs>').join('');
+ return '<a:gradFill rotWithShape="1"><a:gsLst>'+stops+'</a:gsLst><a:lin ang="'+(o.fill.vertical?5400000:0)+'" scaled="0"/></a:gradFill>';
+}
+function shape(o,id){
+ const name=(o.name||(o.str?'文本':o.arrow?'阶段':'共用底面'))+' '+id;
+ let geom='<a:prstGeom prst="'+(o.oval?'ellipse':'rect')+'"><a:avLst/></a:prstGeom>';
+ if(o.commands||o.arrow){
+   const d=o.commands||[...polygon(o.w,o.h,o.arrow).map(([x,y],i)=>[i?'L':'M',x,y]),['Z']];
+   const pts=d.map(([cmd,...arr])=>{
+     if(cmd==='Z')return '<a:close/>';
+     const tag={M:'moveTo',L:'lnTo',Q:'quadBezTo',C:'cubicBezTo'}[cmd];
+     let p='';
+     for(let i=0;i<arr.length;i+=2)p+='<a:pt x="'+emu(arr[i])+'" y="'+emu(arr[i+1])+'"/>';
+     return '<a:'+tag+'>'+p+'</a:'+tag+'>';
+   }).join('');
+   geom='<a:custGeom><a:avLst/><a:gdLst/><a:ahLst/><a:cxnLst/><a:rect l="l" t="t" r="r" b="b"/><a:pathLst><a:path w="'+emu(o.w)+'" h="'+emu(o.h)+'" fill="'+(o.stroke?'none':'norm')+'" stroke="'+(o.stroke?1:0)+'">'+pts+'</a:path></a:pathLst></a:custGeom>';
+ }
+ const outline=o.stroke?'<a:ln w="'+emu(o.stroke.width)+'" cap="rnd">'+solid(o.stroke.color)+'<a:round/></a:ln>':'<a:ln><a:noFill/></a:ln>';
+ const text=o.str?`<p:txBody><a:bodyPr wrap="none" lIns="0" rIns="0" tIns="0" bIns="0" anchor="ctr"><a:noAutofit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn="${o.center==='end'?'r':o.center?'ctr':'l'}"><a:buNone/></a:pPr><a:r><a:rPr lang="zh-CN" sz="${o.z*50}" b="${o.b?1:0}">${solid(o.color)}<a:latin typeface="Arial"/><a:ea typeface="Microsoft YaHei"/></a:rPr><a:t>${safe(o.str)}</a:t></a:r></a:p></p:txBody>`:'';
+ return `<p:sp><p:nvSpPr><p:cNvPr id="${id}" name="${name}"/><p:cNvSpPr txBox="${o.str?1:0}"/><p:nvPr/></p:nvSpPr><p:spPr>${xf(o)}${geom}${shapeFill(o)}${outline}</p:spPr>${text}</p:sp>`;
+}
+const groupProps=(id,name)=>`<p:nvGrpSpPr><p:cNvPr id="${id}" name="${safe(name)}"/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>`;
+const tree=body=>`<p:spTree>${groupProps(1,'')}<p:grpSpPr/>${body}</p:spTree>`;
+function slide(page){
+ let id=1;
+ const groups=page.groups.map(g=>{
+   const x=Math.min(...g.items.map(o=>o.x)),y=Math.min(...g.items.map(o=>o.y));
+   const w=Math.max(...g.items.map(o=>o.x+o.w))-x,h=Math.max(...g.items.map(o=>o.y+o.h))-y;
+   return `<p:grpSp>${groupProps(++id,g.name)}<p:grpSpPr>${xf({x,y,w,h},true)}</p:grpSpPr>${g.items.map(o=>shape(o,++id)).join('')}</p:grpSp>`;
+ }).join('');
+ return `<p:sld ${ns}><p:cSld><p:bg><p:bgPr>${solid(page.bg)}<a:effectLst/></p:bgPr></p:bg>${tree(groups)}</p:cSld><p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sld>`;
+}
+function theme(){
+ const palette='000000 FFFFFF 153D69 F2F2F2 185797 C7000B 076D77 3C79BB 73BDBE 9EBFDF 0563C1 954F72'.split(' ');
+ const colors='dk1 lt1 dk2 lt2 accent1 accent2 accent3 accent4 accent5 accent6 hlink folHlink'.split(' ').map((n,i)=>`<a:${n}><a:srgbClr val="${palette[i]}"/></a:${n}>`).join('');
+ const fonts=['majorFont','minorFont'].map(n=>`<a:${n}><a:latin typeface="Arial"/><a:ea typeface="Microsoft YaHei"/><a:cs typeface="Arial"/></a:${n}>`).join('');
+ const fill='<a:solidFill><a:schemeClr val="phClr"/></a:solidFill>';
+ return `<a:theme xmlns:a="${A}" name="Universal"><a:themeElements><a:clrScheme name="Universal">${colors}</a:clrScheme><a:fontScheme name="Universal">${fonts}</a:fontScheme><a:fmtScheme name="Universal"><a:fillStyleLst>${fill.repeat(3)}</a:fillStyleLst><a:lnStyleLst>${('<a:ln w="6350">'+fill+'</a:ln>').repeat(3)}</a:lnStyleLst><a:effectStyleLst>${'<a:effectStyle><a:effectLst/></a:effectStyle>'.repeat(3)}</a:effectStyleLst><a:bgFillStyleLst>${fill.repeat(3)}</a:bgFillStyleLst></a:fmtScheme></a:themeElements></a:theme>`;
+}
+function deck(pages){
+ const files={}, types=[];
+ function part(path,kind,body){
+   const file='ppt/'+path+'.xml';
+   files[file]=body;
+   types.push(`<Override PartName="/${file}" ContentType="application/vnd.openxmlformats-officedocument.${kind==='theme'?'':'presentationml.'}${kind}+xml"/>`);
+ }
+ function rels(file,links){
+   files[file+'.rels']=`<Relationships xmlns="${schema}package/2006/relationships">${links.map(([k,t],i)=>`<Relationship Id="rId${i+1}" Type="${R}/${k}" Target="${t}.xml"/>`).join('')}</Relationships>`;
+ }
+ rels('_rels/',[['officeDocument','ppt/presentation']]);
+ const master='slideMasters/slideMaster1',layout='slideLayouts/slideLayout1';
+ const ids=pages.map((_,i)=>`<p:sldId id="${256+i}" r:id="rId${i+2}"/>`).join('');
+ part('presentation','presentation.main',`<p:presentation ${ns}><p:sldMasterIdLst><p:sldMasterId id="2147483648" r:id="rId1"/></p:sldMasterIdLst><p:sldIdLst>${ids}</p:sldIdLst><p:sldSz cx="12192000" cy="6858000"/><p:notesSz cx="6858000" cy="9144000"/></p:presentation>`);
+ rels('ppt/_rels/presentation.xml',[['slideMaster',master],...pages.map((_,i)=>['slide','slides/slide'+(i+1)])]);
+ pages.forEach((page,i)=>{
+   part('slides/slide'+(i+1),'slide',slide(page));
+   rels('ppt/slides/_rels/slide'+(i+1)+'.xml',[['slideLayout','../'+layout]]);
+ });
+ part(master,'slideMaster',`<p:sldMaster ${ns}><p:cSld>${tree('')}</p:cSld><p:clrMap bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/><p:sldLayoutIdLst><p:sldLayoutId id="2147483649" r:id="rId1"/></p:sldLayoutIdLst></p:sldMaster>`);
+ rels('ppt/slideMasters/_rels/slideMaster1.xml',[['slideLayout','../'+layout],['theme','../theme/theme1']]);
+ part(layout,'slideLayout',`<p:sldLayout ${ns} type="blank" preserve="1"><p:cSld>${tree('')}</p:cSld><p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sldLayout>`);
+ rels('ppt/slideLayouts/_rels/slideLayout1.xml',[['slideMaster','../'+master]]);
+ part('theme/theme1','theme',theme());
+ files['[Content_Types].xml']=`<Types xmlns="${schema}package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>${types.join('')}</Types>`;
+ return zip(files);
+}
+// Stored ZIP entries. File names are fixed ASCII strings. Data is UTF-8.
+function zip(files){
+ const enc=new TextEncoder(), entries=[], central=[];
+ const table=Array.from({length:256},(_,n)=>{for(let i=0;i<8;i++)n=(n>>>1)^((n&1)?0xedb88320:0);return n});
+ function crc(data){let n=-1;for(const b of data)n=(n>>>8)^table[(n^b)&255];return (n^-1)>>>0}
+ function header(n){const a=new Uint8Array(n),v=new DataView(a.buffer);return {a,w:(i,x)=>v.setUint16(i,x,true),d:(i,x)=>v.setUint32(i,x,true)}}
+ let offset=0, size=0;
+ for(const [path,text] of Object.entries(files)){
+   const name=enc.encode(path),data=enc.encode(text),l=header(30),c=header(46);
+   l.d(0,0x04034b50);l.w(4,20);l.w(12,33);l.d(14,crc(data));l.d(18,data.length);l.d(22,data.length);l.w(26,name.length);
+   c.d(0,0x02014b50);c.w(4,20);c.a.set(l.a.subarray(4),6);c.d(42,offset);
+   entries.push(l.a,name,data);central.push(c.a,name);
+   offset+=30+name.length+data.length;size+=46+name.length;
+ }
+ const end=header(22),count=central.length/2;
+ end.d(0,0x06054b50);end.w(8,count);end.w(10,count);end.d(12,size);end.d(16,offset);
+ return new Blob([...entries,...central,end.a],{type:'application/vnd.openxmlformats-officedocument.presentationml.presentation'});
+}
+let pages=[],index=0;
+function status(s,bad=false){$('status').textContent=s;$('status').className=bad?'bad':''}
+function update(){
+ $('prev').disabled=!index;$('next').disabled=index>=pages.length-1;
+ $('png').disabled=$('ppt').disabled=!pages.length;
+ $('index').textContent=(pages.length?index+1:0)+' / '+pages.length;
+ $('guide').textContent=pages.length?pages[index].groups.guide:'';
+ if(pages.length)paint(pages[index]);else ctx.clearRect(0,0,1920,1080);
+}
+function clearPreview(msg,bad=false){pages=[];index=0;update();status(msg,bad)}
+function build(){
+ try{
+   need($('data').value.length<=2e6,'输入过大，请分套处理。');
+   const job=JSON.parse($('data').value);
+   need(Array.isArray(job.pages)&&job.pages.length&&job.pages.length<=100,'一次请提供 1 至 100 页。');
+   pages=job.pages.map((p,i)=>{try{return compose(p,job.profile??'ict',i+1)}catch(e){throw Error('第 '+(i+1)+' 页　'+e.message)}});
+   index=0;update();status('已生成 '+pages.length+' 页。请逐页核对文字和位置。');
+ }catch(e){clearPreview(e.message,true)}
+}
+function save(blob,name){
+ if(!blob){status('浏览器未能生成文件。',true);return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+}
+$('open').onclick=()=>$('file').click();
+$('file').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;e.target.value='';
+ try{need(f.size<=2000000,'文件不能超过 2 MB。');const text=new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer());$('data').value=text;build()}
+ catch(e){clearPreview(e.message,true)}
+};
+$('data').oninput=()=>clearPreview('数据已经更改，请更新预览。');
+$('build').onclick=build;
+function example(){$('data').value=JSON.stringify(sample,null,2);build()}
+$('sample').onclick=()=>{if(!$('data').value.trim()||confirm('载入示例将替换当前输入，是否继续？'))example()};
+$('prev').onclick=()=>{if(index>0){index--;update()}};
+$('next').onclick=()=>{if(index+1<pages.length){index++;update()}};
+$('png').onclick=()=>{const name='page-'+(index+1)+'.png';$('view').toBlob(blob=>save(blob,name),'image/png')};
+$('ppt').onclick=()=>{try{if(pages.length)save(deck(pages),'汇报.pptx')}catch(e){status(e.message,true)}};
+example();
+</script>
+</html>

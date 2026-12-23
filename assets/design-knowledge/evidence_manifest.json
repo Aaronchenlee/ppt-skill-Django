@@ -1,0 +1,1821 @@
+{
+  "version": "0.1.0-candidate",
+  "stage1_archive": {
+    "filename": "P1.5_第一阶段双层候选资产库.zip",
+    "sha256": "f9c63b0529e66a34a15dbe5a7acdb6235e95fae00fec55d45078654e823c10f6",
+    "date": "2026-12-02",
+    "access_note": "原件及预览按第一阶段交付的使用条件保存，咨询公司材料保持官网直达。"
+  },
+  "registry_sha256": "d60a6ce793de6a8036eef5cce022a2af47424fbea665c135915b88f5ae5f6ca9",
+  "sources": {
+    "strategy": {
+      "id": "S-01",
+      "org": "华为",
+      "title": "数字化转型，从战略到执行",
+      "released": "未标明",
+      "date_evidence": "官方材料页未标明发布日，2022-04-07 为 PDF 元数据创建日。",
+      "pages": 101,
+      "link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+      "direct": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf",
+      "original_name": "0407 数字化转型_从战略到执行  国家-城市-行业-企业.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": true,
+      "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+      "size": 10737491,
+      "search_ref": "turn374718822search27",
+      "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+      "terms": "https://www.huawei.com/cn/terms-of-use",
+      "authority": "已取得 华为官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": "原始材料/S-01_strategy.pdf"
+    },
+    "bank": {
+      "id": "S-02",
+      "org": "华为",
+      "title": "华为助力银行数字化转型的实践分享（柳元鑫）",
+      "released": "2024（版权页）",
+      "date_evidence": "官方材料页未标明具体发布日，PDF 创建于 2024-09-24。",
+      "pages": 16,
+      "link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+      "direct": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf",
+      "original_name": "_柳元鑫_华为助力银行数字化转型的实践.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": true,
+      "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+      "size": 2338544,
+      "search_ref": "turn374718822search31",
+      "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+      "terms": "https://www.huawei.com/cn/terms-of-use",
+      "authority": "已取得 华为官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": "原始材料/S-02_bank.pdf"
+    },
+    "finTalent": {
+      "id": "S-03",
+      "org": "华为",
+      "title": "金融数智化人才培养方案（姚圣来）",
+      "released": "未标明",
+      "date_evidence": "PDF 创建于 2024-09-20，页内统计更新至 2024-08，以上为时间线索。",
+      "pages": 13,
+      "link": "https://e.huawei.com/cn/documents/campaign/finance/f456b95057854a4a8212395466a1c932",
+      "direct": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f456b95057854a4a8212395466a1c932/M2T1A669N1045020314822438916/_%E5%A7%9A%E5%9C%A3%E6%9D%A5_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E6%95%B0%E6%99%BA%E5%8C%96%E4%BA%BA%E6%89%8D%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88.pdf",
+      "original_name": "_姚圣来_华为金融数智化人才培养方案.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": true,
+      "sha256": "8b7c7f3b0c3d1fd9348180083bcafd587590046c360e2c639ba53cf0fce39a03",
+      "size": 4466406,
+      "search_ref": "turn374718822search36",
+      "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+      "terms": "https://www.huawei.com/cn/terms-of-use",
+      "authority": "已取得 华为官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": "原始材料/S-03_finTalent.pdf"
+    },
+    "core": {
+      "id": "S-04",
+      "org": "华为",
+      "title": "金融分布式新核心全面焕新，铸就新韧性、新效能、新工艺（韩满）",
+      "released": "未标明",
+      "date_evidence": "同一方案 2024-09-20 在全联接大会发布，PDF 创建于 2024-09-23，演示文件上线日未核实。",
+      "pages": 12,
+      "link": "https://e.huawei.com/cn/news/2024/industries/finance/new-solution-financial-distribution",
+      "direct": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/9d2fa29828cd4b58ade8f44d4206d299/M2T1A669N1045020308761542824/_%E9%9F%A9%E6%BB%A1_%E6%96%B0%E9%9F%A7%E6%80%A7_%E6%96%B0%E6%95%88%E8%83%BD_%E6%96%B0%E5%B7%A5%E8%89%BA_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E5%88%86%E5%B8%83%E5%BC%8F%E6%96%B0%E6%A0%B8%E5%BF%83%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E7%84%95%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%A8%E9%93%B6%E8%A1%8C%E6%B7%B1%E5%8C%96%E6%A0%B8%E5%BF%83%E8%BD%AC%E5%9E%8B.pdf",
+      "original_name": "_韩满_新韧性_新效能_新工艺_华为金融分布式新核心解决方案焕新发布丨银行深化核心转型.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": true,
+      "sha256": "8aff15c6228912255ee88485f21d10257001dec219148fc006f1c8e057ce760f",
+      "size": 3352087,
+      "search_ref": "turn734450800search46",
+      "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+      "terms": "https://www.huawei.com/cn/terms-of-use",
+      "authority": "已取得 华为官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": "原始材料/S-04_core.pdf"
+    },
+    "aidc": {
+      "id": "S-05",
+      "org": "华为",
+      "title": "Agentic Banking AI DC: Future Architecture and Target Blueprint（King Tsui）",
+      "released": "2026-05（大会）",
+      "date_evidence": "HiFS 全球场 2026-05-20 开幕，PDF 创建于 2026-05-25，演示文件上线日未核实。",
+      "pages": 7,
+      "link": "https://e.huawei.com/en/documents/campaign/finance/f6ea1521a4d347df93565e47e6c07047",
+      "direct": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f6ea1521a4d347df93565e47e6c07047/M3T1A669N1265691514353197097/HiFS%202026-Agentic%20Banking%20AIDC_Future%20Architecture%20and%20Target%20Blueprint-King%20Tsui.pdf",
+      "original_name": "HiFS 2026-Agentic Banking AIDC_Future Architecture and Target Blueprint-King Tsui.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": true,
+      "sha256": "58d67bc7a16eca4784428241869442a0b4cb121f9d6b49ad275d9630107fe754",
+      "size": 3743176,
+      "search_ref": "turn663130959search60",
+      "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+      "terms": "https://www.huawei.com/cn/terms-of-use",
+      "authority": "已取得 华为官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": "原始材料/S-05_aidc.pdf"
+    },
+    "bcgEA": {
+      "id": "S-06",
+      "org": "BCG",
+      "title": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+      "released": "2026-06",
+      "date_evidence": "封面。",
+      "pages": 32,
+      "link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+      "direct": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+      "original_name": "executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": false,
+      "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+      "size": 1787121,
+      "search_ref": "turn846107049search53",
+      "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+      "terms": "https://www.bcg.com/about/terms-of-use",
+      "authority": "已取得 BCG 官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": ""
+    },
+    "utility": {
+      "id": "S-07",
+      "org": "BCG",
+      "title": "Executive Perspectives: AI-First Companies Win the Future — Power and Utilities",
+      "released": "2026-03",
+      "date_evidence": "封面。内页保留 ©2025，文件归档日期按封面记录。",
+      "pages": 30,
+      "link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf",
+      "direct": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf",
+      "original_name": "executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": false,
+      "sha256": "71e2f9596b0be5f8da6ba08d72fe18b7fc133bfed0815720af5836b354694379",
+      "size": 3569835,
+      "search_ref": "turn729938540search46",
+      "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+      "terms": "https://www.bcg.com/about/terms-of-use",
+      "authority": "已取得 BCG 官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": ""
+    },
+    "bcg25": {
+      "id": "S-08",
+      "org": "BCG",
+      "title": "The Widening AI Value Gap",
+      "released": "2025-09",
+      "date_evidence": "封面。",
+      "pages": 24,
+      "link": "https://www.bcg.com/assets/2025/the-widening-ai-value-gap.pdf",
+      "direct": "https://www.bcg.com/assets/2025/the-widening-ai-value-gap.pdf",
+      "original_name": "the-widening-ai-value-gap.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": false,
+      "sha256": "06d0ce45752629415c69acaf59cfbec0f11ad35a173efaec77436f889dab3915",
+      "size": 7939834,
+      "search_ref": "turn729938540search42",
+      "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+      "terms": "https://www.bcg.com/about/terms-of-use",
+      "authority": "已取得 BCG 官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": ""
+    },
+    "mckAI": {
+      "id": "S-09",
+      "org": "麦肯锡",
+      "title": "The State of AI in 2025: Agents, Innovation, and Transformation",
+      "released": "2025-11-05",
+      "date_evidence": "官方报告发布页。原始PDF为官网提供版本。",
+      "pages": 30,
+      "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+      "direct": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2025-vf.pdf",
+      "original_name": "the-state-of-ai-in-2025-vf.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": false,
+      "sha256": "c0f0e321a50214fa42c558994f70ca007bc193f9e3be180cdc102d664fe12086",
+      "size": 7991483,
+      "search_ref": "turn796065521search48",
+      "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守麦肯锡使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+      "terms": "https://www.mckinsey.com/terms-of-use",
+      "authority": "已取得 麦肯锡官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": ""
+    },
+    "bainOp": {
+      "id": "S-10",
+      "org": "贝恩",
+      "title": "Winning Operating Models That Convert Strategy to Results",
+      "released": "2016（版权页）",
+      "date_evidence": "版权页标明 2016，PDF 创建于 2016-05-04。",
+      "pages": 12,
+      "link": "https://media.bain.com/Images/BAIN_BRIEF_Winning_operating_models_that_convert_strategy_to_results.pdf",
+      "direct": "https://media.bain.com/Images/BAIN_BRIEF_Winning_operating_models_that_convert_strategy_to_results.pdf",
+      "original_name": "BAIN_BRIEF_Winning_operating_models_that_convert_strategy_to_results.pdf",
+      "retrieved": "2026-12-02",
+      "source_type": "B｜官方PDF",
+      "bundle": false,
+      "sha256": "1c649b16a38d52b364223249783f6f3ff48cf6212b52e42d88919ba6c219efd8",
+      "size": 1432240,
+      "search_ref": "turn846107049search52",
+      "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。公开阅览不授予二次分发或套用页面的许可。",
+      "terms": "https://www.bain.com/about/terms-of-use/",
+      "authority": "已取得 贝恩官网 文件并校验 PDF、页数和 SHA-256",
+      "package_path": ""
+    }
+  },
+  "contexts": [
+    {
+      "id": "R-001",
+      "charts": [
+        "B-032"
+      ],
+      "provenance": {
+        "source_id": "S-08",
+        "publisher": "BCG",
+        "material": "The Widening AI Value Gap",
+        "page": 7,
+        "printed_page": "印刷页 7",
+        "crop": [],
+        "page_link": "https://www.bcg.com/assets/2025/the-widening-ai-value-gap.pdf#page=7",
+        "source_link": "https://www.bcg.com/assets/2025/the-widening-ai-value-gap.pdf",
+        "sha256": "06d0ce45752629415c69acaf59cfbec0f11ad35a173efaec77436f889dab3915",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "R-002",
+      "charts": [
+        "B-033"
+      ],
+      "provenance": {
+        "source_id": "S-09",
+        "publisher": "麦肯锡",
+        "material": "The State of AI in 2025: Agents, Innovation, and Transformation",
+        "page": 6,
+        "printed_page": "印刷页 6",
+        "crop": [],
+        "page_link": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2025-vf.pdf#page=6",
+        "source_link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+        "sha256": "c0f0e321a50214fa42c558994f70ca007bc193f9e3be180cdc102d664fe12086",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守麦肯锡使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "R-003",
+      "charts": [
+        "B-034"
+      ],
+      "provenance": {
+        "source_id": "S-09",
+        "publisher": "麦肯锡",
+        "material": "The State of AI in 2025: Agents, Innovation, and Transformation",
+        "page": 9,
+        "printed_page": "印刷页 9",
+        "crop": [],
+        "page_link": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2025-vf.pdf#page=9",
+        "source_link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+        "sha256": "c0f0e321a50214fa42c558994f70ca007bc193f9e3be180cdc102d664fe12086",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守麦肯锡使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "R-004",
+      "charts": [
+        "B-035"
+      ],
+      "provenance": {
+        "source_id": "S-09",
+        "publisher": "麦肯锡",
+        "material": "The State of AI in 2025: Agents, Innovation, and Transformation",
+        "page": 10,
+        "printed_page": "印刷页 10",
+        "crop": [],
+        "page_link": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2025-vf.pdf#page=10",
+        "source_link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+        "sha256": "c0f0e321a50214fa42c558994f70ca007bc193f9e3be180cdc102d664fe12086",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守麦肯锡使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "R-005",
+      "charts": [
+        "B-036"
+      ],
+      "provenance": {
+        "source_id": "S-10",
+        "publisher": "贝恩",
+        "material": "Winning Operating Models That Convert Strategy to Results",
+        "page": 6,
+        "printed_page": "印刷页 4",
+        "crop": [],
+        "page_link": "https://media.bain.com/Images/BAIN_BRIEF_Winning_operating_models_that_convert_strategy_to_results.pdf#page=6",
+        "source_link": "https://media.bain.com/Images/BAIN_BRIEF_Winning_operating_models_that_convert_strategy_to_results.pdf",
+        "sha256": "1c649b16a38d52b364223249783f6f3ff48cf6212b52e42d88919ba6c219efd8",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。公开阅览不授予二次分发或套用页面的许可。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    }
+  ],
+  "audited": [
+    {
+      "id": "A-001",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 17,
+        "printed_page": "印刷页 17",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=17",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-001.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-002",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 23,
+        "printed_page": "印刷页 23",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=23",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-002.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-003",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 24,
+        "printed_page": "印刷页 24",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=24",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-003.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-004",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 36,
+        "printed_page": "印刷页 36",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=36",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-004.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-005",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 42,
+        "printed_page": "印刷页 42",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=42",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-005.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-006",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 44,
+        "printed_page": "印刷页 44",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=44",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-006.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-007",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 52,
+        "printed_page": "印刷页 52",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=52",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-007.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-008",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 60,
+        "printed_page": "印刷页 60",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=60",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-008.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-009",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 63,
+        "printed_page": "印刷页 63",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=63",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-009.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-010",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 69,
+        "printed_page": "印刷页 69",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=69",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-010.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-011",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 88,
+        "printed_page": "印刷页 88",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=88",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-011.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-012",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 3,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=3",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-012.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-013",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 7,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=7",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-013.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-014",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 8,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=8",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-014.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-015",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 11,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=11",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-015.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-016",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 13,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=13",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-016.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-017",
+      "provenance": {
+        "source_id": "S-03",
+        "publisher": "华为",
+        "material": "金融数智化人才培养方案（姚圣来）",
+        "page": 5,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f456b95057854a4a8212395466a1c932/M2T1A669N1045020314822438916/_%E5%A7%9A%E5%9C%A3%E6%9D%A5_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E6%95%B0%E6%99%BA%E5%8C%96%E4%BA%BA%E6%89%8D%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88.pdf#page=5",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/f456b95057854a4a8212395466a1c932",
+        "sha256": "8b7c7f3b0c3d1fd9348180083bcafd587590046c360e2c639ba53cf0fce39a03",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-017.jpg",
+        "original_package_path": "原始材料/S-03_finTalent.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-018",
+      "provenance": {
+        "source_id": "S-03",
+        "publisher": "华为",
+        "material": "金融数智化人才培养方案（姚圣来）",
+        "page": 8,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f456b95057854a4a8212395466a1c932/M2T1A669N1045020314822438916/_%E5%A7%9A%E5%9C%A3%E6%9D%A5_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E6%95%B0%E6%99%BA%E5%8C%96%E4%BA%BA%E6%89%8D%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88.pdf#page=8",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/f456b95057854a4a8212395466a1c932",
+        "sha256": "8b7c7f3b0c3d1fd9348180083bcafd587590046c360e2c639ba53cf0fce39a03",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-018.jpg",
+        "original_package_path": "原始材料/S-03_finTalent.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-019",
+      "provenance": {
+        "source_id": "S-04",
+        "publisher": "华为",
+        "material": "金融分布式新核心全面焕新，铸就新韧性、新效能、新工艺（韩满）",
+        "page": 5,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/9d2fa29828cd4b58ade8f44d4206d299/M2T1A669N1045020308761542824/_%E9%9F%A9%E6%BB%A1_%E6%96%B0%E9%9F%A7%E6%80%A7_%E6%96%B0%E6%95%88%E8%83%BD_%E6%96%B0%E5%B7%A5%E8%89%BA_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E5%88%86%E5%B8%83%E5%BC%8F%E6%96%B0%E6%A0%B8%E5%BF%83%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E7%84%95%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%A8%E9%93%B6%E8%A1%8C%E6%B7%B1%E5%8C%96%E6%A0%B8%E5%BF%83%E8%BD%AC%E5%9E%8B.pdf#page=5",
+        "source_link": "https://e.huawei.com/cn/news/2024/industries/finance/new-solution-financial-distribution",
+        "sha256": "8aff15c6228912255ee88485f21d10257001dec219148fc006f1c8e057ce760f",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-019.jpg",
+        "original_package_path": "原始材料/S-04_core.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-020",
+      "provenance": {
+        "source_id": "S-04",
+        "publisher": "华为",
+        "material": "金融分布式新核心全面焕新，铸就新韧性、新效能、新工艺（韩满）",
+        "page": 6,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/9d2fa29828cd4b58ade8f44d4206d299/M2T1A669N1045020308761542824/_%E9%9F%A9%E6%BB%A1_%E6%96%B0%E9%9F%A7%E6%80%A7_%E6%96%B0%E6%95%88%E8%83%BD_%E6%96%B0%E5%B7%A5%E8%89%BA_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E5%88%86%E5%B8%83%E5%BC%8F%E6%96%B0%E6%A0%B8%E5%BF%83%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E7%84%95%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%A8%E9%93%B6%E8%A1%8C%E6%B7%B1%E5%8C%96%E6%A0%B8%E5%BF%83%E8%BD%AC%E5%9E%8B.pdf#page=6",
+        "source_link": "https://e.huawei.com/cn/news/2024/industries/finance/new-solution-financial-distribution",
+        "sha256": "8aff15c6228912255ee88485f21d10257001dec219148fc006f1c8e057ce760f",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-020.jpg",
+        "original_package_path": "原始材料/S-04_core.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-021",
+      "provenance": {
+        "source_id": "S-05",
+        "publisher": "华为",
+        "material": "Agentic Banking AI DC: Future Architecture and Target Blueprint（King Tsui）",
+        "page": 4,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f6ea1521a4d347df93565e47e6c07047/M3T1A669N1265691514353197097/HiFS%202026-Agentic%20Banking%20AIDC_Future%20Architecture%20and%20Target%20Blueprint-King%20Tsui.pdf#page=4",
+        "source_link": "https://e.huawei.com/en/documents/campaign/finance/f6ea1521a4d347df93565e47e6c07047",
+        "sha256": "58d67bc7a16eca4784428241869442a0b4cb121f9d6b49ad275d9630107fe754",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-021.jpg",
+        "original_package_path": "原始材料/S-05_aidc.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-022",
+      "provenance": {
+        "source_id": "S-05",
+        "publisher": "华为",
+        "material": "Agentic Banking AI DC: Future Architecture and Target Blueprint（King Tsui）",
+        "page": 6,
+        "printed_page": "",
+        "crop": [],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f6ea1521a4d347df93565e47e6c07047/M3T1A669N1265691514353197097/HiFS%202026-Agentic%20Banking%20AIDC_Future%20Architecture%20and%20Target%20Blueprint-King%20Tsui.pdf#page=6",
+        "source_link": "https://e.huawei.com/en/documents/campaign/finance/f6ea1521a4d347df93565e47e6c07047",
+        "sha256": "58d67bc7a16eca4784428241869442a0b4cb121f9d6b49ad275d9630107fe754",
+        "preview_mode": "原页渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/A/A-022.jpg",
+        "original_package_path": "原始材料/S-05_aidc.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-023",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 6,
+        "printed_page": "胶片 5",
+        "crop": [],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=6",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-024",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 7,
+        "printed_page": "胶片 6",
+        "crop": [],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=7",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-025",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 14,
+        "printed_page": "胶片 13",
+        "crop": [],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=14",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-026",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 21,
+        "printed_page": "胶片 20",
+        "crop": [],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=21",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-027",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 24,
+        "printed_page": "胶片 23",
+        "crop": [],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=24",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-028",
+      "provenance": {
+        "source_id": "S-07",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: AI-First Companies Win the Future — Power and Utilities",
+        "page": 9,
+        "printed_page": "胶片 8",
+        "crop": [],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf#page=9",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf",
+        "sha256": "71e2f9596b0be5f8da6ba08d72fe18b7fc133bfed0815720af5836b354694379",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "A-029",
+      "provenance": {
+        "source_id": "S-07",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: AI-First Companies Win the Future — Power and Utilities",
+        "page": 19,
+        "printed_page": "胶片 18",
+        "crop": [],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf#page=19",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf",
+        "sha256": "71e2f9596b0be5f8da6ba08d72fe18b7fc133bfed0815720af5836b354694379",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-001",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 17,
+        "printed_page": "印刷页 17",
+        "crop": [
+          5,
+          17,
+          95,
+          86
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=17",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-001.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-002",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 23,
+        "printed_page": "印刷页 23",
+        "crop": [
+          5,
+          20,
+          95,
+          91
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=23",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-002.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-003",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 24,
+        "printed_page": "印刷页 24",
+        "crop": [
+          41,
+          17,
+          96,
+          87
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=24",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-003.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-004",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 36,
+        "printed_page": "印刷页 36",
+        "crop": [
+          5,
+          18,
+          96,
+          87
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=36",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-004.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-005",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 42,
+        "printed_page": "印刷页 42",
+        "crop": [
+          5,
+          18,
+          56,
+          90
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=42",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-005.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-006",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 44,
+        "printed_page": "印刷页 44",
+        "crop": [
+          5,
+          18,
+          96,
+          91
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=44",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-006.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-007",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 52,
+        "printed_page": "印刷页 52",
+        "crop": [
+          5,
+          18,
+          96,
+          91
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=52",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-007.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-008",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 60,
+        "printed_page": "印刷页 60",
+        "crop": [
+          5,
+          18,
+          94,
+          92
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=60",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-008.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-009",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 63,
+        "printed_page": "印刷页 63",
+        "crop": [
+          10,
+          17,
+          93,
+          91
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=63",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-009.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-010",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 69,
+        "printed_page": "印刷页 69",
+        "crop": [
+          8,
+          27,
+          35,
+          84
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=69",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-010.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-011",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 69,
+        "printed_page": "印刷页 69",
+        "crop": [
+          37,
+          27,
+          94,
+          84
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=69",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-011.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-012",
+      "provenance": {
+        "source_id": "S-01",
+        "publisher": "华为",
+        "material": "数字化转型，从战略到执行",
+        "page": 88,
+        "printed_page": "印刷页 88",
+        "crop": [
+          20,
+          17,
+          96,
+          90
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf#page=88",
+        "source_link": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+        "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-012.jpg",
+        "original_package_path": "原始材料/S-01_strategy.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-013",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 3,
+        "printed_page": "",
+        "crop": [
+          3,
+          16,
+          74,
+          92
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=3",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-013.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-014",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 7,
+        "printed_page": "",
+        "crop": [
+          40,
+          19,
+          97,
+          86
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=7",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-014.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-015",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 7,
+        "printed_page": "",
+        "crop": [
+          2,
+          19,
+          39.1,
+          86
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=7",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-015.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-016",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 8,
+        "printed_page": "",
+        "crop": [
+          5,
+          15,
+          96,
+          91.5
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=8",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-016.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-017",
+      "provenance": {
+        "source_id": "S-02",
+        "publisher": "华为",
+        "material": "华为助力银行数字化转型的实践分享（柳元鑫）",
+        "page": 13,
+        "printed_page": "",
+        "crop": [
+          36.8,
+          17,
+          97,
+          92
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf#page=13",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+        "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-017.jpg",
+        "original_package_path": "原始材料/S-02_bank.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-018",
+      "provenance": {
+        "source_id": "S-03",
+        "publisher": "华为",
+        "material": "金融数智化人才培养方案（姚圣来）",
+        "page": 5,
+        "printed_page": "",
+        "crop": [
+          5,
+          23,
+          95,
+          86
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f456b95057854a4a8212395466a1c932/M2T1A669N1045020314822438916/_%E5%A7%9A%E5%9C%A3%E6%9D%A5_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E6%95%B0%E6%99%BA%E5%8C%96%E4%BA%BA%E6%89%8D%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88.pdf#page=5",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/f456b95057854a4a8212395466a1c932",
+        "sha256": "8b7c7f3b0c3d1fd9348180083bcafd587590046c360e2c639ba53cf0fce39a03",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-018.jpg",
+        "original_package_path": "原始材料/S-03_finTalent.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-019",
+      "provenance": {
+        "source_id": "S-03",
+        "publisher": "华为",
+        "material": "金融数智化人才培养方案（姚圣来）",
+        "page": 8,
+        "printed_page": "",
+        "crop": [
+          5,
+          19,
+          96,
+          74
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f456b95057854a4a8212395466a1c932/M2T1A669N1045020314822438916/_%E5%A7%9A%E5%9C%A3%E6%9D%A5_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E6%95%B0%E6%99%BA%E5%8C%96%E4%BA%BA%E6%89%8D%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88.pdf#page=8",
+        "source_link": "https://e.huawei.com/cn/documents/campaign/finance/f456b95057854a4a8212395466a1c932",
+        "sha256": "8b7c7f3b0c3d1fd9348180083bcafd587590046c360e2c639ba53cf0fce39a03",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-019.jpg",
+        "original_package_path": "原始材料/S-03_finTalent.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-020",
+      "provenance": {
+        "source_id": "S-04",
+        "publisher": "华为",
+        "material": "金融分布式新核心全面焕新，铸就新韧性、新效能、新工艺（韩满）",
+        "page": 5,
+        "printed_page": "",
+        "crop": [
+          1,
+          17,
+          66,
+          93
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/9d2fa29828cd4b58ade8f44d4206d299/M2T1A669N1045020308761542824/_%E9%9F%A9%E6%BB%A1_%E6%96%B0%E9%9F%A7%E6%80%A7_%E6%96%B0%E6%95%88%E8%83%BD_%E6%96%B0%E5%B7%A5%E8%89%BA_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E5%88%86%E5%B8%83%E5%BC%8F%E6%96%B0%E6%A0%B8%E5%BF%83%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E7%84%95%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%A8%E9%93%B6%E8%A1%8C%E6%B7%B1%E5%8C%96%E6%A0%B8%E5%BF%83%E8%BD%AC%E5%9E%8B.pdf#page=5",
+        "source_link": "https://e.huawei.com/cn/news/2024/industries/finance/new-solution-financial-distribution",
+        "sha256": "8aff15c6228912255ee88485f21d10257001dec219148fc006f1c8e057ce760f",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-020.jpg",
+        "original_package_path": "原始材料/S-04_core.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-021",
+      "provenance": {
+        "source_id": "S-04",
+        "publisher": "华为",
+        "material": "金融分布式新核心全面焕新，铸就新韧性、新效能、新工艺（韩满）",
+        "page": 6,
+        "printed_page": "",
+        "crop": [
+          2,
+          15,
+          56,
+          91
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/9d2fa29828cd4b58ade8f44d4206d299/M2T1A669N1045020308761542824/_%E9%9F%A9%E6%BB%A1_%E6%96%B0%E9%9F%A7%E6%80%A7_%E6%96%B0%E6%95%88%E8%83%BD_%E6%96%B0%E5%B7%A5%E8%89%BA_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E5%88%86%E5%B8%83%E5%BC%8F%E6%96%B0%E6%A0%B8%E5%BF%83%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E7%84%95%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%A8%E9%93%B6%E8%A1%8C%E6%B7%B1%E5%8C%96%E6%A0%B8%E5%BF%83%E8%BD%AC%E5%9E%8B.pdf#page=6",
+        "source_link": "https://e.huawei.com/cn/news/2024/industries/finance/new-solution-financial-distribution",
+        "sha256": "8aff15c6228912255ee88485f21d10257001dec219148fc006f1c8e057ce760f",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-021.jpg",
+        "original_package_path": "原始材料/S-04_core.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-022",
+      "provenance": {
+        "source_id": "S-04",
+        "publisher": "华为",
+        "material": "金融分布式新核心全面焕新，铸就新韧性、新效能、新工艺（韩满）",
+        "page": 6,
+        "printed_page": "",
+        "crop": [
+          56,
+          15,
+          99,
+          91
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/9d2fa29828cd4b58ade8f44d4206d299/M2T1A669N1045020308761542824/_%E9%9F%A9%E6%BB%A1_%E6%96%B0%E9%9F%A7%E6%80%A7_%E6%96%B0%E6%95%88%E8%83%BD_%E6%96%B0%E5%B7%A5%E8%89%BA_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E5%88%86%E5%B8%83%E5%BC%8F%E6%96%B0%E6%A0%B8%E5%BF%83%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E7%84%95%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%A8%E9%93%B6%E8%A1%8C%E6%B7%B1%E5%8C%96%E6%A0%B8%E5%BF%83%E8%BD%AC%E5%9E%8B.pdf#page=6",
+        "source_link": "https://e.huawei.com/cn/news/2024/industries/finance/new-solution-financial-distribution",
+        "sha256": "8aff15c6228912255ee88485f21d10257001dec219148fc006f1c8e057ce760f",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-022.jpg",
+        "original_package_path": "原始材料/S-04_core.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-023",
+      "provenance": {
+        "source_id": "S-05",
+        "publisher": "华为",
+        "material": "Agentic Banking AI DC: Future Architecture and Target Blueprint（King Tsui）",
+        "page": 4,
+        "printed_page": "",
+        "crop": [
+          7,
+          31,
+          96,
+          93
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f6ea1521a4d347df93565e47e6c07047/M3T1A669N1265691514353197097/HiFS%202026-Agentic%20Banking%20AIDC_Future%20Architecture%20and%20Target%20Blueprint-King%20Tsui.pdf#page=4",
+        "source_link": "https://e.huawei.com/en/documents/campaign/finance/f6ea1521a4d347df93565e47e6c07047",
+        "sha256": "58d67bc7a16eca4784428241869442a0b4cb121f9d6b49ad275d9630107fe754",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-023.jpg",
+        "original_package_path": "原始材料/S-05_aidc.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-024",
+      "provenance": {
+        "source_id": "S-05",
+        "publisher": "华为",
+        "material": "Agentic Banking AI DC: Future Architecture and Target Blueprint（King Tsui）",
+        "page": 6,
+        "printed_page": "",
+        "crop": [
+          5,
+          18,
+          96,
+          92
+        ],
+        "page_link": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f6ea1521a4d347df93565e47e6c07047/M3T1A669N1265691514353197097/HiFS%202026-Agentic%20Banking%20AIDC_Future%20Architecture%20and%20Target%20Blueprint-King%20Tsui.pdf#page=6",
+        "source_link": "https://e.huawei.com/en/documents/campaign/finance/f6ea1521a4d347df93565e47e6c07047",
+        "sha256": "58d67bc7a16eca4784428241869442a0b4cb121f9d6b49ad275d9630107fe754",
+        "preview_mode": "原页局部渲染",
+        "rights": "华为及其权利人保留权利。本包保留官方 PDF 及研究预览用于本次私下阅研；后续改编、商用或对外分发须再核对授权。原页保留原署名。",
+        "local_preview": "预览/B/B-024.jpg",
+        "original_package_path": "原始材料/S-05_aidc.pdf",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-025",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 6,
+        "printed_page": "胶片 5",
+        "crop": [
+          32,
+          20,
+          69,
+          92
+        ],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=6",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-026",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 7,
+        "printed_page": "胶片 6",
+        "crop": [
+          4,
+          24,
+          96,
+          97
+        ],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=7",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-027",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 14,
+        "printed_page": "胶片 13",
+        "crop": [
+          4,
+          22,
+          97,
+          97
+        ],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=14",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-028",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 21,
+        "printed_page": "胶片 20",
+        "crop": [
+          4,
+          21,
+          96,
+          96
+        ],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=21",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-029",
+      "provenance": {
+        "source_id": "S-06",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: Applied AI at Its Most Impactful with Agentic Enterprise Operations",
+        "page": 24,
+        "printed_page": "胶片 23",
+        "crop": [
+          3,
+          19,
+          66,
+          96
+        ],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf#page=24",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf",
+        "sha256": "28722707eb84c36eb04ec35010c2b860c3f1d4e83b7521e20daaf126b54f40ac",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-030",
+      "provenance": {
+        "source_id": "S-07",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: AI-First Companies Win the Future — Power and Utilities",
+        "page": 9,
+        "printed_page": "胶片 8",
+        "crop": [
+          4,
+          18,
+          97,
+          99
+        ],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf#page=9",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf",
+        "sha256": "71e2f9596b0be5f8da6ba08d72fe18b7fc133bfed0815720af5836b354694379",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-031",
+      "provenance": {
+        "source_id": "S-07",
+        "publisher": "BCG",
+        "material": "Executive Perspectives: AI-First Companies Win the Future — Power and Utilities",
+        "page": 19,
+        "printed_page": "胶片 18",
+        "crop": [
+          0,
+          18,
+          100,
+          99
+        ],
+        "page_link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf#page=19",
+        "source_link": "https://www.bcg.com/assets/2026/executive-perspectives-ai-first-companies-win-the-future-power-and-utilities.pdf",
+        "sha256": "71e2f9596b0be5f8da6ba08d72fe18b7fc133bfed0815720af5836b354694379",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-032",
+      "provenance": {
+        "source_id": "S-08",
+        "publisher": "BCG",
+        "material": "The Widening AI Value Gap",
+        "page": 7,
+        "printed_page": "印刷页 7",
+        "crop": [
+          5,
+          4,
+          96,
+          59
+        ],
+        "page_link": "https://www.bcg.com/assets/2025/the-widening-ai-value-gap.pdf#page=7",
+        "source_link": "https://www.bcg.com/assets/2025/the-widening-ai-value-gap.pdf",
+        "sha256": "06d0ce45752629415c69acaf59cfbec0f11ad35a173efaec77436f889dab3915",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守 BCG 使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-033",
+      "provenance": {
+        "source_id": "S-09",
+        "publisher": "麦肯锡",
+        "material": "The State of AI in 2025: Agents, Innovation, and Transformation",
+        "page": 6,
+        "printed_page": "印刷页 6",
+        "crop": [
+          22,
+          17,
+          94,
+          86
+        ],
+        "page_link": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2025-vf.pdf#page=6",
+        "source_link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+        "sha256": "c0f0e321a50214fa42c558994f70ca007bc193f9e3be180cdc102d664fe12086",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守麦肯锡使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-034",
+      "provenance": {
+        "source_id": "S-09",
+        "publisher": "麦肯锡",
+        "material": "The State of AI in 2025: Agents, Innovation, and Transformation",
+        "page": 9,
+        "printed_page": "印刷页 9",
+        "crop": [
+          22,
+          15,
+          94,
+          89
+        ],
+        "page_link": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2025-vf.pdf#page=9",
+        "source_link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+        "sha256": "c0f0e321a50214fa42c558994f70ca007bc193f9e3be180cdc102d664fe12086",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守麦肯锡使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-035",
+      "provenance": {
+        "source_id": "S-09",
+        "publisher": "麦肯锡",
+        "material": "The State of AI in 2025: Agents, Innovation, and Transformation",
+        "page": 10,
+        "printed_page": "印刷页 10",
+        "crop": [
+          22,
+          19,
+          94,
+          52
+        ],
+        "page_link": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2025-vf.pdf#page=10",
+        "source_link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+        "sha256": "c0f0e321a50214fa42c558994f70ca007bc193f9e3be180cdc102d664fe12086",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。请遵守麦肯锡使用条款；后续迁移仅提炼构图并采用有权数据与原创图形。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    },
+    {
+      "id": "B-036",
+      "provenance": {
+        "source_id": "S-10",
+        "publisher": "贝恩",
+        "material": "Winning Operating Models That Convert Strategy to Results",
+        "page": 6,
+        "printed_page": "印刷页 4",
+        "crop": [
+          10,
+          13,
+          90,
+          50
+        ],
+        "page_link": "https://media.bain.com/Images/BAIN_BRIEF_Winning_operating_models_that_convert_strategy_to_results.pdf#page=6",
+        "source_link": "https://media.bain.com/Images/BAIN_BRIEF_Winning_operating_models_that_convert_strategy_to_results.pdf",
+        "sha256": "1c649b16a38d52b364223249783f6f3ff48cf6212b52e42d88919ba6c219efd8",
+        "preview_mode": "官网原页预览",
+        "rights": "官网可阅。本包记录官方页码及局部位置，预览链接直接打开原 PDF。公开阅览不授予二次分发或套用页面的许可。",
+        "local_preview": "",
+        "original_package_path": "",
+        "archival_origin": "P1.5 S1 同一公开版本",
+        "assessment": "核对 PDF 原页实图及可提取文字后的设计判读，原生化和新业务参数为候选判断"
+      }
+    }
+  ]
+}

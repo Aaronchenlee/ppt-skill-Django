@@ -1,0 +1,86 @@
+{
+  "version": "1.1.0",
+  "source_revision": "P1.5 S2 0.1.0-candidate",
+  "files": {
+    "GOV-01_空间构图示意.png": {
+      "sha256": "66b6040e41a0e1bec8ab0b5f5e51a3940a429e58f587bd1e2baa32f7a1ab7225",
+      "bytes": 305601
+    },
+    "access-and-search.md": {
+      "sha256": "033dc3e76a9ea7f29c945fd9637726917841768bdb0e788257f6219e2f4c72f3",
+      "bytes": 2503
+    },
+    "chart_design_profiles.json": {
+      "sha256": "640de8433b64177c8825aab22d67fedbf6cbab99517847134f795aa46dd54731",
+      "bytes": 245000
+    },
+    "design_anti_patterns.json": {
+      "sha256": "7586dbe27333a4c7dc730a2bb1ed20285140545f063c7484d3849e0b86a123a1",
+      "bytes": 10763
+    },
+    "design_patterns.json": {
+      "sha256": "f0229aaa1eed1903c19345e681218eaff6dbad625e7cd5fb21703cc08c5c2ae0",
+      "bytes": 65680
+    },
+    "evidence_manifest.json": {
+      "sha256": "f883216e9d7166d9354ab63fbacac4c18b7343206afac127b89c94df5414d050",
+      "bytes": 107068
+    },
+    "governance-pattern.md": {
+      "sha256": "f9590f952480bc4c920bdb4130be1f0d2ed87895fe85cd5661463c21b44b35ee",
+      "bytes": 8470
+    },
+    "page_design_profiles.json": {
+      "sha256": "814d7732759874c7faa510ec09ee7061542c15d668c0d53c01ef902cef6623c2",
+      "bytes": 166714
+    },
+    "schema/chart_design_profiles.schema.json": {
+      "sha256": "03d2e67305c6cfa69089e9c64ce155569f771981cbcfcc3d0f6ed35b1adac025",
+      "bytes": 6704
+    },
+    "schema/design_anti_patterns.schema.json": {
+      "sha256": "bc3222171357a64dca65f96af7a8cc6238ab0b3b1a7a93890c3a72f94197eb1b",
+      "bytes": 1949
+    },
+    "schema/design_patterns.schema.json": {
+      "sha256": "79960e50d91cccdf94bac31e4fd558c38798b36d09537f4804acd433eeecc459",
+      "bytes": 3500
+    },
+    "schema/page_design_profiles.schema.json": {
+      "sha256": "884b81c6f57b136f5c1e5ea6ff7f3b3d4147bfd67f5a800f3c4c8dd56ebbb037",
+      "bytes": 6334
+    },
+    "semantic_graph.json": {
+      "sha256": "9f308b385c598013a510bfb8940235ff9ba565f51260c6052d554c1206066cd0",
+      "bytes": 7662
+    },
+    "source-field-guide.md": {
+      "sha256": "6996d953ed0eabc7c88fafd876e350291805b378c06f524f9f12f320239b94e0",
+      "bytes": 4655
+    },
+    "source-snapshot.json": {
+      "sha256": "726390d1579e23aa4c5d15113af4fdfc23a698793d90f16d13f0874ea8912e85",
+      "bytes": 3079
+    },
+    "topologies.json": {
+      "sha256": "39f764101d280054b5129ed598b83ac3b133eff105a001a2f076a8b59a9edfe3",
+      "bytes": 7547
+    },
+    "visual_language_guide.md": {
+      "sha256": "61149889fb5af4cc90dd7f709195ffad70cdda00fab95be3fa91eb714c0670ad",
+      "bytes": 7095
+    },
+    "huawei.json": {
+      "sha256": "7f84b9350d27d19a794272bebcc57f9652e1018cc2a19892bf803dadd0a9b0bf",
+      "bytes": 16718
+    },
+    "arrow_examples.json": {
+      "sha256": "3437bb32d88576d68ca8fdbe5700352be9ab799977ff38ffdd65cc7f8e7e9ad6",
+      "bytes": 13354
+    },
+    "huawei_relations.json": {
+      "sha256": "56599821c17740092725a10f378879277bfa308770ff09ed020abdd1b328c7fe",
+      "bytes": 21861
+    }
+  }
+}
