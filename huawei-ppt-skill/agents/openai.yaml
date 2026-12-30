@@ -1,0 +1,13 @@
+interface:
+  display_name: Huawei PPT Skill
+  short_description: 制作白底华为红、结论先行、证据可追溯的可编辑技术与战略汇报PPT
+  default_prompt: 用 $huawei-ppt-skill 将材料整理成基于华为浅色模板的可编辑 PPT。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
