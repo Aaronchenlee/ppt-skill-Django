@@ -1,0 +1,228 @@
+{
+  "scope": "页码含封面。pages列出取样页，page_count为原稿总页数。observation和measurements描述原稿，boundary用于迁移。样本只提供设计依据。",
+  "transfer_policy": "用留白、对齐、共用浅灰底面组织内容。禁用侧边带强调色条的卡片、内容细分割线及任何柱状图、条形图、瀑布图。数据贴近对象与单位，重点数字只略放大。原稿中的例外一律不迁移。",
+  "evidence_levels": {
+    "A": "原始PPTX的XML测量与整页渲染互证。",
+    "B": "演示稿PDF的文字或图形测量与整页渲染互证，不能推断原生对象。",
+    "C": "官网演示稿正文或结构抽读，仅用于判断关系。"
+  },
+  "measurement_notes": "H06、H08、H09按原件SHA-256核对版本。坐标均从左上角起。PDF文字位置取基线原点。PPTX的id为页内p:cNvPr/@id，框位置与大小取a:xfrm，12700EMU为1pt。自定义路径按path宽高映射到对象框。显式字号取a:rPr/@sz除以100。原生框坐标与PDF字形位置分开比较。",
+  "records": [
+    {
+      "id": "H01",
+      "title": "数字化转型，从战略到执行",
+      "relations": "经营分析　分项比较　逐行对照　趋势　阶段矩阵　指标树　位置对照　城市剖面　协同　供应链",
+      "observation": "第5页将三种不同证据各配局部结论与来源。第20页按同一组阶段对齐不同对象。第23页中心评估框架外接指标。第42页用物理空间定位应用，右侧列目标。第76页分组条形旁接证据与解释。第55页先将业务阶段与系统逐列对应，跨多环节的管理能力横向覆盖相关系统。",
+      "boundary": "第76页只借用逐行对应。数值和单位紧随对象，解释对齐同一行。预测、实绩分开标注，各保留来源。",
+      "pages": [
+        5,
+        7,
+        8,
+        10,
+        12,
+        14,
+        16,
+        20,
+        23,
+        27,
+        34,
+        37,
+        42,
+        49,
+        55,
+        58,
+        64,
+        76,
+        87
+      ],
+      "url": "https://e.huawei.com/cn/material/enterprise/85edb14ae4d9452cbde0777ab9c5d8e7",
+      "original": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/85edb14ae4d9452cbde0777ab9c5d8e7/M1T1A669N718838164864135169/0407%20%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B_%E4%BB%8E%E6%88%98%E7%95%A5%E5%88%B0%E6%89%A7%E8%A1%8C%20%20%E5%9B%BD%E5%AE%B6-%E5%9F%8E%E5%B8%82-%E8%A1%8C%E4%B8%9A-%E4%BC%81%E4%B8%9A.pdf",
+      "sha256": "9994deab41cf2f8d2ae6194fe918f8efc72b6b2ed8c3dd1e42028936c700de87",
+      "method": "PowerPoint导出PDF逐页渲染与文字测量",
+      "evidence_level": "B",
+      "measurements": {
+        "55": "PDF中相邻两处系统名的左端分别约为290.7和449.5pt，字号约10.56pt。模块内容量不同，起点纵坐标不同，横向用阶段定位。"
+      }
+    },
+    {
+      "id": "H02",
+      "title": "华为助力银行数字化转型的实践",
+      "relations": "并行协作　行动　时序　架构　映射　阶段　流程　案例",
+      "observation": "第4页把输入、能力和管理关注点放在同一读线上。第6页四个小图共用一个解释栏。第10页左侧分层架构逐行对应右侧管理要求。",
+      "boundary": "相应的管理动作与能力按行对齐，用行距分组。只有证据支持时才连接因果。",
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        10,
+        15
+      ],
+      "url": "https://e.huawei.com/cn/documents/campaign/finance/7ba95aa2511b43d18b680f91984073f4",
+      "original": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/7ba95aa2511b43d18b680f91984073f4/M2T1A669N1045296807381037163/_%E6%9F%B3%E5%85%83%E9%91%AB_%E5%8D%8E%E4%B8%BA%E5%8A%A9%E5%8A%9B%E9%93%B6%E8%A1%8C%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%AE%9E%E8%B7%B5.pdf",
+      "sha256": "39da6628eb3cc2e6ac5757b1767ff6ce340355667e67c0231a1c4c9e8bbf59bb",
+      "method": "PowerPoint导出PDF逐页渲染与文字测量",
+      "evidence_level": "B"
+    },
+    {
+      "id": "H03",
+      "title": "华为金融数智化人才培养方案",
+      "relations": "能力　人才　矩阵　支撑　体系　分层　底座",
+      "observation": "第4页以能力分层为中轴，规划、评价和资源各占不同位置。第10页认证路径与底部规模数字分离。",
+      "boundary": "只把共同条件放入跨列底座，单项资源归入所属列。每个规模数紧跟对象，阶段另标。",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        10
+      ],
+      "url": "https://e.huawei.com/cn/documents/campaign/finance/f456b95057854a4a8212395466a1c932",
+      "original": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f456b95057854a4a8212395466a1c932/M2T1A669N1045020314822438916/_%E5%A7%9A%E5%9C%A3%E6%9D%A5_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E6%95%B0%E6%99%BA%E5%8C%96%E4%BA%BA%E6%89%8D%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88.pdf",
+      "sha256": "8b7c7f3b0c3d1fd9348180083bcafd587590046c360e2c639ba53cf0fce39a03",
+      "method": "PowerPoint导出PDF逐页渲染与文字测量",
+      "evidence_level": "B"
+    },
+    {
+      "id": "H04",
+      "title": "华为金融分布式新核心解决方案焕新发布",
+      "relations": "网络　架构　拓扑　主备　连接　交接　工程　旅程",
+      "observation": "第5页左右系统保持同构，在连接处标出不同技术关系。第8页开发流程横向展开，右侧独立解释能力。",
+      "boundary": "两端同类设备按相同顺序和尺度排列。只连真实接口，数据流沿已知方向加箭头。",
+      "pages": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "url": "https://e.huawei.com/cn/news/2024/industries/finance/new-solution-financial-distribution",
+      "original": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/9d2fa29828cd4b58ade8f44d4206d299/M2T1A669N1045020308761542824/_%E9%9F%A9%E6%BB%A1_%E6%96%B0%E9%9F%A7%E6%80%A7_%E6%96%B0%E6%95%88%E8%83%BD_%E6%96%B0%E5%B7%A5%E8%89%BA_%E5%8D%8E%E4%B8%BA%E9%87%91%E8%9E%8D%E5%88%86%E5%B8%83%E5%BC%8F%E6%96%B0%E6%A0%B8%E5%BF%83%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E7%84%95%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%A8%E9%93%B6%E8%A1%8C%E6%B7%B1%E5%8C%96%E6%A0%B8%E5%BF%83%E8%BD%AC%E5%9E%8B.pdf",
+      "sha256": "8aff15c6228912255ee88485f21d10257001dec219148fc006f1c8e057ce760f",
+      "method": "PowerPoint导出PDF逐页渲染与文字测量",
+      "evidence_level": "B"
+    },
+    {
+      "id": "H05",
+      "title": "HiFS 2026 — Agentic Banking AI DC, Future Architecture and Target Blueprint",
+      "relations": "大会　深色　技术架构　数据中心　物理剖面　演进　网络",
+      "observation": "第2页以纵向阶段分区承接时间轨迹。第4页在场景剖面上直接定位算力、存储和运维。第6页左右分别是需求与方案，中间是架构。",
+      "boundary": "图示各构件须有名称和依赖依据。剖面只有在位置能传达业务信息时才使用。",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "url": "https://e.huawei.com/en/documents/campaign/finance/f6ea1521a4d347df93565e47e6c07047",
+      "original": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/f6ea1521a4d347df93565e47e6c07047/M3T1A669N1265691514353197097/HiFS%202026-Agentic%20Banking%20AIDC_Future%20Architecture%20and%20Target%20Blueprint-King%20Tsui.pdf",
+      "sha256": "58d67bc7a16eca4784428241869442a0b4cb121f9d6b49ad275d9630107fe754",
+      "method": "PowerPoint导出PDF逐页渲染与文字测量",
+      "evidence_level": "B"
+    },
+    {
+      "id": "H06",
+      "title": "2025年华为ICT人才生态业务主打胶片（中文浅色）",
+      "relations": "ICT　人才　共享框架　跨层　底座　矩阵　分类　分层　认证　就近数字　浅色　阶段箭头　图标　串行环节",
+      "observation": "第6页将三类客户、生态伙伴和六类业务分层。第7页区分认可事项和实际影响。第11页将技术阶段与分领域数据并置。第26页按三层技术栈展开六个领域，项目管理跨层，认证等级另列。第38页规划、评估分居两端，中央按三类人才对应培训，运营服务横跨底部。第13页上方三个同高箭形标题，下方五类对象以不同图标识别，底部横向共用一条结论。",
+      "boundary": "第38页只将公共服务贯通，专项内容留在所属行。评价等级与三类人才没有逐行配对关系。第26页区分技术方向和认证类别，底部规模数改贴各自对象，保留各页统计时点。",
+      "pages": [
+        6,
+        7,
+        11,
+        13,
+        26,
+        38
+      ],
+      "url": "https://e.huawei.com/cn/documents/others/d5d24e7be4574e149398292ad9ae5e1c",
+      "method": "原始PDF逐页查看选样，读取文字片段的字号、基线原点和矢量底色区域。每页约960.48×540pt。",
+      "original": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/d5d24e7be4574e149398292ad9ae5e1c/M3T1A669N1209811919395713158/_%E4%B8%AD%E6%96%87%E6%B5%85%E8%89%B2_2025%E5%B9%B4%E5%8D%8E%E4%B8%BAICT%E4%BA%BA%E6%89%8D%E7%94%9F%E6%80%81%E4%B8%9A%E5%8A%A1%E4%B8%BB%E6%89%93%E8%83%B6%E7%89%87%20V2_1_1117.pdf",
+      "sha256": "959f42df26f20d74dfd7e5951e66359ed6196cfe2a40a24999240905a793b343",
+      "page_count": 62,
+      "evidence_level": "B",
+      "measurements": {
+        "6,7,11": "三个标题首字基线起点分别为(58.8,66.0)、(58.1,65.3)、(59.9,64.4)pt，字号约28.1pt，色值#C00000。",
+        "26": "主体六个领域按1、1、4行归入三层。三片内容底色的左边均在x=137.3pt，相邻大片间隙约5pt。跨层项目管理区x=674.6至722.9pt，认证等级区x=728.2至911.8pt。题中22个技术方向与23类认证需分清口径。",
+        "38": "规划、培养、评估三处标题的基线y分别为152.2、152.1、152.3pt，字号约16.1pt。三类人才标签左端均为x=198.8pt。上部五组数值约13.9pt、对象约11.0pt，每组基线相差约1.2pt。",
+        "13": "PDF中三段标题首字原点x分别约149.0、431.3、703.0pt，基线均为148.6pt，字号16.08pt。三个议题与五类对象数量不等，不推断一一对应。"
+      }
+    },
+    {
+      "id": "H07",
+      "title": "Deep Dive into the Enterprise Value Chain to Unleash Digital and Intelligent Productivity",
+      "relations": "制造　质检　模型复用　流程　案例　多智能体　绩效　业务价值",
+      "observation": "第5页基础模型、少量产线图像和任务适配与客户结果并置。第6页工作分解对应应用案例，第8页组织分层与项目实践配对。",
+      "boundary": "把企业样例与通用方法分开。案例指标不推广为普遍成效。各环节耗时不擅自合计。",
+      "pages": [
+        5,
+        6,
+        8
+      ],
+      "url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/f244b6b9bb9a4dcab23a826754ee65b7/M3T1A669N1178078299859005480/1_Deep%20Dive%20into%20the%20Enterprise%20Value%20Chain%20to%20Unleash%20Digital%20and%20Intelligent%20Productivity.pdf",
+      "method": "官网演示稿正文及图形结构抽读",
+      "evidence_level": "C"
+    },
+    {
+      "id": "H08",
+      "title": "iMasterCloud DME IQ技术主打胶片（客户版）",
+      "relations": "DME　ICT　图解　图文　接入　汇聚　平台　运维　流程　部署　案例　就近数字　服务条件　行首图标　比例环　行对齐",
+      "observation": "第6页左图表达三类资源经HTTPS接入云端，右侧说明实时管理、事前预防与事后处理。第10页分开展示五步流程、四个参与方和三幅界面。第12页把问题、分析引擎和处置方式横向排列。第14页左图为多场区接入，右侧分述感知范围、人均维护量和介入时效。第16页两种接入方式汇向同一平台。第9页五类指标各配小图标，左下界面以内嵌圆环突出健康评分。",
+      "boundary": "第6页借用资源与云端的关系，第14页优先参考句内数据。对象、数值、单位和限制同处一行或一段，只略放大关键数。避免把介入时长写成解决时长。第10页按实际职责对应流程。第16页的客户端配置仅归需要该客户端的方案。",
+      "pages": [
+        6,
+        9,
+        10,
+        12,
+        14,
+        16
+      ],
+      "url": "https://e.huawei.com/cn/documents/products/storage/a998e8e03788438b8a98461d7048b0a6",
+      "sha256": "c12850c9b49a7533291f57660da171a7548f7774a6e04b2beb82dd8900a9236c",
+      "page_count": 19,
+      "method": "原始PPTX按文稿页序读取选页XML，并与本地转出的整页图对照。每页约960.38×540pt。",
+      "evidence_level": "A",
+      "measurements": {
+        "6": "云轮廓id141宽280.9pt，底部资源外框id76宽329.7pt，两者中心x约224和226pt。说明框id85、177、175的左边均为657.3pt。原稿顶部数字与对象分别24和16pt，只记录差异。",
+        "10": "五个步骤id275至279的上边均为146.6pt，四个参与方图组id2、232、242、297的上边均为189.1pt。两组数量不同。",
+        "12": "问题示例id28、分析引擎id26、处置方式id96的左边分别为61.9、326.2、510.9pt。",
+        "14": "左图底面id142宽388.8pt。三段正文id132、28、249的框均从x=646.3pt开始，宽266.5pt，句中数据与正文均为14pt。另有24pt独立重点与短下划线，不沿用。",
+        "16": "模式标题id46、51的上边均为96.7pt，宽均为134.8pt。下部配置表id81的适用对象由id38标明。",
+        "9": "PPTX中的id8至12高度14.2至17.0pt，横向中心均约465pt。圆环在原稿中表示分数，迁移为占比图时须另核分子和分母。"
+      }
+    },
+    {
+      "id": "H09",
+      "title": "《韧性DC白皮书》简介（韧性DC白皮书主打胶片）",
+      "relations": "数据中心　韧性　共享框架　灰梯形　檐头　通底台座　底座　跨层　问题与举措　拓扑　演练　链路　就近数字　硬件　机框　实体接线　共同底座　经营影响",
+      "observation": "第32页三类难点对应五项分层举措与两项跨层举措。第33、35、38、40页都用窄栏说明问题、宽栏展开方案，右图依次呈现扩容阶段、近地保护、应用部署和多城调用。第35页通底台座限于右图。第40页把调用量和时延贴在链路上。第42页上方排阶段，下方组织覆盖整个演练。第26页以硬件位置组织拓扑，右侧列出与方案对应的备份条件。第91页四项影响共用幅宽接近的一处汇总结论。",
+      "boundary": "浅灰檐头宽度随图文需要变化。台座只跨共同受支撑的对象，单个站点的条件就近说明。用留白分开理由，连线保留真实调用、同步或移交。数值紧随对应链路，保留单位。",
+      "pages": [
+        26,
+        32,
+        33,
+        35,
+        38,
+        40,
+        42,
+        91
+      ],
+      "url": "https://e.huawei.com/cn/documents/solutions/data-center/38e5213e027247209dddcd4b84a2e494",
+      "sha256": "f7d995f1ad30de87639ab638613fffec24e6c6d64b4820ea5c5311c88312c1ef",
+      "page_count": 95,
+      "method": "原始PPTX按文稿页序读取选页XML，并与本地转出的整页图对照。每页约960.38×540pt。",
+      "evidence_level": "A",
+      "measurements": {
+        "32": "主图组id33宽772.5pt、高324.3pt。右侧两项贯穿三层，在每层内各读一次会重复计算。",
+        "33,35,38,40": "各页id504、505均为trapezoid，约高31.5pt。两檐头宽度依次为220.0与559.4、220.0与559.4、220.0与539.8、236.6与539.8pt。第40页调用指标见id629至632。",
+        "35": "左、右檐头间距约25.9pt。下方两块灰底id503、501的上边均为149.0pt。右图id236的第一条自定义路径折算后约从x=356.9至839.4pt，高21.4pt，跨两站标示共同传输条件。左栏原有两道细分割线，不沿用。",
+        "42": "上部过程和底部组织的背景id293、295左边均为107.6pt，宽均为745.3pt，底部高60.8pt。",
+        "26": "对象组id28左上角约为(100.3,125.6)pt，宽471.3pt、高322.0pt。右侧id5、204、209的左边均为613.5pt。设备图先保接线，再加细部。",
+        "91": "主体id132宽760.8pt，汇总面id160宽754.9pt。两者横向中心均约480.2pt。只在结论确实覆盖所有对象时借用。"
+      }
+    }
+  ]
+}

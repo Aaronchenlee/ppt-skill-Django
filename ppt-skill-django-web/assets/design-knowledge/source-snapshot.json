@@ -1,0 +1,77 @@
+{
+  "source_version": "0.1.0-candidate",
+  "original_fingerprints_sha256": "21e037253057434772d6be14e1ca7abf90f0eb80cedf4749bd6914b19228d1df",
+  "original_source": "P1.5_S2_候选视觉设计知识库",
+  "copied": {
+    "page_design_profiles.json": {
+      "original_path": "page_design_profiles.json",
+      "sha256": "814d7732759874c7faa510ec09ee7061542c15d668c0d53c01ef902cef6623c2",
+      "bytes": 166714
+    },
+    "chart_design_profiles.json": {
+      "original_path": "chart_design_profiles.json",
+      "sha256": "640de8433b64177c8825aab22d67fedbf6cbab99517847134f795aa46dd54731",
+      "bytes": 245000
+    },
+    "design_patterns.json": {
+      "original_path": "design_patterns.json",
+      "sha256": "f0229aaa1eed1903c19345e681218eaff6dbad625e7cd5fb21703cc08c5c2ae0",
+      "bytes": 65680
+    },
+    "design_anti_patterns.json": {
+      "original_path": "design_anti_patterns.json",
+      "sha256": "7586dbe27333a4c7dc730a2bb1ed20285140545f063c7484d3849e0b86a123a1",
+      "bytes": 10763
+    },
+    "evidence_manifest.json": {
+      "original_path": "evidence_manifest.json",
+      "sha256": "074b5d4a2e9fd86e843dc8a279f6aab3d89829ec8fb16a2af4b707b3924ff55f",
+      "bytes": 107135
+    },
+    "semantic_graph.json": {
+      "original_path": "semantic_graph.json",
+      "sha256": "9f308b385c598013a510bfb8940235ff9ba565f51260c6052d554c1206066cd0",
+      "bytes": 7662
+    },
+    "visual_language_guide.md": {
+      "original_path": "visual_language_guide.md",
+      "sha256": "009cedbeb9fb0c37943adbfb32981186eb198fab1091d850a89d3dd3640e28c0",
+      "bytes": 7136
+    },
+    "governance-pattern.md": {
+      "original_path": "权限与审计专项.md",
+      "sha256": "b2be1e0ea88a6b2a347f2785afc4f0449c312c641ade0f35bec7e35fe09975c8",
+      "bytes": 10860
+    },
+    "source-field-guide.md": {
+      "original_path": "字段与调用说明.md",
+      "sha256": "783906509e50ab2ebeed08413fc6f6fe51ef697aa22b0f7fe92832f1dda2c697",
+      "bytes": 4616
+    },
+    "schema/chart_design_profiles.schema.json": {
+      "original_path": "schema/chart_design_profiles.schema.json",
+      "sha256": "03d2e67305c6cfa69089e9c64ce155569f771981cbcfcc3d0f6ed35b1adac025",
+      "bytes": 6704
+    },
+    "schema/design_anti_patterns.schema.json": {
+      "original_path": "schema/design_anti_patterns.schema.json",
+      "sha256": "bc3222171357a64dca65f96af7a8cc6238ab0b3b1a7a93890c3a72f94197eb1b",
+      "bytes": 1949
+    },
+    "schema/design_patterns.schema.json": {
+      "original_path": "schema/design_patterns.schema.json",
+      "sha256": "79960e50d91cccdf94bac31e4fd558c38798b36d09537f4804acd433eeecc459",
+      "bytes": 3500
+    },
+    "schema/page_design_profiles.schema.json": {
+      "original_path": "schema/page_design_profiles.schema.json",
+      "sha256": "884b81c6f57b136f5c1e5ea6ff7f3b3d4147bfd67f5a800f3c4c8dd56ebbb037",
+      "bytes": 6334
+    },
+    "GOV-01_空间构图示意.png": {
+      "original_path": "GOV-01_空间构图示意.png",
+      "sha256": "46d2ee81bbe3bf31c4b38075f5e88c5a012a23825ca061cac72a2827bcd7d73f",
+      "bytes": 143375
+    }
+  }
+}

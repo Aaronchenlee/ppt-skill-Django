@@ -1,0 +1,12 @@
+interface:
+  display_name: ppt skill django web
+  short_description: ppt-skill-Django V4。跨模型、离线制作华为风格高层汇报、战略洞察、管理咨询、经营分析和ICT方案，适合外部harness。由Word、PDF、PPTX和大纲提炼结论与证据，用业务JSON生成高清预览和可编辑PowerPoint。先辨认24类业务关系，按内容、空间和相邻页选择构图。含27种图形、7种组合、平级多构图、漏斗和反馈检查、渐变形状箭头、主体插图、中文排版和导出检查，支持旧稿修改。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

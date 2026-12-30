@@ -1,0 +1,331 @@
+{
+  "version": "1.0.0",
+  "basis": "从设计模式档案的不变量、关系标签和构图规则提取。拓扑与不变量为检索标签，具体限制继续以模式原文和原始业务证据为准。",
+  "records": {
+    "PG-01": {
+      "topology": "dominant-with-evidence",
+      "invariants": [
+        "main-visual-stands-alone",
+        "secondary-evidence-has-role"
+      ]
+    },
+    "PG-02": {
+      "topology": "core-and-wings",
+      "invariants": [
+        "shared-core",
+        "explicit-membership"
+      ]
+    },
+    "PG-03": {
+      "topology": "aligned-comparison",
+      "invariants": [
+        "aligned-categories",
+        "comparable-scope",
+        "noncomparable-items-marked"
+      ]
+    },
+    "PG-04": {
+      "topology": "paired-journeys",
+      "invariants": [
+        "same-business-object",
+        "mapped-touchpoints",
+        "evidenced-order"
+      ]
+    },
+    "PG-05": {
+      "topology": "adjacent-diagnosis",
+      "invariants": [
+        "criteria-and-position",
+        "comparable-dimensions"
+      ]
+    },
+    "PG-06": {
+      "topology": "magnitude-with-context",
+      "invariants": [
+        "comparable-scope",
+        "explicit-example-mapping"
+      ]
+    },
+    "PG-07": {
+      "topology": "shared-capability",
+      "invariants": [
+        "shared-support",
+        "explicit-coverage",
+        "no-implied-sequence"
+      ]
+    },
+    "PG-08": {
+      "topology": "parallel-evidence",
+      "invariants": [
+        "shared-conclusion",
+        "separate-denominators"
+      ]
+    },
+    "PG-09": {
+      "topology": "parallel-tracks",
+      "invariants": [
+        "same-level",
+        "shared-goal",
+        "no-implied-sequence"
+      ]
+    },
+    "PG-10": {
+      "topology": "anchored-spatial-scene",
+      "invariants": [
+        "real-spatial-anchor",
+        "explicit-membership"
+      ]
+    },
+    "PG-11": {
+      "topology": "aligned-evolution",
+      "invariants": [
+        "evidenced-stages",
+        "concept-versus-observed"
+      ]
+    },
+    "PG-12": {
+      "topology": "value-to-beneficiary",
+      "invariants": [
+        "explicit-beneficiary",
+        "no-implied-causality"
+      ]
+    },
+    "PG-13": {
+      "topology": "closed-loop",
+      "invariants": [
+        "evidenced-order",
+        "evidenced-feedback"
+      ]
+    },
+    "CT-01": {
+      "topology": "value-to-beneficiary",
+      "invariants": [
+        "explicit-beneficiary",
+        "no-implied-causality"
+      ]
+    },
+    "CT-02": {
+      "topology": "weights-and-dictionary",
+      "invariants": [
+        "common-denominator",
+        "explicit-membership"
+      ]
+    },
+    "CT-03": {
+      "topology": "two-axis-diagnosis",
+      "invariants": [
+        "comparable-dimensions",
+        "evidenced-boundaries",
+        "no-implied-causality"
+      ]
+    },
+    "CT-04": {
+      "topology": "core-and-neighborhoods",
+      "invariants": [
+        "shared-core",
+        "same-level",
+        "no-implied-sequence"
+      ]
+    },
+    "CT-05": {
+      "topology": "anchored-spatial-scene",
+      "invariants": [
+        "real-spatial-anchor",
+        "explicit-coverage",
+        "evidenced-links"
+      ]
+    },
+    "CT-06": {
+      "topology": "magnitude-with-context",
+      "invariants": [
+        "comparable-scope",
+        "explicit-example-mapping",
+        "no-implied-causality"
+      ]
+    },
+    "CT-07": {
+      "topology": "aligned-evolution",
+      "invariants": [
+        "evidenced-stages",
+        "concept-versus-observed"
+      ]
+    },
+    "CT-08": {
+      "topology": "matched-scatterplots",
+      "invariants": [
+        "common-axis",
+        "independent-covariates",
+        "no-implied-causality"
+      ]
+    },
+    "CT-09": {
+      "topology": "stacked-columns",
+      "invariants": [
+        "additive-exclusive-components",
+        "shared-zero"
+      ]
+    },
+    "CT-10": {
+      "topology": "discrete-state-matrix",
+      "invariants": [
+        "stable-row-column-address",
+        "explicit-missing-data",
+        "state-vocabulary"
+      ]
+    },
+    "CT-11": {
+      "topology": "shared-capability",
+      "invariants": [
+        "shared-support",
+        "explicit-coverage",
+        "no-implied-sequence"
+      ]
+    },
+    "CT-12": {
+      "topology": "paired-journeys",
+      "invariants": [
+        "same-business-object",
+        "mapped-touchpoints",
+        "evidenced-order"
+      ]
+    },
+    "CT-13": {
+      "topology": "closed-loop",
+      "invariants": [
+        "evidenced-order",
+        "evidenced-feedback",
+        "explicit-membership"
+      ]
+    },
+    "CT-14": {
+      "topology": "parallel-tracks",
+      "invariants": [
+        "shared-goal",
+        "independent-tracks",
+        "evidenced-order"
+      ]
+    },
+    "CT-15": {
+      "topology": "mirrored-failure-domains",
+      "invariants": [
+        "evidenced-symmetry",
+        "fault-isolation",
+        "evidenced-links"
+      ]
+    },
+    "CT-16": {
+      "topology": "sharded-expansion",
+      "invariants": [
+        "explicit-instance-roles",
+        "fault-isolation",
+        "evidenced-scaling"
+      ]
+    },
+    "CT-17": {
+      "topology": "common-threshold-ranking",
+      "invariants": [
+        "comparable-scope",
+        "common-denominator",
+        "no-implied-causality"
+      ]
+    },
+    "CT-18": {
+      "topology": "aligned-responsibility",
+      "invariants": [
+        "same-business-object",
+        "explicit-actors",
+        "explicit-coverage"
+      ]
+    },
+    "CT-19": {
+      "topology": "process-feedback-support",
+      "invariants": [
+        "evidenced-order",
+        "evidenced-feedback",
+        "shared-support"
+      ]
+    },
+    "CT-20": {
+      "topology": "role-ecosystem",
+      "invariants": [
+        "explicit-actors",
+        "evidenced-links"
+      ]
+    },
+    "CT-21": {
+      "topology": "scenario-small-multiples",
+      "invariants": [
+        "comparable-scope",
+        "concept-versus-observed",
+        "scenario-assumptions"
+      ]
+    },
+    "CT-22": {
+      "topology": "quantitative-matrix",
+      "invariants": [
+        "stable-row-column-address",
+        "common-denominator",
+        "explicit-missing-data"
+      ]
+    },
+    "CT-23": {
+      "topology": "additive-waterfall",
+      "invariants": [
+        "common-denominator",
+        "additive-exclusive-components",
+        "subtotal-validation"
+      ]
+    },
+    "CT-24": {
+      "topology": "common-axis-grouped",
+      "invariants": [
+        "common-axis",
+        "common-denominator",
+        "approximation-marked",
+        "comparable-scope",
+        "shared-zero"
+      ]
+    },
+    "CT-25": {
+      "topology": "strategy-execution-bridge",
+      "invariants": [
+        "evidenced-links",
+        "explicit-intermediary",
+        "no-implied-causality"
+      ]
+    },
+    "CT-26": {
+      "topology": "hierarchy-support",
+      "invariants": [
+        "evidenced-hierarchy",
+        "explicit-membership"
+      ]
+    },
+    "CT-27": {
+      "topology": "paired-mapping-bridge",
+      "invariants": [
+        "explicit-intermediary",
+        "evidenced-links",
+        "no-implied-sequence"
+      ]
+    },
+    "CT-28": {
+      "topology": "aligned-actor-substitution",
+      "invariants": [
+        "same-business-object",
+        "explicit-actors",
+        "evidenced-stages"
+      ]
+    },
+    "GOV-01": {
+      "topology": "gated-governance",
+      "invariants": [
+        "deny-means-no-action",
+        "takeover-not-auto-approval",
+        "stop-priority",
+        "audit-coverage",
+        "evidenced-links"
+      ]
+    }
+  }
+}

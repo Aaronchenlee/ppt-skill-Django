@@ -1,0 +1,1568 @@
+{
+  "version": "0.1.0-candidate",
+  "status": "候选",
+  "kind": "design_patterns",
+  "records": [
+    {
+      "id": "PG-01",
+      "name": "主图统领，旁侧证据回答另一问",
+      "level": "page",
+      "sources": [
+        "A-005",
+        "A-019",
+        "A-021",
+        "A-027"
+      ],
+      "relations": [
+        "佐证",
+        "结构解释"
+      ],
+      "objective": "一眼看懂系统，再找到能支持标题的应用或运行证据。",
+      "layout_rules": "主图用连续空间或拓扑解释怎么组成，旁栏以案例、目标或经营含义回答为什么相关。案例有口径差异时用独立字段。",
+      "information_organization": "主图用连续空间或拓扑解释怎么组成，旁栏以案例、目标或经营含义回答为什么相关。案例有口径差异时用独立字段。",
+      "hierarchy": "主图整体形态优先，其次关键中枢或边界，旁侧证据最后。",
+      "elements": "场景、拓扑、口径证据、标题结论。",
+      "reading": "标题→主图定位整体→看旁栏回答落地和影响。",
+      "capacity_budget": "主图约占正文 55%–73% 宽，优先 1 张主图加 1–3 项佐证。",
+      "applies": "园区应用、跨站韧性、产业生态。",
+      "excludes": "两边需等权比较或旁栏没有独立证据。",
+      "mutable": "旁栏可换成底部或缩为局部证据，主图裁切仍需可读。",
+      "invariant": "主图独立回答核心判断，旁栏有明确佐证或限定角色。",
+      "native_difficulty": "中。空区和段落可原生，主图依其模式。",
+      "counterexample": "左图讲架构，右栏重复六个组件名字。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-07",
+        "AP-09",
+        "AP-10"
+      ],
+      "required_facts": [
+        "可定位主结构",
+        "互补证据",
+        "明确布局角色"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-02",
+      "name": "中央模型与两翼解释",
+      "level": "page",
+      "sources": [
+        "A-002",
+        "A-004",
+        "A-009"
+      ],
+      "relations": [
+        "归属",
+        "中心关联"
+      ],
+      "objective": "读者能在一个视觉中心建立整体，再按归属读取大量标注。",
+      "layout_rules": "中心保留短主词。两翼以邻位或有起止的牵引标注归属，不形成横向流程。",
+      "information_organization": "中心保留短主词。两翼以邻位或有起止的牵引标注归属，不形成横向流程。",
+      "hierarchy": "中心、扇区或四域、两翼说明。",
+      "elements": "核心对象、环／分域、边注区。",
+      "reading": "核→域→边注。",
+      "capacity_budget": "3–6 个主域，左右各不超过约 6 组详细释义。",
+      "applies": "诊断指标、以用户为中心的能力或需求。",
+      "excludes": "交叉依赖多于同一中心，或域之间有必须呈现的执行顺序。",
+      "mutable": "可调域数、字号和两翼分布。",
+      "invariant": "角色归属及是否有总量；不得以环暗示反馈。",
+      "native_difficulty": "中。需要求解文字槽位而非复制全页。",
+      "counterexample": "中心塞满字，外圈同样大而无归属标签。",
+      "anti_patterns": [
+        "AP-01",
+        "AP-04",
+        "AP-07"
+      ],
+      "required_facts": [
+        "共享核心",
+        "明确域归属"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-03",
+      "name": "同形对照与共同阅读标尺",
+      "level": "page",
+      "sources": [
+        "A-008",
+        "A-020",
+        "A-025",
+        "A-028"
+      ],
+      "relations": [
+        "对照",
+        "相关",
+        "条件比较"
+      ],
+      "objective": "对齐同一对象或阅读规则，差异能逐项定位。",
+      "layout_rules": "基底同形、对齐起线／视域或行角色。图例共用；单位异质时各面板分开读。",
+      "information_organization": "基底同形、对齐起线／视域或行角色。图例共用；单位异质时各面板分开读。",
+      "hierarchy": "对照轴／边界优先，证据与限定随后。",
+      "elements": "配对主图、同位标签、统一图例或各自口径。",
+      "reading": "先读对照规则→同位检索差异→读脚注。",
+      "capacity_budget": "建议横向 2–3 面板，通常每面板 2–5 项重点。",
+      "applies": "技术方案、职责边界、相关性小倍图。",
+      "excludes": "对象无共同对照口径或目标是时间接续。",
+      "mutable": "面板方向、共同域与独立域的比例、焦点标记。",
+      "invariant": "相同语义必须同编码，不把独立尺度伪装成共轴。",
+      "native_difficulty": "中。依标尺和面板组装。",
+      "counterexample": "上左和右下两张带不同基准的柱图直接宣称增长更大。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-09",
+        "AP-11"
+      ],
+      "required_facts": [
+        "明确比较对象",
+        "可比维度",
+        "非可比维度已标"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-04",
+      "name": "旧新旅程对照，辅助区解释改造杠杆",
+      "level": "page",
+      "sources": [
+        "A-013"
+      ],
+      "relations": [
+        "对照",
+        "时序",
+        "支撑"
+      ],
+      "objective": "同一业务对象的变化、痛点落位及背后能力可在一页核对。",
+      "layout_rules": "大区放上下旧新旅程，中缝放局部痛点或变化，窄区单列管理逻辑和底座。",
+      "information_organization": "大区放上下旧新旅程，中缝放局部痛点或变化，窄区单列管理逻辑和底座。",
+      "hierarchy": "两条旅程同权，发生变化的触点和支持为次重点。",
+      "elements": "上下图轨、痛点间隙、抓手、支撑带。",
+      "reading": "旧轨→局部痛点→新轨→回看使能。",
+      "capacity_budget": "两种状态，优先 3–6 个功能触点，例外、删除和新增可显式映射。",
+      "applies": "渠道服务改造、审批与交付体验。",
+      "excludes": "两条旅程终点不同，或缺少可映射触点。",
+      "mutable": "保留新增／合并槽位、替换示例。",
+      "invariant": "功能触点的同一语义、各状态真实顺序、支撑与时序分离。",
+      "native_difficulty": "中高。对应线与基座需单独排布。",
+      "counterexample": "把中台作为客户排队后的第五步。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-03",
+        "AP-04"
+      ],
+      "required_facts": [
+        "同一业务对象",
+        "触点对应",
+        "顺序有据",
+        "使能有据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-05",
+      "name": "评价依据与诊断落点邻接",
+      "level": "page",
+      "sources": [
+        "A-003",
+        "A-011"
+      ],
+      "relations": [
+        "诊断",
+        "定位",
+        "状态"
+      ],
+      "objective": "同时说明判别口径和对象落点，保证诊断可查。",
+      "layout_rules": "窄区定义评估维度或战略导读，宽区用二维定位或状态矩阵承载结果。",
+      "information_organization": "窄区定义评估维度或战略导读，宽区用二维定位或状态矩阵承载结果。",
+      "hierarchy": "阅读规则和编码图例优先，其次主体落点、可查解释。",
+      "elements": "规则面板、坐标或矩阵、状态图例、样本。",
+      "reading": "规则→坐标或行列图例→具体对象→限制。",
+      "capacity_budget": "4–8 类列，演示空间优先不超过约 12–16 行；细读可增加。",
+      "applies": "能力盘点、区域准备度、技术成熟状态。",
+      "excludes": "没有一致的判别语义或需描绘因果。",
+      "mutable": "可交换导读和结果位置，可筛选展示行。",
+      "invariant": "保留分档定义、编码与无数据区分。",
+      "native_difficulty": "中。矩阵和标注具备明确数据接口时方可转配方。",
+      "counterexample": "以视觉上浅色格宣称落后，图例没有缺失状态。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-05",
+        "AP-11"
+      ],
+      "required_facts": [
+        "评价规则",
+        "比较维度",
+        "定位证据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-06",
+      "name": "量级主证据与局部经营含义",
+      "level": "page",
+      "sources": [
+        "A-006",
+        "A-023"
+      ],
+      "relations": [
+        "佐证",
+        "构成",
+        "案例证据"
+      ],
+      "objective": "量级比较与业务解读有可核对的连接。",
+      "layout_rules": "以柱条或配对数据作为视觉主干，指标／案例在上下或右侧分布，只连接可证的对应。",
+      "information_organization": "以柱条或配对数据作为视觉主干，指标／案例在上下或右侧分布，只连接可证的对应。",
+      "hierarchy": "整体尺度、重点项、下钻例子、口径。",
+      "elements": "定量尺度、案例、口径和单位。",
+      "reading": "大数／主轴→关键组→对应案例→限定。",
+      "capacity_budget": "一项主量级和 3–6 个支撑实例。",
+      "applies": "业务市场规模到机会、行业差异到业务表现。",
+      "excludes": "例子无可证对应，或各层指标被合并归因。",
+      "mutable": "例证可改为配对数据，可同时保留异质测量。",
+      "invariant": "量级与例证的关系必须明确，数据分母和情景不互换。",
+      "native_difficulty": "中。轨道与子图映射按来源核验。",
+      "counterexample": "行业份额和局部改善比例直接相加。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-09",
+        "AP-11"
+      ],
+      "required_facts": [
+        "主比较口径",
+        "例证对象",
+        "对应依据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-07",
+      "name": "主结构与横贯支撑分层",
+      "level": "page",
+      "sources": [
+        "A-012",
+        "A-018",
+        "A-022",
+        "A-026"
+      ],
+      "relations": [
+        "支撑",
+        "共享",
+        "结构解释"
+      ],
+      "objective": "压缩共同依赖，并保留实际作用范围或职责。",
+      "layout_rules": "主体讲业务或技术对象，共同支撑移到整跨层。多列业务到方案映射保留中心蓝图或角色锚点。",
+      "information_organization": "主体讲业务或技术对象，共同支撑移到整跨层。多列业务到方案映射保留中心蓝图或角色锚点。",
+      "hierarchy": "主体行为或蓝图、覆盖范围、共同支撑及图例。",
+      "elements": "主要节点、对位边、底座或旁侧覆盖带。",
+      "reading": "主结构→查覆盖范围→读底座能力。",
+      "capacity_budget": "2–5 个业务块和 1–3 条不同的公共能力带。",
+      "applies": "共享平台、应用支撑与治理、转型工厂。",
+      "excludes": "覆盖不实、没有共同依赖，或需表达完整序列。",
+      "mutable": "带的位置、角色列、优先级可在可视距离内调整。",
+      "invariant": "支撑带不等同下一步骤，覆盖项要能验证。",
+      "native_difficulty": "中高。保留原生层、锚点和语义线。",
+      "counterexample": "同一个共享能力重复写在每个业务块内，箭头都接到下一步。",
+      "anti_patterns": [
+        "AP-01",
+        "AP-02",
+        "AP-04",
+        "AP-12"
+      ],
+      "required_facts": [
+        "共用能力",
+        "覆盖证据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-08",
+      "name": "双证据并列，分别留口径",
+      "level": "page",
+      "sources": [
+        "A-010",
+        "A-023"
+      ],
+      "relations": [
+        "佐证",
+        "不同量纲"
+      ],
+      "objective": "一页同时解释业务重要性和比较差异，各证据保持自己的度量。",
+      "layout_rules": "两个方向上分别回答两问，图形类型依证据，空间优先母命题。",
+      "information_organization": "两个方向上分别回答两问，图形类型依证据，空间优先母命题。",
+      "hierarchy": "总命题，一级证据图，二级证据图，各自说明。",
+      "elements": "不同图类、来源、相互补充的短副标题。",
+      "reading": "标题→先解释价值→再核验基准或差异→各自口径。",
+      "capacity_budget": "2–3 组证据。每组来源标签清晰可见。",
+      "applies": "业务必要性与市场结构、现状加解释。",
+      "excludes": "主命题不能贯穿两个子图，或者本应统一度量绘图。",
+      "mutable": "比例关系、位置和图表编码可变。",
+      "invariant": "两图分母、时点、数值口径与支持关系各自明确。",
+      "native_difficulty": "中。以版式关系组合两种独立子图。",
+      "counterexample": "同一幅图拆成三个无各自结论的碎块。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-09",
+        "AP-10",
+        "AP-11"
+      ],
+      "required_facts": [
+        "共同结论",
+        "互补证据",
+        "独立口径"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-09",
+      "name": "共同目标下的多轨或能力词典",
+      "level": "page",
+      "sources": [
+        "A-015",
+        "A-017"
+      ],
+      "relations": [
+        "并列",
+        "分解",
+        "检索"
+      ],
+      "objective": "紧凑表达多条独立路径或同层分类，允许逐轨查阅。",
+      "layout_rules": "上部目标概述，下部等权轨道或对齐字典。同列可有顺序，列间不加箭头。",
+      "information_organization": "上部目标概述，下部等权轨道或对齐字典。同列可有顺序，列间不加箭头。",
+      "hierarchy": "共同目标、轨或能力标签、要点。",
+      "elements": "目标带、轨道、交付栏、行级标签。",
+      "reading": "目标→选轨或查领域→读局部活动与输出。",
+      "capacity_budget": "2–5 轨或 6–10 项能力，高密度时保持行头齐。",
+      "applies": "职能赋能、阶段内独立服务、能力词典。",
+      "excludes": "轨之间有不可忽略依赖或共同门禁。",
+      "mutable": "列数、字典左右分布、是否带独立输出。",
+      "invariant": "责任与服务对象不混；列间无虚构顺序。",
+      "native_difficulty": "中。用对齐、细分区和文字轨重建。",
+      "counterexample": "用四个突出卡各放一条句子，标题没有共同目标。",
+      "anti_patterns": [
+        "AP-01",
+        "AP-02",
+        "AP-05",
+        "AP-06"
+      ],
+      "required_facts": [
+        "共同目标",
+        "同层分类"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-10",
+      "name": "连续场景定位多角色与设施",
+      "level": "page",
+      "sources": [
+        "A-004",
+        "A-005",
+        "A-021",
+        "A-029"
+      ],
+      "relations": [
+        "空间归属",
+        "局部交接"
+      ],
+      "objective": "复杂对象仍能在同一场地或共享参照系上定位。",
+      "layout_rules": "以受众熟悉的场景为底，将信息贴到真实对象。用明示索引定位局部说明。",
+      "information_organization": "以受众熟悉的场景为底，将信息贴到真实对象。用明示索引定位局部说明。",
+      "hierarchy": "场景轮廓、设施／角色、重点事件、注释。",
+      "elements": "地理／场景底、关键地标、角色标签、经证实的连接。",
+      "reading": "先认场域→定位对象→按标签逐局部找关系。",
+      "capacity_budget": "约 4–10 主锚点；更多时用分区和外注，不能以编号生成顺序。",
+      "applies": "工厂、网点、设施、城市运营。",
+      "excludes": "项目无空间语义，或要表达精确控制时序。",
+      "mutable": "场景几何、标注槽位和重点片区。",
+      "invariant": "空间归属可核实，关联边与控制边区分。",
+      "native_difficulty": "高。优先原创低复杂度等距几何。",
+      "counterexample": "每种设备都有同等色重的大图标，空间位置无意义。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-07",
+        "AP-08"
+      ],
+      "required_facts": [
+        "可证空间锚点",
+        "对象与场域映射"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-11",
+      "name": "概念演进与变化维度对齐",
+      "level": "page",
+      "sources": [
+        "A-007",
+        "A-016",
+        "A-024"
+      ],
+      "relations": [
+        "演进",
+        "同位变化"
+      ],
+      "objective": "跨阶段变化发生在哪个维度、由什么角色执行。",
+      "layout_rules": "阶段共享轨道和符号，各阶段内保留当前能力或角色。概念图不上伪刻度。",
+      "information_organization": "阶段共享轨道和符号，各阶段内保留当前能力或角色。概念图不上伪刻度。",
+      "hierarchy": "阶段定位、变更内容、技术或角色驱动。",
+      "elements": "阶段轨、轴义、重用符号、辅助说明。",
+      "reading": "顺阶段→在同位置比变量→查概念性声明。",
+      "capacity_budget": "3–5 波，1–3 条辅助轨道。",
+      "applies": "数字采用、能力覆盖与执行主体转移。",
+      "excludes": "阶段没有证据，或意在说明可量化增长。",
+      "mutable": "阶段数和语义轴、最终状态解释区。",
+      "invariant": "阶段次序和映射有据，曲线不暗示量值或必然。",
+      "native_difficulty": "中。需角色字典及可编辑小倍模块。",
+      "counterexample": "一根上升箭头就写「投入 3 倍」，没有量表。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "真实阶段",
+        "阶段变化",
+        "定量标记确认"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-12",
+      "name": "多视角价值在受益对象收口",
+      "level": "page",
+      "sources": [
+        "A-001"
+      ],
+      "relations": [
+        "价值分解",
+        "受益影响"
+      ],
+      "objective": "把政府、行业、企业不同视角放到受益关系里。",
+      "layout_rules": "分区给视角，不同价值按原文支持的路径汇入受益方，保留独立维度。",
+      "information_organization": "分区给视角，不同价值按原文支持的路径汇入受益方，保留独立维度。",
+      "hierarchy": "价值组、作用方向、受益结论。",
+      "elements": "视角槽、价值节点、收口、注释。",
+      "reading": "分类→连接条件→受益说明。",
+      "capacity_budget": "3–6 类价值，1–3 个收束区域。",
+      "applies": "服务价值、政策受益和运营目标拆解。",
+      "excludes": "因果归因、全部价值加总无证或受益方只是假设。",
+      "mutable": "分类与边标签可编辑。",
+      "invariant": "影响边有证据，定性不偷换成量化归因。",
+      "native_difficulty": "中。保留不同边角色。",
+      "counterexample": "四条同色箭头任意连支付—收益—利润。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "视角",
+        "受益方",
+        "影响证据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "PG-13",
+      "name": "运转循环与阶段能力边注",
+      "level": "page",
+      "sources": [
+        "A-014"
+      ],
+      "relations": [
+        "反馈",
+        "循环",
+        "职责挂载"
+      ],
+      "objective": "看见闭环方向及各阶段实际能力与问题。",
+      "layout_rules": "中央循环明确阶段，外侧展示阶段能力。闭环对象和回流证据留在主图。",
+      "information_organization": "中央循环明确阶段，外侧展示阶段能力。闭环对象和回流证据留在主图。",
+      "hierarchy": "循环步骤、同域目标、外缘例证与限定。",
+      "elements": "环形循环、实连线、阶段标签、阶段外注。",
+      "reading": "按编号循行→核查返程→看每个阶段能力。",
+      "capacity_budget": "3–6 阶段，每阶段 1–3 条外注。",
+      "applies": "运营纠正、质量迭代和监控反馈。",
+      "excludes": "同层互补能力、不可闭合的业务。",
+      "mutable": "可改闭合环形状、起止标签和阶段数。",
+      "invariant": "末到首反馈必须有证据，阶段主体不丢。",
+      "native_difficulty": "中。箭头必须可独立查证和编辑。",
+      "counterexample": "把四个并列指标绕成环并加箭头。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-04",
+        "AP-07"
+      ],
+      "required_facts": [
+        "阶段顺序",
+        "反馈边证据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-01",
+      "name": "多视角价值与受益区收束",
+      "level": "chart",
+      "sources": [
+        "B-001"
+      ],
+      "relations": [
+        "价值分解",
+        "受益影响"
+      ],
+      "objective": "分清观察者、价值类别与受益者。",
+      "layout_rules": "分区写观察视角，只有已知归属的边接向受益区。不同单位的价值各自保留。",
+      "information_organization": "分区写观察视角，只有已知归属的边接向受益区。不同单位的价值各自保留。",
+      "hierarchy": "价值类→方向→受益方。",
+      "elements": "视角带、价值类、收口区。",
+      "reading": "按视角读价值，沿有证据的边读受益。",
+      "capacity_budget": "3–6 类，1–3 收束区。",
+      "applies": "公共服务、客户与员工的价值分解。",
+      "excludes": "需精确因果或加总。",
+      "mutable": "价值层数和受益槽位。",
+      "invariant": "价值归属及方向。",
+      "native_difficulty": "中，边可用原生连接。",
+      "counterexample": "把主观收益和财务收益放在可求和的四根柱上。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "价值来源",
+        "受益方",
+        "作用证据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-02",
+      "name": "权重盘配两翼指标字典",
+      "level": "chart",
+      "sources": [
+        "B-002"
+      ],
+      "relations": [
+        "权重",
+        "归属"
+      ],
+      "objective": "同时表达权重与多级指标定义。",
+      "layout_rules": "角度编码可加权重，指针／跨线只给组的归属。计数放独立徽标。",
+      "information_organization": "角度编码可加权重，指针／跨线只给组的归属。计数放独立徽标。",
+      "hierarchy": "总体、权重扇区、外注类别、细条目。",
+      "elements": "扇区、指标引线、数量标示。",
+      "reading": "总量→大类权重→条目和指标数。",
+      "capacity_budget": "3–6 扇区，外注释优先 8–14 组。",
+      "applies": "诊断加权、选型评分、治理能力评估。",
+      "excludes": "无可加分母、需要呈现串行执行。",
+      "mutable": "权重值、标签分配和扇区顺序。",
+      "invariant": "权重与指标个数编码隔离，共同分母明确。",
+      "native_difficulty": "中高，可编辑扇区或图表与边注分组。",
+      "counterexample": "以指标条目数决定扇区面积，再标为正式权重。",
+      "anti_patterns": [
+        "AP-05",
+        "AP-08",
+        "AP-11"
+      ],
+      "required_facts": [
+        "权重分母",
+        "指标归属",
+        "指标计数"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-03",
+      "name": "二维定位与概念分带",
+      "level": "chart",
+      "sources": [
+        "B-003"
+      ],
+      "relations": [
+        "定位",
+        "诊断"
+      ],
+      "objective": "识别对象在两维度上的位置及分群。",
+      "layout_rules": "横纵轴先定义，离散分带、近似标签或精确点位依数据而定。组域显示经证实的分类。",
+      "information_organization": "横纵轴先定义，离散分带、近似标签或精确点位依数据而定。组域显示经证实的分类。",
+      "hierarchy": "轴与分组→点→说明。",
+      "elements": "双轴、区带、点位、图例。",
+      "reading": "先读两个维度，再查位置。",
+      "capacity_budget": "约 10–25 点，约 3–5 区带。",
+      "applies": "成熟度×规模、机会×准备度。",
+      "excludes": "阈值无证、将同位置视为因果。",
+      "mutable": "点与标签布局。",
+      "invariant": "区界定义不确定时明确示意性质。",
+      "native_difficulty": "中。原生散点或可编辑区域边界。",
+      "counterexample": "看区域标签「先进」就解读为精确排名。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "两个维度",
+        "组界语义",
+        "点位粒度"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-04",
+      "name": "中心与并列邻域",
+      "level": "chart",
+      "sources": [
+        "B-004",
+        "B-009",
+        "B-010"
+      ],
+      "relations": [
+        "中心关联",
+        "并列",
+        "归属"
+      ],
+      "objective": "让多个邻域或结果都能回到同一对象。",
+      "layout_rules": "中心表达共用对象或条件，域的形态一致。必要时次级细项用径向距离表达抽象层级。",
+      "information_organization": "中心表达共用对象或条件，域的形态一致。必要时次级细项用径向距离表达抽象层级。",
+      "hierarchy": "主核、环域、贴注。",
+      "elements": "核心、扇区或卫星、证据标签。",
+      "reading": "中心→各域独读→局部例证。",
+      "capacity_budget": "3–7 域；高度异质的数字直标单位。",
+      "applies": "服务场景、平台能力、同一参照下的多维结果。",
+      "excludes": "真实循环、两域互相依赖而需画边。",
+      "mutable": "扇区数、弧度和外注。",
+      "invariant": "无顺序的邻域保持无方向，共享条件一致。",
+      "native_difficulty": "中，原生弧、圆、标签。",
+      "counterexample": "四个价值各连到下一个，结果被读成反馈。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "共同中心",
+        "并列事实"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-05",
+      "name": "共享场景或同一剖面定位",
+      "level": "chart",
+      "sources": [
+        "B-005",
+        "B-023",
+        "B-031"
+      ],
+      "relations": [
+        "空间归属",
+        "共享",
+        "局部交接"
+      ],
+      "objective": "以整体空间同时解释设施、使能层、应用或人员位置。",
+      "layout_rules": "保留连续地平面或真实场域分区；设施贴位，跨层引线落到实际锚点。共享中枢只在有证据时标出。",
+      "information_organization": "保留连续地平面或真实场域分区；设施贴位，跨层引线落到实际锚点。共享中枢只在有证据时标出。",
+      "hierarchy": "场景骨架、作用对象、共用层或角色注释。",
+      "elements": "地平面、实体轮廓、连接锚点、短贴注。",
+      "reading": "先定位空间→读锚点→沿必要边看共用。",
+      "capacity_budget": "建议 4–10 关键锚点，一条主要空间参照线。",
+      "applies": "智慧厂区、远程运维、分布网点。",
+      "excludes": "知识分类、无位置意义的整页架构。",
+      "mutable": "场景替换、设施分组、标注密度。",
+      "invariant": "位置和归属有证据，图层不强造时间与因果。",
+      "native_difficulty": "高；简化为原创等距可编辑形状，禁止以原插画替代验证。",
+      "counterexample": "用建筑图库照片来说明无证的应用部署。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-07",
+        "AP-08"
+      ],
+      "required_facts": [
+        "位置映射",
+        "共享覆盖",
+        "引线依据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-06",
+      "name": "量级与局部业务解释对接",
+      "level": "chart",
+      "sources": [
+        "B-006"
+      ],
+      "relations": [
+        "佐证",
+        "构成"
+      ],
+      "objective": "让市场量级与有据的局部机制相互支持。",
+      "layout_rules": "柱条或点承担数值，例证槽所接对象可回查。例证分母不同就写在各栏。",
+      "information_organization": "柱条或点承担数值，例证槽所接对象可回查。例证分母不同就写在各栏。",
+      "hierarchy": "主刻度、被强调分类、业务例证。",
+      "elements": "量表、重点索引、案例锚点。",
+      "reading": "量级→重点对象→对应例证。",
+      "capacity_budget": "5–14 类，配 2–6 个真正说明不同问题的例子。",
+      "applies": "机会分解、量级与实践联动。",
+      "excludes": "案例不能对应到类别或不可宣称成因。",
+      "mutable": "标点、例证数及标签。",
+      "invariant": "单位与时期、量表完整性和口径独立。",
+      "native_difficulty": "中。优先重建连续统一刻度。",
+      "counterexample": "把柱断标视作统一比例，或用案例改善分子填分母。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-09",
+        "AP-11"
+      ],
+      "required_facts": [
+        "量级口径",
+        "例证映射"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-07",
+      "name": "阶段轨与概念维度",
+      "level": "chart",
+      "sources": [
+        "B-007",
+        "B-017"
+      ],
+      "relations": [
+        "演进",
+        "对照"
+      ],
+      "objective": "说明变化方向和覆盖维度。",
+      "layout_rules": "连续阶段用网格、阶区或能力曲线表达。无量化时放明示概念标识。",
+      "information_organization": "连续阶段用网格、阶区或能力曲线表达。无量化时放明示概念标识。",
+      "hierarchy": "阶段名、轴义、维度使用示例。",
+      "elements": "阶段轴、阶区、技术轨；趋势示意可选。",
+      "reading": "读轴义→沿真实阶段看差异。",
+      "capacity_budget": "3–5 阶段，1–2 主要维度。",
+      "applies": "数字规模与能力深度、从助手到协作。",
+      "excludes": "未知阶段、按曲线读速度或预测。",
+      "mutable": "带宽、层高、关键角色。",
+      "invariant": "阶段定义与顺序、示意/实测界线。",
+      "native_difficulty": "中，原生线和区段可编辑。",
+      "counterexample": "曲线越陡就写成行业增长更快。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-11"
+      ],
+      "required_facts": [
+        "阶段依据",
+        "概念或实测"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-08",
+      "name": "同一结果轴的双散点小倍图",
+      "level": "chart",
+      "sources": [
+        "B-008"
+      ],
+      "relations": [
+        "相关",
+        "对照"
+      ],
+      "objective": "比较两个解释变量各自与同一结果的点位分布。",
+      "layout_rules": "各面板独立横轴，纵轴结果定义、单位及显示范围一致。各自标离群、样本、拟合或断标。",
+      "information_organization": "各面板独立横轴，纵轴结果定义、单位及显示范围一致。各自标离群、样本、拟合或断标。",
+      "hierarchy": "统一纵轴先看，散点和局部趋势次之，脚注补证据。",
+      "elements": "散点、横轴、共享纵轴规则、注释。",
+      "reading": "读共同结果→分别核对 X→看离群与限定。",
+      "capacity_budget": "2–3 面板，每面板突出约 2–5 可核对标签，批量点可单独管。",
+      "applies": "成本/质量与同一结果的相关程度检查。",
+      "excludes": "问题实际要求因果，或两图结果不可比。",
+      "mutable": "两个 X 指标、范围与标签。",
+      "invariant": "不可比较斜率；共同 Y 不代表共 X；原断轴需标清。",
+      "native_difficulty": "中高。原生散点保留数据，按实测明确刻度及标签。",
+      "counterexample": "把相关斜线画成影响箭头，或者以线更陡推导强因果。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "同一结果",
+        "纵轴尺度",
+        "横轴独立",
+        "数据口径"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-09",
+      "name": "排序堆叠柱显示总量与组成",
+      "level": "chart",
+      "sources": [
+        "B-011"
+      ],
+      "relations": [
+        "构成",
+        "定量对照"
+      ],
+      "objective": "同一分母下看不同组总量，再看组成。",
+      "layout_rules": "共同零线，堆叠类别互斥可加，同色对位，按总量或业务顺序排序。",
+      "information_organization": "共同零线，堆叠类别互斥可加，同色对位，按总量或业务顺序排序。",
+      "hierarchy": "总量→色段→单位、年份。",
+      "elements": "柱、图例、刻度、重点直标。",
+      "reading": "先扫柱顶，再读分段。",
+      "capacity_budget": "主屏约 10–18 组、3–6 类。更多需小标签或按用途拆屏。",
+      "applies": "渠道普及、能源或资源结构。",
+      "excludes": "重叠项；要精确对比多个非零起点段。",
+      "mutable": "排序、颜色、组数。",
+      "invariant": "可加分母和共同零线。",
+      "native_difficulty": "低。原生堆叠柱加可编辑注。",
+      "counterexample": "把几个总体口径叠成一条总量。",
+      "anti_patterns": [
+        "AP-07",
+        "AP-11"
+      ],
+      "required_facts": [
+        "互斥可加",
+        "总量定义",
+        "零线"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-10",
+      "name": "带证据的离散状态矩阵",
+      "level": "chart",
+      "sources": [
+        "B-012"
+      ],
+      "relations": [
+        "状态",
+        "对照"
+      ],
+      "objective": "查找对象×能力的状态及其语义。",
+      "layout_rules": "行列唯一，颜色是离散分类，行组和策略短注在同一读线。缺失及未投入分开。",
+      "information_organization": "行列唯一，颜色是离散分类，行组和策略短注在同一读线。缺失及未投入分开。",
+      "hierarchy": "列组／行组、状态、文字理由。",
+      "elements": "行列、色块、图例、短注。",
+      "reading": "规则→读行列交点→注释。",
+      "capacity_budget": "约 8–16 行、5–9 列。",
+      "applies": "准备度、技术成熟状态、覆盖调研。",
+      "excludes": "连续时序、空白含义无法判断。",
+      "mutable": "行列顺序和强调项。",
+      "invariant": "状态定义一致，不把类别色当连续得分。",
+      "native_difficulty": "低中，原生表格或形状组。",
+      "counterexample": "把无数据涂成低成熟。",
+      "anti_patterns": [
+        "AP-05",
+        "AP-11"
+      ],
+      "required_facts": [
+        "状态字典",
+        "行列定义",
+        "缺失政策"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-11",
+      "name": "共同能力带与覆盖范围",
+      "level": "chart",
+      "sources": [
+        "B-013"
+      ],
+      "relations": [
+        "共享",
+        "支撑"
+      ],
+      "objective": "用一次视觉表达说明多个模块共用的能力。",
+      "layout_rules": "底座和承载面分层，作用范围用有界带／接口说明。无共享事实不加覆盖。",
+      "information_organization": "底座和承载面分层，作用范围用有界带／接口说明。无共享事实不加覆盖。",
+      "hierarchy": "业务群、共享层、技术或治理层。",
+      "elements": "模块簇、横带、必要接口。",
+      "reading": "业务→定位覆盖→读共同内容。",
+      "capacity_budget": "约 3–7 主要业务块与 1–3 公用层。",
+      "applies": "业务中台、可重复交付支撑。",
+      "excludes": "流水线、多条不共用的支撑。",
+      "mutable": "带位置、层数、节点。",
+      "invariant": "真实覆盖与边界。",
+      "native_difficulty": "中，原生层与锚点。",
+      "counterexample": "横带转成节点，并以箭头接在订单完成后。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-04",
+        "AP-12"
+      ],
+      "required_facts": [
+        "共享能力",
+        "覆盖范围"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-12",
+      "name": "同形旧新旅程按功能触点映射",
+      "level": "chart",
+      "sources": [
+        "B-014"
+      ],
+      "relations": [
+        "对照",
+        "时序",
+        "支撑"
+      ],
+      "objective": "看出原体验问题新流程在哪里处理，以及支持是什么。",
+      "layout_rules": "上下两轨同一对象。阶段数量可变，功能同位用局部映射；插入、合并、移动需显式标记。",
+      "information_organization": "上下两轨同一对象。阶段数量可变，功能同位用局部映射；插入、合并、移动需显式标记。",
+      "hierarchy": "双轨、变点、外围支撑。",
+      "elements": "角色和触点、方向边、痛点、映射锚。",
+      "reading": "旧轨→痛点→新轨→支撑。",
+      "capacity_budget": "每态 3–6 重点触点。",
+      "applies": "同任务前后服务、网点到线上。",
+      "excludes": "两个不同目标；用同编号就宣称一一对应。",
+      "mutable": "路线长度、标注、角色。",
+      "invariant": "同一业务对象，轨内真实顺序，定量成效另验。",
+      "native_difficulty": "中高，轨与连接独立分组。",
+      "counterexample": "将前后第2步视为同一任务，仅因同序号。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "同一对象",
+        "触点映射",
+        "原轨新轨证据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-13",
+      "name": "闭环方向与阶段能力挂载",
+      "level": "chart",
+      "sources": [
+        "B-016"
+      ],
+      "relations": [
+        "反馈",
+        "循环",
+        "职责挂载"
+      ],
+      "objective": "描述真实反馈及每阶段可用能力。",
+      "layout_rules": "列明起止与真实回流，外围标签与阶段归属按空间编码。评分另用图例。",
+      "information_organization": "列明起止与真实回流，外围标签与阶段归属按空间编码。评分另用图例。",
+      "hierarchy": "循环和方向、阶段、外围状态。",
+      "elements": "环、节点、实线、挂载标签。",
+      "reading": "循序读，再查反馈目标及阶段注。",
+      "capacity_budget": "约 3–6 阶段，每阶段最多 3 项细注。",
+      "applies": "策略执行—测量—修正，运维持续改进。",
+      "excludes": "并列指标，只进不出的工作。",
+      "mutable": "步骤个数及回流位置。",
+      "invariant": "有证据的回流、目标和阶段归属。",
+      "native_difficulty": "中。弧线、文本、锚点可编辑。",
+      "counterexample": "四项并列能力围成圈再用箭头闭环。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-04",
+        "AP-12"
+      ],
+      "required_facts": [
+        "反馈证据",
+        "真实阶段",
+        "归属"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-14",
+      "name": "同一目标下独立服务轨",
+      "level": "chart",
+      "sources": [
+        "B-018"
+      ],
+      "relations": [
+        "并列",
+        "局部时序"
+      ],
+      "objective": "辨认多个同目标服务及各自步骤。",
+      "layout_rules": "列间同位不相连，列内按各自真时序；需接口时只连接确切交付。",
+      "information_organization": "列间同位不相连，列内按各自真时序；需接口时只连接确切交付。",
+      "hierarchy": "目标、服务、各轨节点。",
+      "elements": "多轨、角色、轨内有向边。",
+      "reading": "先选轨，再纵向读。",
+      "capacity_budget": "约 2–5 轨，每轨 3–6 触点。",
+      "applies": "并行培训、服务设计、独立产线任务。",
+      "excludes": "所有轨是同一强依赖流水。",
+      "mutable": "轨数、输入和产出。",
+      "invariant": "跨轨无虚构先后，各轨输出明确。",
+      "native_difficulty": "中。多原生子组。",
+      "counterexample": "轨间强行串线宣称完成一轨才能入另一轨。",
+      "anti_patterns": [
+        "AP-01",
+        "AP-02",
+        "AP-04"
+      ],
+      "required_facts": [
+        "共同目标",
+        "轨独立",
+        "轨内顺序"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-15",
+      "name": "双故障域镜像与站间连接",
+      "level": "chart",
+      "sources": [
+        "B-020",
+        "B-022"
+      ],
+      "relations": [
+        "镜像",
+        "同步",
+        "控制"
+      ],
+      "objective": "定位冗余范围、同层结构、控制或同步边界。",
+      "layout_rules": "两个域同向对位，控制层、存储连接和内部访问分开。镜像表达对照，不约定默认切换。",
+      "information_organization": "两个域同向对位，控制层、存储连接和内部访问分开。镜像表达对照，不约定默认切换。",
+      "hierarchy": "边界、共同控制、层结构、连接。",
+      "elements": "站点容器、层栈、同步／访问边。",
+      "reading": "先识别域与共用控制，再核对真实跨域通路。",
+      "capacity_budget": "优先 2 个域，3–5 层，3–6 条重要边。",
+      "applies": "容灾、分布数据、计算—存储双集群。",
+      "excludes": "无对称事实、假设主备或每层都同步。",
+      "mutable": "域数、连接位置和层标题。",
+      "invariant": "故障域、实际连接、可查方向。",
+      "native_difficulty": "中高。跨组锚点与原生连接需移动复验。",
+      "counterexample": "把每层对齐当成跨站复制。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-12"
+      ],
+      "required_facts": [
+        "故障域",
+        "连接端点",
+        "同步语义"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-16",
+      "name": "分片扩展与群组省略",
+      "level": "chart",
+      "sources": [
+        "B-021"
+      ],
+      "relations": [
+        "包含",
+        "扩展",
+        "冗余"
+      ],
+      "objective": "区分重复实例、扩容方向和容灾。",
+      "layout_rules": "同形实例以局部展开和省略示意可扩展群，边界定位故障域。",
+      "information_organization": "同形实例以局部展开和省略示意可扩展群，边界定位故障域。",
+      "hierarchy": "单位结构、重复形式、扩容、指标。",
+      "elements": "分片、分组、存储、经证实的扩展边。",
+      "reading": "先读单位，再读群组、方向和容量解释。",
+      "capacity_budget": "示 2–5 个实例，重复多于此用省略加图例。",
+      "applies": "数据分片、服务器/分行多实例。",
+      "excludes": "不同角色被画成同构、容量未知被写成无穷。",
+      "mutable": "展开数量、集群层级和命名。",
+      "invariant": "实例定义、边界及真实扩展。",
+      "native_difficulty": "中。普通图标/文字/连接重建，复杂细节简化。",
+      "counterexample": "用一个省略号跳过必要的故障分区。",
+      "anti_patterns": [
+        "AP-01",
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "实例角色",
+        "故障域",
+        "扩展规则"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-17",
+      "name": "同门槛历时或横向条排序",
+      "level": "chart",
+      "sources": [
+        "B-025"
+      ],
+      "relations": [
+        "定量对照",
+        "排序"
+      ],
+      "objective": "在同一目标门槛下看历时差异。",
+      "layout_rules": "横条从共起点起，门槛、时间单位和样本选择要可查。",
+      "information_organization": "横条从共起点起，门槛、时间单位和样本选择要可查。",
+      "hierarchy": "轴、排序、门槛定义。",
+      "elements": "时间轴、企业条、直标说明。",
+      "reading": "读门槛→条长→样本备注。",
+      "capacity_budget": "约 5–12 个实体。",
+      "applies": "上市前增长、审批时长、达到同一SLA。",
+      "excludes": "启动点不同又未交代，或把排序当因果。",
+      "mutable": "对象数、排序方向、重点色。",
+      "invariant": "共享零线和门槛。",
+      "native_difficulty": "低，原生横柱可重新排序。",
+      "counterexample": "每个条用不同起点，误读最快。",
+      "anti_patterns": [
+        "AP-07",
+        "AP-11"
+      ],
+      "required_facts": [
+        "统一门槛",
+        "时间分母",
+        "样本"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-18",
+      "name": "同形权责范围覆盖比较",
+      "level": "chart",
+      "sources": [
+        "B-027"
+      ],
+      "relations": [
+        "对照",
+        "权责",
+        "覆盖"
+      ],
+      "objective": "看清责任从部分交叠到端到端的变化。",
+      "layout_rules": "保持被治理过程对象的槽位，同位叠加不同责任边界。执行走向用内部边，权责用包络。",
+      "information_organization": "保持被治理过程对象的槽位，同位叠加不同责任边界。执行走向用内部边，权责用包络。",
+      "hierarchy": "边界、角色、节点、图例。",
+      "elements": "同形流程、范围线、角色标签。",
+      "reading": "左右比覆盖→看执行符号→读授权限定。",
+      "capacity_budget": "两态、2–5 角色、约 4–8 对照节点。",
+      "applies": "流程负责人、独立监督角色、数据托管。",
+      "excludes": "签核或拒绝未核实、自动视所有者为审批人。",
+      "mutable": "范围形状、角色色、对象组。",
+      "invariant": "重叠代表明确权责，覆盖不创建运行或授权。",
+      "native_difficulty": "中，原生透明域及连接。",
+      "counterexample": "每个流程最后贴一个名字即视为治理。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-07",
+        "AP-12"
+      ],
+      "required_facts": [
+        "同一对象",
+        "责任主体",
+        "覆盖集合"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-19",
+      "name": "主流程、反馈及横贯支撑",
+      "level": "chart",
+      "sources": [
+        "B-028"
+      ],
+      "relations": [
+        "时序",
+        "反馈",
+        "支撑"
+      ],
+      "objective": "在同一构图内区分主序列、回流及共同基础。",
+      "layout_rules": "中带是真时序，上方反馈回到明确节点，下方覆盖带只表达支撑，侧栏是输入或例证。",
+      "information_organization": "中带是真时序，上方反馈回到明确节点，下方覆盖带只表达支撑，侧栏是输入或例证。",
+      "hierarchy": "主阶段、回线、基础。",
+      "elements": "阶段带、反馈箭、共用层。",
+      "reading": "主序列→回流对象→覆盖范围。",
+      "capacity_budget": "约 4–6 阶段、1–3 实际回流及 1–3 支撑层。",
+      "applies": "流程改造工厂、持续交付运营。",
+      "excludes": "没有反馈证据或分流治理未定义。",
+      "mutable": "规模、回流位置及带数。",
+      "invariant": "三类关系分隔，反馈与覆盖证据可回查。",
+      "native_difficulty": "中高，三类子组分别重建。",
+      "counterexample": "审计作为最后一个流程箭头。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-03",
+        "AP-04",
+        "AP-12"
+      ],
+      "required_facts": [
+        "真实顺序",
+        "反馈证据",
+        "支撑集合"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-20",
+      "name": "角色化生态节点与证据连接",
+      "level": "chart",
+      "sources": [
+        "B-029"
+      ],
+      "relations": [
+        "生态",
+        "依赖",
+        "协同"
+      ],
+      "objective": "以功能角色而非公司清单说明生态结构。",
+      "layout_rules": "中心是角色类别，实例紧贴角色。边必须有语义，跨区域边集中清除标签交叠。",
+      "information_organization": "中心是角色类别，实例紧贴角色。边必须有语义，跨区域边集中清除标签交叠。",
+      "hierarchy": "角色、关系、例子。",
+      "elements": "角色节点、例签、关系类型。",
+      "reading": "先看角色分区，再追可辨别的边。",
+      "capacity_budget": "约 5–9 角色，边复杂时仅显示主层。",
+      "applies": "供应生态、跨系统高层协作。",
+      "excludes": "缺乏边义却想证明契约或接口。",
+      "mutable": "角色、示例和关系路由。",
+      "invariant": "边主体、方向和证据，不推断份额。",
+      "native_difficulty": "高。连接避让与组后端点需验证。",
+      "counterexample": "把厂商logo间全部连线解释为依赖。",
+      "anti_patterns": [
+        "AP-01",
+        "AP-04",
+        "AP-08"
+      ],
+      "required_facts": [
+        "角色归属",
+        "边证据"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-21",
+      "name": "基准、情景与回报同形小倍板",
+      "level": "chart",
+      "sources": [
+        "B-030"
+      ],
+      "relations": [
+        "条件比较",
+        "佐证"
+      ],
+      "objective": "在多个业务域重复可比较的说明节奏，保留各域单位。",
+      "layout_rules": "基准—措施或假设—潜在结果同位。只有真正同量纲且同标尺才跨面板比较长度。",
+      "information_organization": "基准—措施或假设—潜在结果同位。只有真正同量纲且同标尺才跨面板比较长度。",
+      "hierarchy": "域名、大读数、指标与情景注。",
+      "elements": "分面、基准与变动数据、情景脚注。",
+      "reading": "先确认情景→各域读现状与变动→核查口径。",
+      "capacity_budget": "2–4 域，1–3 可读重点/域。",
+      "applies": "方案测算、多站点经营情景。",
+      "excludes": "用估计担保兑现或显著性。",
+      "mutable": "域槽、指标、置信或区间标注。",
+      "invariant": "单位、时点、估计性质和可比范围。",
+      "native_difficulty": "中高。不同数据块，标签保留可编辑。",
+      "counterexample": "跨域比较异单位柱长，宣称获益从大到小。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-09",
+        "AP-11"
+      ],
+      "required_facts": [
+        "场景假设",
+        "基准口径",
+        "单位",
+        "时点"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-22",
+      "name": "行列交叉的量值扫描",
+      "level": "chart",
+      "sources": [
+        "B-033",
+        "B-034"
+      ],
+      "relations": [
+        "定量对照",
+        "交叉映射"
+      ],
+      "objective": "在两维分组中搜索高低与异常。",
+      "layout_rules": "精确读数直标，按任务用气泡面积看峰值或用单色梯度扫全矩阵。显示总体和无数据口径。",
+      "information_organization": "精确读数直标，按任务用气泡面积看峰值或用单色梯度扫全矩阵。显示总体和无数据口径。",
+      "hierarchy": "行列索引、视觉强度、值与口径。",
+      "elements": "气泡或色格、直标、图例。",
+      "reading": "找交点，再读实际数值和分母。",
+      "capacity_budget": "可读屏约 6–14 行×6–12 列，密集附页另行。",
+      "applies": "行业×职能覆盖、指标×区域使用。",
+      "excludes": "按气泡直径线性画量值、混合不同比例分母。",
+      "mutable": "矩阵顺序、颜色、字体、选择性强调。",
+      "invariant": "面积与量值映射，缺失与0，跨单元统一口径。",
+      "native_difficulty": "中。原生形状或表格，复杂版式需字位计算。",
+      "counterexample": "最大气泡只因文字更长或有更长直径比例。",
+      "anti_patterns": [
+        "AP-05",
+        "AP-08",
+        "AP-11"
+      ],
+      "required_facts": [
+        "行列定义",
+        "数值规则",
+        "比较分母",
+        "缺失政策"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-23",
+      "name": "可加份额横向瀑布",
+      "level": "chart",
+      "sources": [
+        "B-032"
+      ],
+      "relations": [
+        "构成",
+        "累计"
+      ],
+      "objective": "看出总量由哪些增量组成及每段所在累计位置。",
+      "layout_rules": "浮动条用累计起点，分组小计回可解释基准，变化泡注单独编码。",
+      "information_organization": "浮动条用累计起点，分组小计回可解释基准，变化泡注单独编码。",
+      "hierarchy": "小计、增量、同比注释。",
+      "elements": "同一尺度、浮动条、小计、基准。",
+      "reading": "先扫小计，看贡献和限定。",
+      "capacity_budget": "建议 5–14 项增量，1–3 准确小计。",
+      "applies": "预算、成本与价值份额拆解。",
+      "excludes": "相关不相加、比例分母不同。",
+      "mutable": "分组、增量、显示方向。",
+      "invariant": "守恒核验、取整差及小计定义。",
+      "native_difficulty": "中高，原生级联或有可编辑数据的同轴底条。",
+      "counterexample": "把不同KPI的改善百分比排成累计收益。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-11"
+      ],
+      "required_facts": [
+        "单位同一",
+        "可加规则",
+        "小计校验"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-24",
+      "name": "同轴成组对照与近似参照",
+      "level": "chart",
+      "sources": [
+        "B-035"
+      ],
+      "relations": [
+        "定量对照",
+        "交叉映射"
+      ],
+      "objective": "关键比较对象和系列同时在主图完成比较。",
+      "layout_rules": "组和系列分别编码，所有柱共用零线及尺度。近似参照应在图内标明，必要时用共享参考线配时点标签。",
+      "information_organization": "组和系列分别编码，所有柱共用零线及尺度。近似参照应在图内标明，必要时用共享参考线配时点标签。",
+      "hierarchy": "共同尺度、对象组/系列、读数、样本来源。",
+      "elements": "组别、系列、轴、近似标记、分母。",
+      "reading": "先读组与系列→对位比较→确认近似和舍入。",
+      "capacity_budget": "建议 2–6 组、2–5 系列，大于时用真同比小倍。",
+      "applies": "双波及不同企业规模、情景规模对照。",
+      "excludes": "将近似值当精确同值，或混用分母。",
+      "mutable": "哪一维为横类目、颜色、组序。",
+      "invariant": "共同零线与口径，近似保留标记。避免跨报告迁移原值。",
+      "native_difficulty": "低中。原生簇柱可编辑数据，标签、参照单独验收。",
+      "counterexample": "第二组只出现在配文里，或用两张自带轴的D008拼合。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-09",
+        "AP-11"
+      ],
+      "required_facts": [
+        "比较对象完整",
+        "相同分母",
+        "共同尺度",
+        "近似标记"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-25",
+      "name": "中央运营设计桥接战略与执行",
+      "level": "chart",
+      "sources": [
+        "B-036"
+      ],
+      "relations": [
+        "转译",
+        "支撑",
+        "价值分解"
+      ],
+      "objective": "看出具体战略怎样经运营设计变成执行安排。",
+      "layout_rules": "端点是输入与执行输出，中介为并列组织模块和设计规则。",
+      "information_organization": "端点是输入与执行输出，中介为并列组织模块和设计规则。",
+      "hierarchy": "战略和输出、桥体、要素注。",
+      "elements": "桥状轮廓或中介带、设计原则、组织要素。",
+      "reading": "读战略→中介设计→执行输出。",
+      "capacity_budget": "两端各约 3–5 要点，中介 3–6 并列要素。",
+      "applies": "经营管理设计、战略解码。",
+      "excludes": "计划阶段无法定义或按桥体推断因果。",
+      "mutable": "模块、端标签、轮廓。",
+      "invariant": "中介的定义与业务收口，内部模块不串行。",
+      "native_difficulty": "中。可简化原创形状，标签原生。",
+      "counterexample": "把组织、流程、工具都画成部署顺序。",
+      "anti_patterns": [
+        "AP-01",
+        "AP-02",
+        "AP-04"
+      ],
+      "required_facts": [
+        "战略输入",
+        "中介设计",
+        "执行输出"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-26",
+      "name": "管理层级与执行支撑分栏",
+      "level": "chart",
+      "sources": [
+        "B-015"
+      ],
+      "relations": [
+        "层级",
+        "支撑"
+      ],
+      "objective": "区分体验目标、驱动因子和支撑能力。",
+      "layout_rules": "塔表表达语义层级，邻列只留并行改造范畴，底部单列可供应用的中台。",
+      "information_organization": "塔表表达语义层级，邻列只留并行改造范畴，底部单列可供应用的中台。",
+      "hierarchy": "目标、驱动、监控、支撑。",
+      "elements": "阶梯/梯形、分层名、横支撑。",
+      "reading": "先读目标，向下查支撑，再看同层策略。",
+      "capacity_budget": "3–5 层，2–4 同层策略。",
+      "applies": "体验管理、能力分级。",
+      "excludes": "塔面积被误认为数量、无明确层级。",
+      "mutable": "可改层名与方向。",
+      "invariant": "每层及相邻概念作用清楚。",
+      "native_difficulty": "中，原生梯形和文本分组。",
+      "counterexample": "越宽就宣称资源占比越大。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-07",
+        "AP-11"
+      ],
+      "required_facts": [
+        "层级证据",
+        "支撑归属"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-27",
+      "name": "中央桥接对象串联两侧含义",
+      "level": "chart",
+      "sources": [
+        "B-019",
+        "B-024"
+      ],
+      "relations": [
+        "映射",
+        "支撑",
+        "归属"
+      ],
+      "objective": "把业务/角色、技术/实训方案沿中央对象锚定。",
+      "layout_rules": "一侧是场景/系统，中央保留角色或系统蓝图，另一侧是技术/训练。只有明确对应才画局部连接。",
+      "information_organization": "一侧是场景/系统，中央保留角色或系统蓝图，另一侧是技术/训练。只有明确对应才画局部连接。",
+      "hierarchy": "桥接对象、分类、实现例。",
+      "elements": "角色徽标、层栈、旁列、关系标签。",
+      "reading": "先找中央对象，再左右查受谁支撑。",
+      "capacity_budget": "约 2–5 桥接主题，每侧 3–7 例。",
+      "applies": "人员技能场景、业务到技术方案映射。",
+      "excludes": "把三类列表机械拼成单顺序。",
+      "mutable": "列比例、角色和蓝图粒度。",
+      "invariant": "桥接对象让对应可定位，跨域边有据。",
+      "native_difficulty": "中高；分区与文本易做，局部路由单独验。",
+      "counterexample": "两侧行数相等就自动一一对应。",
+      "anti_patterns": [
+        "AP-03",
+        "AP-04",
+        "AP-10"
+      ],
+      "required_facts": [
+        "映射主体",
+        "双侧归属"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "CT-28",
+      "name": "同构片段显示执行主体替换",
+      "level": "chart",
+      "sources": [
+        "B-026"
+      ],
+      "relations": [
+        "演进",
+        "同位变化",
+        "权责"
+      ],
+      "objective": "比较阶段中谁执行，以及监督角色有没有变化。",
+      "layout_rules": "每波保留同一模块或可比活动，颜色与符号字典全篇不变。台阶或上升方向仅作概念。",
+      "information_organization": "每波保留同一模块或可比活动，颜色与符号字典全篇不变。台阶或上升方向仅作概念。",
+      "hierarchy": "相同模块、角色替换、监督注释。",
+      "elements": "同构容器、主体符号、图例。",
+      "reading": "由左到右比较同位角色，再查监督标记。",
+      "capacity_budget": "3–5 波、每波约 2–5 核心角色或任务。",
+      "applies": "人工协作、人机自治边界、操作模型演进。",
+      "excludes": "无同一活动，或主观未来收益按量化折线读。",
+      "mutable": "波次数和主体符号。",
+      "invariant": "统一图例、可比动作、监督角色独立。",
+      "native_difficulty": "中，同构原生对象组和文字。",
+      "counterexample": "用绿色代表AI执行，又在下波令绿色代表已审批。",
+      "anti_patterns": [
+        "AP-04",
+        "AP-08",
+        "AP-11",
+        "AP-12"
+      ],
+      "required_facts": [
+        "阶段依据",
+        "同一活动",
+        "角色定义"
+      ],
+      "status": "样本支持的候选"
+    },
+    {
+      "id": "GOV-01",
+      "name": "授权闸门、接管隔离及横贯审计",
+      "level": "chart",
+      "sources": [
+        "B-027",
+        "B-028",
+        "B-014",
+        "B-016",
+        "B-020"
+      ],
+      "relations": [
+        "权限判定",
+        "条件分流",
+        "接管",
+        "停机",
+        "审计覆盖"
+      ],
+      "objective": "同时看清哪些动作可做、哪些分支无法执行、谁可接管、停止怎样抢占、证据如何贯穿。",
+      "layout_rules": "以真权限域做空间分区；中央授权闸门以少量真连接分流；接管与停机独立状态。审计范围在独立层以事件覆盖附表证明。",
+      "information_organization": "以真权限域做空间分区；中央授权闸门以少量真连接分流；接管与停机独立状态。审计范围在独立层以事件覆盖附表证明。",
+      "hierarchy": "首层给允许/拒绝/停止，次层是责任与条件，三层为证据覆盖。",
+      "elements": "授权门、业务动作、拒绝终点、人工区、停止状态、审计范围带、事件表。",
+      "reading": "读授权范围→查三个否决/接管/停止落点→核对审计事件。",
+      "capacity_budget": "候选一页约 1 个授权门、3–5 条路由、4–8 审计事件族；扩容按责任域拆页。",
+      "applies": "高责任操作、支付、生产管控、敏感工具动作。",
+      "excludes": "策略无真实定义或只需项目阶段；未定义的超时/恢复不得自动连线。",
+      "mutable": "角色名、条件、落点、审计覆盖表现。",
+      "invariant": "拒绝无执行、接管无默认放行、停机优先、审计横贯；所有边有原文。",
+      "native_difficulty": "高。候选设计，等待端口、图面与可编辑验证。",
+      "counterexample": "把拒绝或人审画成执行前自动经过，用装饰横线表明所有事件已审计。",
+      "anti_patterns": [
+        "AP-02",
+        "AP-04",
+        "AP-07",
+        "AP-12"
+      ],
+      "required_facts": [
+        "授权规则",
+        "拒绝终点",
+        "接管职责",
+        "停机范围",
+        "审计事件映射"
+      ],
+      "status": "原创待验",
+      "source_role": "上述样本只支持局部结构；完整组合为原创候选。"
+    }
+  ]
+}
