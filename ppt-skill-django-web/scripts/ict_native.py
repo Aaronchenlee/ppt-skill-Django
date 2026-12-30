@@ -57,6 +57,11 @@ def build(spec, output, *, template=None, reference=None):
     pages = json.loads(spec.read_text(encoding='utf-8-sig'))['pages']
     if not pages:
         raise ValueError('缺少页面')
+    from master_v5 import LIGHT, ICT
+    if template is None and LIGHT.is_file():
+        template = LIGHT
+    if reference is None and ICT.is_file():
+        reference = ICT
     template = template or ROOT / 'assets/templates/ppt-light-16-9.pptx'
     reference = reference or LIB / 'Huawei-ICT-2025-Native.pptx'
     if not template.is_file() or not reference.is_file():

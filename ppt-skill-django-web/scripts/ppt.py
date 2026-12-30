@@ -423,7 +423,18 @@ def main():
     ict.add_argument('-o', '--out', type=Path)
     ict.add_argument('--template', type=Path)
     ict.add_argument('--reference', type=Path)
+    m=sub.add_parser('master', help='V5 浅色母版与原生样页')
+    options=m.add_mutually_exclusive_group(required=True)
+    options.add_argument('--catalog', action='store_true')
+    options.add_argument('--input', type=Path)
+    options.add_argument('--sample', help='layout:1 或 decision:1')
+    m.add_argument('--template',type=Path)
+    m.add_argument('-o','--out',type=Path)
     a=ap.parse_args()
+    if a.command=='master':
+        import master_v5
+        print(json.dumps(master_v5.run(a),ensure_ascii=False,indent=2))
+        return 0
     if a.command == 'ict':
         import ict_native
         if a.spec and not a.out:
