@@ -1,0 +1,72 @@
+{
+  "mode": "lite",
+  "pages": [
+    {
+      "groups": 7,
+      "texts": 11,
+      "objects": 16,
+      "source_sha256": "d01cd5e8b26ee8817062a2ed418752529a458c472414883e3e6feb3d028a167b"
+    },
+    {
+      "groups": 8,
+      "texts": 10,
+      "objects": 36,
+      "source_sha256": "affec52f1360bd4cca669d13959f5c1f17a7f3d26513b550052c31860c540410"
+    },
+    {
+      "groups": 6,
+      "texts": 11,
+      "objects": 19,
+      "source_sha256": "8c2214f532d84f16dd4b930f48fd95531ac7936116d666ae8c4d112bfc25096e"
+    }
+  ],
+  "sha256": "a4b5f14d0b26d97ad019390d0a5d87c7c9006a1746df057e293a8ee96aeb5353",
+  "checks": "zip+xml+shape-ids+text-count",
+  "text_metrics": "estimated",
+  "visual_review": "pending",
+  "brief": [
+    {
+      "page": 1,
+      "texts": 11,
+      "graphics": 5,
+      "gradients": 4,
+      "groups": 7
+    },
+    {
+      "page": 2,
+      "texts": 10,
+      "graphics": 26,
+      "gradients": 13,
+      "groups": 8
+    },
+    {
+      "page": 3,
+      "texts": 11,
+      "graphics": 8,
+      "gradients": 3,
+      "groups": 6
+    }
+  ],
+  "selection": [
+    {
+      "file": "P01A.svg",
+      "svg": "d01cd5e8b26ee8817062a2ed418752529a458c472414883e3e6feb3d028a167b",
+      "replayed": false,
+      "review": []
+    },
+    {
+      "file": "P02A.svg",
+      "svg": "affec52f1360bd4cca669d13959f5c1f17a7f3d26513b550052c31860c540410",
+      "replayed": false,
+      "review": []
+    },
+    {
+      "file": "P03A.svg",
+      "svg": "8c2214f532d84f16dd4b930f48fd95531ac7936116d666ae8c4d112bfc25096e",
+      "replayed": false,
+      "review": []
+    }
+  ],
+  "renderer": null,
+  "acceptance": "unrecorded"
+}
