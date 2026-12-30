@@ -1,18 +1,19 @@
 # Huawei PPT Skill 公开归档
 
-本目录独立于同仓库的 ppt-skill-django-web。归档日期为 2026-12-31。
+[下载华为浅色 16∶9 原生模板](assets/huawei-light-16x9.pptx) · [技能说明](SKILL.md) · [调用配置](agents/openai.yaml)
 
-本次保存了 [SKILL.md](SKILL.md)、[调用配置](agents/openai.yaml) 和四份原始参考文档。当前可查阅和复用汇报规则，完整的本地制稿与验收流程还需要下列文件。
+模板来自本地 huawei-ppt 技能，与本地 ppt-skill-django 的浅色模板完全一致。保留 5 页示例、4 套母版和内嵌 Excel 工作簿。使用时复制底稿，正文沿用第三页版式。[华为官方模板页面](https://e.huawei.com/cn/documents/others/4f951fb72e1944288d3aa73bf40d8a8b)
+
+文件大小 2,387,726 字节。SHA-256 为 `c6f6cc8245ebec463396f1b35fe2700c34dc85edfd2836509cdbdd7e23f00127`。
+
+## 尚未归档的扩展文件
 
 | 本地路径 | 用途 |
 | --- | --- |
-| assets/huawei-light-16x9.pptx | [华为官方浅色 16∶9 模板下载页](https://e.huawei.com/cn/documents/others/4f951fb72e1944288d3aa73bf40d8a8b)，下载后按左列命名 |
 | assets/huawei-reusable-layouts.pptx | 五类可编辑样页 |
 | assets/huawei-decision-evidence-pages.pptx | 三类决策与证据样页 |
 | scripts/check_pptx.py | 原版结构与渲染检查脚本 |
 | assets/icon.svg | 技能图标 |
-
-三份演示文件沿用本仓库的本地素材管理方式。检查脚本和图标未能从源包导出。恢复时从原技能包按表中相对路径复制文件，避免用同名的其他版本覆盖原件。
 
 ## 参考文档
 
