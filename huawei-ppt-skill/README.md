@@ -6,7 +6,22 @@
 
 文件大小 2,387,726 字节。SHA-256 为 `c6f6cc8245ebec463396f1b35fe2700c34dc85edfd2836509cdbdd7e23f00127`。
 
-## 尚未归档的扩展文件
+## ICT 2025 原生素材库
+
+[62 页选版索引](references/ict-pages.md) · [素材库使用说明](references/ict-library.md)
+
+下载完整目录，保留 assets 里的两个 .part 文件。使用 Python 3.10+，在本目录运行以下命令。第一条仅使用标准库。
+
+```sh
+python scripts/restore_ict.py
+python -m pip install python-pptx==1.0.2 Pillow
+python scripts/library.py assets/Huawei-ICT-2025-Native.pptx selected.pptx --pick 6
+python scripts/library.py assets/Huawei-ICT-2025-Native.pptx ICT-Library --tags scripts/tags.txt
+```
+
+还原文件 `assets/Huawei-ICT-2025-Native.pptx` 共 19,379,659 字节。SHA-256 为 `08c41cc9fc9715872c308dd28c58dc832b32f51ef86b6fbc304969ea202a1ea8`。打开生成的 ICT-Library/index.html 可检索 62 页和 469 项媒体。原件保留分发标记，后续使用请核实适用权限。
+
+## 已归档的扩展文件
 
 | 本地路径 | 用途 |
 | --- | --- |

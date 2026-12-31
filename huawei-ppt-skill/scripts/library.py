@@ -88,5 +88,7 @@ if __name__=='__main__':
     ap.add_argument('--tags',type=Path)
     ap.add_argument('--pick',nargs='+',type=int)
     a=ap.parse_args()
+    from restore_ict import SOURCE, restore
+    if a.source.resolve() == SOURCE: restore()
     if a.pick:extract(a.source,a.pick,a.out)
     else:build(a)

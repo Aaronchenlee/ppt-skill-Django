@@ -1,14 +1,14 @@
-# 本地 ICT 素材库
+# ICT 2025 原生素材库
 
-适用于 62 页的 Huawei-ICT-2025-Native.pptx。原稿、缩略图、单页和索引留在授权的本地环境。工具不联网。原稿有受限信息，拆出单页仍可能包含备注、关联文件和母版，不可直接外发。
+原稿共 62 页，分两段保存在 assets 下。首次按下方命令调用时自动合并并校验 SHA-256。原件保留分发标记，使用者应核实后续分发权限。对外交付前检查备注、母版、关联文件、二维码及裁切区域。
 
 ## 使用
 
-在技能目录运行，Python 3.10 以上，安装 python-pptx 1.0.2 和 Pillow。输出目录必须是新目录。缩略图可选，文件名从 1.png 到 62.png，须与源文件页序一致。不同版本去掉 --tags 并重新标注。
+在技能目录运行，Python 3.10 以上，安装 python-pptx 1.0.2 和 Pillow。输出目录必须是新目录。如需缩略图，第一条命令追加 `--thumbs thumbs`，文件名从 1.png 到 62.png，须与源文件页序一致。不同版本去掉 --tags 并重新标注。
 
 ```sh
-python scripts/library.py Huawei-ICT-2025-Native.pptx ICT-Library --tags scripts/tags.txt --thumbs thumbs
-python scripts/library.py Huawei-ICT-2025-Native.pptx selected.pptx --pick 6 10 15 26 45
+python scripts/library.py assets/Huawei-ICT-2025-Native.pptx ICT-Library --tags scripts/tags.txt
+python scripts/library.py assets/Huawei-ICT-2025-Native.pptx selected.pptx --pick 6 10 15 26 45
 ```
 
 打开 ICT-Library/index.html，按页码、业务关键词、图形关系或分类筛选。图片搜索匹配来源页文字。仅文件关联的图片未被页面直接引用。原始图片可能包含裁切区外的信息。index.json 记录源文件摘要、对象计数、原页文本、图片尺寸、文件摘要及关联页码。导入其他文件前核对版本和比例。

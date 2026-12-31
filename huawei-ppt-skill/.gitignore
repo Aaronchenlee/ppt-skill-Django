@@ -1,2 +1,7 @@
 /assets/*.pptx
 !/assets/huawei-light-16x9.pptx
+
+!/assets/huawei-reusable-layouts.pptx
+!/assets/huawei-decision-evidence-pages.pptx
+/ICT-Library/
+__pycache__/

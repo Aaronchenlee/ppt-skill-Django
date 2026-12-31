@@ -11,7 +11,9 @@ description: 用户新建可编辑 PowerPoint 的默认技能和模板，适用�
 
 报告转 PPT、按原样填模板、局部改版或按参考图重建时，先读 [从源素材到成稿](references/source-to-slide.md)。对长报告、图表密集稿和要求完整收录的任务，先映射原始图表和证据到目标页，交付前逐项核对。
 
-## 从本地 ICT 素材库选版
+## 从 ICT 2025 原生素材库选版
+
+先查 [62 页选版索引](references/ict-pages.md)。在技能目录执行 `python scripts/restore_ict.py` 还原原件，或直接用 `python scripts/library.py assets/Huawei-ICT-2025-Native.pptx selected.pptx --pick 6` 提取所选页。P6 适合上层三项指标、下层多项挑战的结构。按任务修改栏目数量，保留原页可用对象。
 
 制作华为 PPT 时先按[素材库用法](references/ict-library.md)检查本地 index.json 与原稿。用户指定页码时优先提取对应原页。否则先判断每页要说明的关系，再按标签和内容密度选择版式。技术演进优先看 P10、P11，双轮协同看 P15，能力分层看 P26，试点实证看 P45。避免连续多页重复同一构图。
 
